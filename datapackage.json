@@ -1,0 +1,574 @@
+{
+ "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+ "name": "atlas-data",
+ "title": "Atlas of forecasts 2027 (Атлас прогнозов)",
+ "homepage": "https://atlas.alvovsky.ru",
+ "version": "1.0.0",
+ "created": "2026-12-26T13:28:16+00:00",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Ivan Alvovsky",
+   "roles": [
+    "creator"
+   ]
+  }
+ ],
+ "resources": [
+  {
+   "name": "forecasts",
+   "title": "Прогнозы",
+   "description": "Вероятности событий 2027 года: исходное число, наша оценка, условие проверки.",
+   "path": "csv/forecasts.csv",
+   "type": "table",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "постоянный номер вопроса"
+     },
+     {
+      "name": "question",
+      "type": "string",
+      "description": "вопрос"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "страна"
+     },
+     {
+      "name": "topic",
+      "type": "string",
+      "description": "тема"
+     },
+     {
+      "name": "deadline",
+      "type": "string",
+      "description": "срок, до которого ждём"
+     },
+     {
+      "name": "criterion",
+      "type": "string",
+      "description": "что считаем сбывшимся"
+     },
+     {
+      "name": "base",
+      "type": "number",
+      "description": "исходная вероятность, от 0 до 1"
+     },
+     {
+      "name": "base_method",
+      "type": "string",
+      "description": "откуда исходное число"
+     },
+     {
+      "name": "base_source",
+      "type": "string",
+      "description": "сайт источника"
+     },
+     {
+      "name": "base_grade",
+      "type": "integer",
+      "description": "крепость исходного числа: 0 слабая, 1 средняя, 2 крепкая"
+     },
+     {
+      "name": "estimate",
+      "type": "number",
+      "description": "вероятность с учётом слов экспертов, от 0 до 1"
+     },
+     {
+      "name": "outcome",
+      "type": "integer",
+      "description": "итог: 1 сбылось, 0 нет, пусто пока ждём"
+     },
+     {
+      "name": "first_date",
+      "type": "string",
+      "description": "когда вопрос появился"
+     },
+     {
+      "name": "first_base",
+      "type": "number",
+      "description": "исходная вероятность в тот день"
+     },
+     {
+      "name": "base_url",
+      "type": "string",
+      "description": "прямая ссылка на источник исходного числа"
+     }
+    ]
+   }
+  },
+  {
+   "name": "forecast_log",
+   "title": "Журнал прогнозов",
+   "description": "Каждая оценка с датой. У строки есть отпечаток: сравните два выпуска, и увидите, если прогноз исправили задним числом.",
+   "path": "csv/forecast_log.csv",
+   "type": "table",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "at",
+      "type": "string",
+      "description": "время записи, UTC"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "forecast оценка, close итог"
+     },
+     {
+      "name": "id",
+      "type": "string",
+      "description": "номер вопроса из forecasts"
+     },
+     {
+      "name": "base",
+      "type": "number",
+      "description": "исходная вероятность"
+     },
+     {
+      "name": "estimate",
+      "type": "number",
+      "description": "наша оценка"
+     },
+     {
+      "name": "volume",
+      "type": "integer",
+      "description": "сумма ставок на рынке, доллары"
+     },
+     {
+      "name": "outcome",
+      "type": "integer",
+      "description": "итог"
+     },
+     {
+      "name": "hash",
+      "type": "string",
+      "description": "отпечаток строки"
+     }
+    ]
+   }
+  },
+  {
+   "name": "expert_positions",
+   "title": "Позиции экспертов",
+   "description": "Где эксперты расходятся: спор, место каждого на шкале, дословная цитата.",
+   "path": "csv/expert_positions.csv",
+   "type": "table",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "question",
+      "type": "string",
+      "description": "спор"
+     },
+     {
+      "name": "left",
+      "type": "string",
+      "description": "что значит -2"
+     },
+     {
+      "name": "right",
+      "type": "string",
+      "description": "что значит +2"
+     },
+     {
+      "name": "expert",
+      "type": "string",
+      "description": "эксперт"
+     },
+     {
+      "name": "position",
+      "type": "integer",
+      "description": "место от -2 до +2, наше толкование"
+     },
+     {
+      "name": "summary",
+      "type": "string",
+      "description": "суть нашими словами"
+     },
+     {
+      "name": "quote",
+      "type": "string",
+      "description": "дословная цитата"
+     },
+     {
+      "name": "quote_ru",
+      "type": "string",
+      "description": "наш перевод"
+     },
+     {
+      "name": "said",
+      "type": "string",
+      "description": "когда сказал"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "где сказал"
+     }
+    ]
+   }
+  },
+  {
+   "name": "expert_checked",
+   "title": "Проверенные прогнозы экспертов",
+   "description": "Что эксперт предсказал и чем кончилось. Из этого считается, верить ли ему.",
+   "path": "csv/expert_checked.csv",
+   "type": "table",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "expert",
+      "type": "string",
+      "description": "эксперт"
+     },
+     {
+      "name": "said",
+      "type": "string",
+      "description": "когда сказал"
+     },
+     {
+      "name": "claim",
+      "type": "string",
+      "description": "что предсказал"
+     },
+     {
+      "name": "hit",
+      "type": "integer",
+      "description": "1 сбылось, 0 нет"
+     },
+     {
+      "name": "base",
+      "type": "number",
+      "description": "вероятность события на тот день"
+     },
+     {
+      "name": "why",
+      "type": "string",
+      "description": "как решили"
+     },
+     {
+      "name": "quote",
+      "type": "string",
+      "description": "дословная цитата"
+     },
+     {
+      "name": "quote_ru",
+      "type": "string",
+      "description": "наш перевод"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "где сказал"
+     }
+    ]
+   }
+  },
+  {
+   "name": "dates_2027",
+   "title": "Даты 2027 года",
+   "description": "Что и когда произойдёт: решения, законы, выборы.",
+   "path": "csv/dates_2027.csv",
+   "type": "table",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "type": "string",
+      "description": "дата или месяц"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "страна"
+     },
+     {
+      "name": "layer",
+      "type": "string",
+      "description": "вид события"
+     },
+     {
+      "name": "event",
+      "type": "string",
+      "description": "событие"
+     },
+     {
+      "name": "meaning",
+      "type": "string",
+      "description": "что это меняет"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "источник"
+     }
+    ]
+   }
+  },
+  {
+   "name": "countries_2027",
+   "title": "Восемь стран в сравнении",
+   "description": "Цены, рост, безработица, срок жизни, убийства и доход: Россия и семь стран, куда чаще думают уехать.",
+   "path": "csv/countries_2027.csv",
+   "type": "table",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "country",
+      "type": "string",
+      "description": "страна"
+     },
+     {
+      "name": "metric",
+      "type": "string",
+      "description": "показатель"
+     },
+     {
+      "name": "value",
+      "type": "number",
+      "description": "значение"
+     },
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "единица"
+     },
+     {
+      "name": "better",
+      "type": "string",
+      "description": "low лучше меньше, high лучше больше"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "чьи данные и за какой год"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "источник"
+     }
+    ]
+   }
+  },
+  {
+   "name": "market_crashes",
+   "title": "Обвалы акций США",
+   "description": "Все падения, которые мы считаем обвалами, с 1871 года, с поправкой на цены.",
+   "path": "csv/market_crashes.csv",
+   "type": "table",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "peak",
+      "type": "string",
+      "description": "месяц вершины"
+     },
+     {
+      "name": "low",
+      "type": "string",
+      "description": "месяц дна"
+     },
+     {
+      "name": "recovered",
+      "type": "string",
+      "description": "когда вернулись к вершине"
+     },
+     {
+      "name": "drop",
+      "type": "number",
+      "description": "глубина падения, доля"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "как называют"
+     }
+    ]
+   }
+  },
+  {
+   "name": "stocks_monthly",
+   "title": "Акции США по годам и месяцам",
+   "description": "Реальный ряд цен акций, наш расчёт по данным Роберта Шиллера.",
+   "path": "csv/stocks_monthly.csv",
+   "type": "table",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "month",
+      "type": "string",
+      "description": "месяц"
+     },
+     {
+      "name": "value",
+      "type": "integer",
+      "description": "уровень с поправкой на цены"
+     }
+    ]
+   }
+  },
+  {
+   "name": "us_debt",
+   "title": "Долг США",
+   "description": "Государственный долг, все долги экономики и ставка по годам. Данные ФРС и МВФ.",
+   "path": "csv/us_debt.csv",
+   "type": "table",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "year",
+      "type": "integer",
+      "description": "год"
+     },
+     {
+      "name": "series",
+      "type": "string",
+      "description": "gov долг государства, all все долги, rate ставка"
+     },
+     {
+      "name": "value",
+      "type": "number",
+      "description": "процент"
+     }
+    ]
+   }
+  },
+  {
+   "name": "sources",
+   "title": "Источники",
+   "description": "Все источники атласа: вид, чей интерес, сколько утверждений держится на каждом.",
+   "path": "csv/sources.csv",
+   "type": "table",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "source",
+      "type": "string",
+      "description": "источник"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "вид"
+     },
+     {
+      "name": "interest",
+      "type": "string",
+      "description": "чей интерес"
+     },
+     {
+      "name": "claims",
+      "type": "integer",
+      "description": "сколько утверждений атласа опирается"
+     },
+     {
+      "name": "links",
+      "type": "integer",
+      "description": "сколько разных адресов"
+     },
+     {
+      "name": "last",
+      "type": "string",
+      "description": "самая свежая дата"
+     },
+     {
+      "name": "sites",
+      "type": "string",
+      "description": "сайты"
+     },
+     {
+      "name": "hidden",
+      "type": "string",
+      "description": "почему нет ссылки"
+     }
+    ]
+   }
+  },
+  {
+   "name": "source_links",
+   "title": "Все ссылки на источники",
+   "description": "Каждая ссылка атласа: источник, что она подтверждает, дата.",
+   "path": "csv/source_links.csv",
+   "type": "table",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "source",
+      "type": "string",
+      "description": "источник"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "вид"
+     },
+     {
+      "name": "interest",
+      "type": "string",
+      "description": "чей интерес"
+     },
+     {
+      "name": "claim",
+      "type": "string",
+      "description": "что подтверждает"
+     },
+     {
+      "name": "date",
+      "type": "string",
+      "description": "дата"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "ссылка"
+     }
+    ]
+   }
+  }
+ ]
+}
