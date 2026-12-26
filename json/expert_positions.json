@@ -84,6 +84,78 @@
   "url": "https://youtu.be/S4v0Kh2P7ac?t=6840"
  },
  {
+  "question": "Что движет историей",
+  "left": "Деньги, интересы, география",
+  "right": "Бог и чужой замысел",
+  "expert": "Джеффри Сакс",
+  "position": -1,
+  "summary": "Причины войн ищет в ошибках политиков",
+  "quote": "every conflict I study is just a mistake",
+  "quote_ru": "каждый конфликт, который я изучаю, это просто ошибка",
+  "said": "2025-02-19",
+  "url": "https://jeffsachs.org/recorded-lectures/shw6yhjhpnbf8dpfnazyjywjwdjy5l"
+ },
+ {
+  "question": "Что движет историей",
+  "left": "Деньги, интересы, география",
+  "right": "Бог и чужой замысел",
+  "expert": "Джон Миршаймер",
+  "position": -2,
+  "summary": "Страны борются за силу, остальное не важно",
+  "quote": "You want to maximize the amount of power that you have",
+  "quote_ru": "нужно накопить как можно больше силы",
+  "said": "2026-07-19",
+  "url": "https://youtu.be/OiNWSNGCTd8?t=5100"
+ },
+ {
+  "question": "Что движет историей",
+  "left": "Деньги, интересы, география",
+  "right": "Бог и чужой замысел",
+  "expert": "Янис Варуфакис",
+  "position": -2,
+  "summary": "Решает, кому принадлежат платформы",
+  "quote": "cloud capital is now the thing to own",
+  "quote_ru": "облачный капитал: вот чем теперь надо владеть",
+  "said": "2026-12-23",
+  "url": "https://youtu.be/d5Oqj89Kqys?t=2940"
+ },
+ {
+  "question": "Что движет историей",
+  "left": "Деньги, интересы, география",
+  "right": "Бог и чужой замысел",
+  "expert": "Кэтрин Остин Фиттс",
+  "position": 1,
+  "summary": "За деньгами видит духовную войну",
+  "quote": "ultimately this is a spiritual war",
+  "quote_ru": "в конечном счёте это духовная война",
+  "said": "2025-04-28",
+  "url": "https://singjupost.com/transcript-of-catherine-fitts-on-the-tucker-carlson-show/?singlepage=1"
+ },
+ {
+  "question": "Что движет историей",
+  "left": "Деньги, интересы, география",
+  "right": "Бог и чужой замысел",
+  "expert": "Наталья Зубаревич",
+  "position": -2,
+  "summary": "Верит цифрам, а не замыслам",
+  "quote": "Я оперирую строго цифрами Росстата",
+  "quote_ru": null,
+  "said": "2026-09-04",
+  "url": "https://youtu.be/5hNWIx0cF2o?t=360"
+ },
+ {
+  "question": "Что движет историей",
+  "left": "Деньги, интересы, география",
+  "right": "Бог и чужой замысел",
+  "expert": "Михаил Делягин",
+  "position": -1,
+  "summary": "Всё решают деньги и те, кто на них наживается",
+  "quote": "ограничивающие аппетиты финансовых спекулянтов",
+  "quote_ru": null,
+  "said": "2026-12-03",
+  "url": "https://t.me/delyagin/41748"
+ },
+ {
   "question": "Близок ли конец света",
   "left": "Нет",
   "right": "Да, буквально",
@@ -156,6 +228,18 @@
   "url": "https://youtu.be/HgYo1KjbYXQ?t=7020"
  },
  {
+  "question": "Близок ли конец света",
+  "left": "Нет",
+  "right": "Да, буквально",
+  "expert": "Кэтрин Остин Фиттс",
+  "position": 1,
+  "summary": "Ждёт большой катастрофы, какие, по её словам, уже бывали",
+  "quote": "every 10,000, 12,000 years, we have, you know, some kind of huge disaster",
+  "quote_ru": "каждые 10–12 тысяч лет происходит какая-то огромная катастрофа",
+  "said": "2025-04-28",
+  "url": "https://singjupost.com/transcript-of-catherine-fitts-on-the-tucker-carlson-show/?singlepage=1"
+ },
+ {
   "question": "Будет ли большая война с Ираном",
   "left": "Не будет",
   "right": "Будет или не закончится",
@@ -192,6 +276,30 @@
   "url": "https://youtu.be/dl2lnJWW_hk?t=60"
  },
  {
+  "question": "Будет ли большая война с Ираном",
+  "left": "Не будет",
+  "right": "Будет или не закончится",
+  "expert": "Джеффри Сакс",
+  "position": -2,
+  "summary": "Большой войны больше не ждёт",
+  "quote": "no uh resumption of full scale fighting",
+  "quote_ru": "полномасштабные бои не возобновятся",
+  "said": "2026-12-20",
+  "url": "https://youtu.be/xBUn7OWs9Sc?t=120"
+ },
+ {
+  "question": "Будет ли большая война с Ираном",
+  "left": "Не будет",
+  "right": "Будет или не закончится",
+  "expert": "Джон Миршаймер",
+  "position": -1,
+  "summary": "У США не хватит снарядов на вторую кампанию",
+  "quote": "we don't have enough munitions to engage in another 40-day air campaign against Iran",
+  "quote_ru": "у нас не хватит боеприпасов на ещё одну сорокадневную воздушную кампанию против Ирана",
+  "said": "2026-12-23",
+  "url": "https://youtu.be/1JmnNw0SC4U?t=360"
+ },
+ {
   "question": "Будет ли война России с Европой",
   "left": "Не готовы",
   "right": "Скоро",
@@ -226,6 +334,30 @@
   "quote_ru": null,
   "said": "2024-10-24",
   "url": "https://youtu.be/T8tiovbul5U?t=2220"
+ },
+ {
+  "question": "Будет ли война России с Европой",
+  "left": "Не готовы",
+  "right": "Скоро",
+  "expert": "Джон Миршаймер",
+  "position": -2,
+  "summary": "России, по его мнению, не хватит на это сил",
+  "quote": "they don't even have the military capability to do that",
+  "quote_ru": "у них даже нет для этого военных возможностей",
+  "said": "2025-07-30",
+  "url": "https://youtu.be/2VXbY4V7LCk?t=540"
+ },
+ {
+  "question": "Будет ли война России с Европой",
+  "left": "Не готовы",
+  "right": "Скоро",
+  "expert": "Михаил Делягин",
+  "position": 0,
+  "summary": "Европа хочет войны, но, скорее всего, не успеет",
+  "quote": "Они просто не успеют, рассыпаются быстрее",
+  "quote_ru": null,
+  "said": "2026-12-20",
+  "url": "https://t.me/delyagin/41955"
  },
  {
   "question": "Трамп",
@@ -312,6 +444,30 @@
   "url": "https://t.me/khazinml/14260"
  },
  {
+  "question": "Трамп",
+  "left": "Предатель, опасен",
+  "right": "Союзник",
+  "expert": "Джон Миршаймер",
+  "position": -1,
+  "summary": "Считает год Трампа провальным",
+  "quote": "this past year has been a disaster for President Trump",
+  "quote_ru": "прошедший год стал катастрофой для президента Трампа",
+  "said": "2026-12-22",
+  "url": "https://youtu.be/muyC5i7p5Ag?t=1080"
+ },
+ {
+  "question": "Трамп",
+  "left": "Предатель, опасен",
+  "right": "Союзник",
+  "expert": "Кэтрин Остин Фиттс",
+  "position": -1,
+  "summary": "Винит его в том, что «решётка» растёт быстрее",
+  "quote": "has been pushing the digital control grid, you know, very hard, very fast",
+  "quote_ru": "продвигает цифровую решётку контроля очень сильно и очень быстро",
+  "said": "2026-11-21",
+  "url": "https://youtu.be/Z7egCSu2qz8?t=1320"
+ },
+ {
   "question": "Путин",
   "left": "Против",
   "right": "За",
@@ -346,6 +502,42 @@
   "quote_ru": null,
   "said": "2025-10-11",
   "url": "https://youtu.be/fqrI_3oPpAQ?t=3240"
+ },
+ {
+  "question": "Путин",
+  "left": "Против",
+  "right": "За",
+  "expert": "Янис Варуфакис",
+  "position": -2,
+  "summary": "Называет военным преступником",
+  "quote": "I think Putin is a war criminal",
+  "quote_ru": "я считаю Путина военным преступником",
+  "said": "2022-12-19",
+  "url": "https://youtu.be/AmqPmqfRbDI?t=360"
+ },
+ {
+  "question": "Путин",
+  "left": "Против",
+  "right": "За",
+  "expert": "Джон Миршаймер",
+  "position": 1,
+  "summary": "Уважает как стратега",
+  "quote": "He is a first class strategist",
+  "quote_ru": "он первоклассный стратег",
+  "said": "2025-07-30",
+  "url": "https://youtu.be/2VXbY4V7LCk?t=600"
+ },
+ {
+  "question": "Путин",
+  "left": "Против",
+  "right": "За",
+  "expert": "Джеффри Сакс",
+  "position": 0,
+  "summary": "Защитником Путина себя не считает",
+  "quote": "I'm not Putin's puppet. I'm not Putin's apologist",
+  "quote_ru": "я не марионетка Путина и не его защитник",
+  "said": "2025-02-19",
+  "url": "https://youtu.be/K-t4gO1jdTY?t=180"
  },
  {
   "question": "Искусственный интеллект",
@@ -432,6 +624,30 @@
   "url": "https://youtu.be/7gwIxR5FV9w?t=1080"
  },
  {
+  "question": "Искусственный интеллект",
+  "left": "Угроза",
+  "right": "Польза",
+  "expert": "Михаил Делягин",
+  "position": 0,
+  "summary": "Пузырь лопнет, а польза останется",
+  "quote": "Пузырь лопнет, а искусственный интеллект останется",
+  "quote_ru": null,
+  "said": "2026-11-24",
+  "url": "https://t.me/delyagin/41648"
+ },
+ {
+  "question": "Искусственный интеллект",
+  "left": "Угроза",
+  "right": "Польза",
+  "expert": "Наталья Зубаревич",
+  "position": 0,
+  "summary": "На стройке не поможет, а конторскую работу заменит",
+  "quote": "никакой искусственный интеллект вам не поможет",
+  "quote_ru": null,
+  "said": "2026-05-22",
+  "url": "https://youtu.be/Vj2giIsBH2Q?t=4440"
+ },
+ {
   "question": "Израиль",
   "left": "Против его политики",
   "right": "За",
@@ -478,6 +694,42 @@
   "quote_ru": "сионизм это движение нечестивых евреев из России, Польши и остальной Восточной Европы, которые приехали в Израиль",
   "said": "2026-10-21",
   "url": "https://youtu.be/S4v0Kh2P7ac?t=1680"
+ },
+ {
+  "question": "Израиль",
+  "left": "Против его политики",
+  "right": "За",
+  "expert": "Джеффри Сакс",
+  "position": -2,
+  "summary": "Называет государством апартеида",
+  "quote": "you can't go on with one apartheid state",
+  "quote_ru": "нельзя жить дальше с одним государством апартеида",
+  "said": "2026-12-25",
+  "url": "https://youtu.be/nRHxg-Hctew?t=960"
+ },
+ {
+  "question": "Израиль",
+  "left": "Против его политики",
+  "right": "За",
+  "expert": "Джон Миршаймер",
+  "position": -2,
+  "summary": "Называет государством апартеида",
+  "quote": "because we say Israel is an apartheid state",
+  "quote_ru": "потому что мы говорим, что Израиль государство апартеида",
+  "said": "2024-11-03",
+  "url": "https://youtu.be/wPA1orNv6SQ?t=4500"
+ },
+ {
+  "question": "Израиль",
+  "left": "Против его политики",
+  "right": "За",
+  "expert": "Янис Варуфакис",
+  "position": -2,
+  "summary": "Говорит о геноциде палестинцев",
+  "quote": "what the Israeli state is doing, eradicating the Palestinians with the genocide",
+  "quote_ru": "то, что делает израильское государство, уничтожая палестинцев геноцидом",
+  "said": "2026-12-08",
+  "url": "https://youtu.be/k9I3ANQCw_k?t=900"
  },
  {
   "question": "Доллар и порядок, который держат США",
@@ -552,6 +804,66 @@
   "url": "https://youtu.be/nsE13fvjz18?t=960"
  },
  {
+  "question": "Доллар и порядок, который держат США",
+  "left": "Устоит",
+  "right": "Рухнет",
+  "expert": "Джеффри Сакс",
+  "position": 1,
+  "summary": "Доллар ослабнет за десять лет",
+  "quote": "the role of the dollar will be much much less than it is today",
+  "quote_ru": "роль доллара будет намного меньше, чем сегодня",
+  "said": "2023-02-12",
+  "url": "https://youtu.be/yQzDJWpGSac?t=3540"
+ },
+ {
+  "question": "Доллар и порядок, который держат США",
+  "left": "Устоит",
+  "right": "Рухнет",
+  "expert": "Джон Миршаймер",
+  "position": -1,
+  "summary": "США останутся очень сильными",
+  "quote": "the long-term future for the United States in terms of raw power looks quite good",
+  "quote_ru": "будущее Соединённых Штатов, если говорить о чистой силе, выглядит неплохо",
+  "said": "2025-07-30",
+  "url": "https://youtu.be/2VXbY4V7LCk?t=7500"
+ },
+ {
+  "question": "Доллар и порядок, который держат США",
+  "left": "Устоит",
+  "right": "Рухнет",
+  "expert": "Янис Варуфакис",
+  "position": 1,
+  "summary": "Вечно так не будет, но срока он не знает",
+  "quote": "it can't last forever. There's no doubt about that",
+  "quote_ru": "это не может длиться вечно, тут нет сомнений",
+  "said": "2026-12-10",
+  "url": "https://youtu.be/SSuZsSkkgsM?t=600"
+ },
+ {
+  "question": "Доллар и порядок, который держат США",
+  "left": "Устоит",
+  "right": "Рухнет",
+  "expert": "Кэтрин Остин Фиттс",
+  "position": -1,
+  "summary": "Спорит с теми, кто ждёт обвала доллара",
+  "quote": "I was fighting with the you know, the old guys who says the dollar is going to collapse",
+  "quote_ru": "я спорила со стариками, которые говорят, что доллар рухнет",
+  "said": "2026-11-06",
+  "url": "https://youtu.be/VU_gCXwNOL4?t=3180"
+ },
+ {
+  "question": "Доллар и порядок, который держат США",
+  "left": "Устоит",
+  "right": "Рухнет",
+  "expert": "Михаил Делягин",
+  "position": 1,
+  "summary": "Мировая депрессия, по его словам, уже началась",
+  "quote": "Мы уже практически в ней",
+  "quote_ru": null,
+  "said": "2026-11-24",
+  "url": "https://t.me/delyagin/41648"
+ },
+ {
   "question": "Лондон как скрытый противник",
   "left": "Не видит",
   "right": "Главный противник",
@@ -600,6 +912,18 @@
   "url": "https://youtu.be/iqcFW_dXB8E?t=60"
  },
  {
+  "question": "Лондон как скрытый противник",
+  "left": "Не видит",
+  "right": "Главный противник",
+  "expert": "Михаил Делягин",
+  "position": 1,
+  "summary": "Видит руку Лондона в войне с Ираном",
+  "quote": "Именно англичане, собственно, всю эту войну и спровоцировали",
+  "quote_ru": null,
+  "said": "2026-07-24",
+  "url": "https://t.me/delyagin/40339"
+ },
+ {
   "question": "Евросоюз",
   "left": "Распадётся или бессилен",
   "right": "Устоит",
@@ -646,5 +970,41 @@
   "quote_ru": null,
   "said": "2024-03-19",
   "url": "https://youtu.be/6Cg0JYlOkgg?t=1080"
+ },
+ {
+  "question": "Евросоюз",
+  "left": "Распадётся или бессилен",
+  "right": "Устоит",
+  "expert": "Янис Варуфакис",
+  "position": -1,
+  "summary": "Евросоюз слабеет и тонет медленно",
+  "quote": "we're becoming geopolitically irrelevant",
+  "quote_ru": "мы перестаём что-либо значить в мировой политике",
+  "said": "2026-12-08",
+  "url": "https://youtu.be/IuWzZ8ECsiE?t=2640"
+ },
+ {
+  "question": "Евросоюз",
+  "left": "Распадётся или бессилен",
+  "right": "Устоит",
+  "expert": "Джон Миршаймер",
+  "position": 1,
+  "summary": "Не исчезнет",
+  "quote": "I don't think the European Union is going to disappear",
+  "quote_ru": "не думаю, что Европейский союз исчезнет",
+  "said": "2020-02-14",
+  "url": "https://youtu.be/bsyviRBYGKE?t=420"
+ },
+ {
+  "question": "Евросоюз",
+  "left": "Распадётся или бессилен",
+  "right": "Устоит",
+  "expert": "Михаил Делягин",
+  "position": -2,
+  "summary": "Рассыпается",
+  "quote": "рассыпаются быстрее",
+  "quote_ru": null,
+  "said": "2026-12-20",
+  "url": "https://t.me/delyagin/41955"
  }
 ]
