@@ -13,7 +13,8 @@
   "estimate": 0.1958,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.195
+  "first_base": 0.195,
+  "base_url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
  },
  {
   "id": "ua-ceasefire-dec",
@@ -29,7 +30,8 @@
   "estimate": 0.3617,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.365
+  "first_base": 0.365,
+  "base_url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
  },
  {
   "id": "putin-zelensky",
@@ -45,7 +47,8 @@
   "estimate": 0.165,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.17
+  "first_base": 0.17,
+  "base_url": "https://polymarket.com/event/will-putin-meet-with-zelenskyy-by"
  },
  {
   "id": "zelensky-out-jun",
@@ -61,7 +64,8 @@
   "estimate": 0.145,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.15
+  "first_base": 0.15,
+  "base_url": "https://polymarket.com/event/zelenskyy-out-as-ukraine-president-by-june-30-2027"
  },
  {
   "id": "ru-eu-strike",
@@ -77,7 +81,8 @@
   "estimate": 0.4175,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.385
+  "first_base": 0.385,
+  "base_url": "https://polymarket.com/event/russia-military-action-against-eu-country-byptptpt"
  },
  {
   "id": "ru-invade-other",
@@ -93,7 +98,8 @@
   "estimate": 0.215,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.175
+  "first_base": 0.175,
+  "base_url": "https://polymarket.com/event/will-russia-invade-another-country-in-2026"
  },
  {
   "id": "us-invade-iran",
@@ -109,7 +115,8 @@
   "estimate": 0.2248,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.215
+  "first_base": 0.215,
+  "base_url": "https://polymarket.com/event/will-the-us-invade-iran-byptptpt"
  },
  {
   "id": "il-ir-truce",
@@ -125,7 +132,8 @@
   "estimate": 0.3486,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.35
+  "first_base": 0.35,
+  "base_url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126"
  },
  {
   "id": "us-blockade-end-jun",
@@ -141,7 +149,8 @@
   "estimate": 0.425,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.43
+  "first_base": 0.43,
+  "base_url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080"
  },
  {
   "id": "hormuz-deal",
@@ -157,7 +166,8 @@
   "estimate": 0.4121,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.435
+  "first_base": 0.435,
+  "base_url": "https://polymarket.com/event/us-iran-hormuz-agreement-byptptpt-20260803235957575"
  },
  {
   "id": "cn-tw-invade",
@@ -173,7 +183,8 @@
   "estimate": 0.0584,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.065
+  "first_base": 0.065,
+  "base_url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027"
  },
  {
   "id": "cn-tw-blockade",
@@ -189,7 +200,8 @@
   "estimate": 0.0856,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.1
+  "first_base": 0.1,
+  "base_url": "https://polymarket.com/event/will-china-blockade-taiwan-by-in-2026"
  },
  {
   "id": "ru-mobilization",
@@ -205,7 +217,8 @@
   "estimate": 0.25,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.25
+  "first_base": 0.25,
+  "base_url": "http://publication.pravo.gov.ru/Document/View/0001202209210001"
  },
  {
   "id": "ru-exit-ban",
@@ -221,7 +234,8 @@
   "estimate": 0.0833,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.0833
+  "first_base": 0.0833,
+  "base_url": "https://kazan.aif.ru/society/elektronnye-povestki-v-tatarstane-2026-chto-delat-i-chem-grozit-neyavka"
  },
  {
   "id": "putin-out-jun",
@@ -237,7 +251,8 @@
   "estimate": 0.065,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.065
+  "first_base": 0.065,
+  "base_url": "https://polymarket.com/event/putin-out-before-2027"
  },
  {
   "id": "putin-end-2027",
@@ -253,7 +268,8 @@
   "estimate": 0.9132,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.9393
+  "first_base": 0.9393,
+  "base_url": "https://manifold.markets/AmmonLam/will-vladimir-putin-be-president-of-ac7cfc0b58ed"
  },
  {
   "id": "ru-rate-below-14",
@@ -269,7 +285,8 @@
   "estimate": 0.6071,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.6071
+  "first_base": 0.6071,
+  "base_url": "https://www.cbr.ru/hd_base/infl/"
  },
  {
   "id": "ru-cpi-above-55",
@@ -285,7 +302,8 @@
   "estimate": 0.6071,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.6071
+  "first_base": 0.6071,
+  "base_url": "https://www.cbr.ru/hd_base/infl/"
  },
  {
   "id": "ru-gdp-fall",
@@ -301,7 +319,8 @@
   "estimate": 0.1607,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.1607
+  "first_base": 0.1607,
+  "base_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RU"
  },
  {
   "id": "rub-below-75",
@@ -317,7 +336,8 @@
   "estimate": 0.2536,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.2536
+  "first_base": 0.2536,
+  "base_url": "https://www.interfax.ru/business/1134399"
  },
  {
   "id": "rub-75-100",
@@ -333,7 +353,8 @@
   "estimate": 0.4485,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.4485
+  "first_base": 0.4485,
+  "base_url": "https://www.interfax.ru/business/1134399"
  },
  {
   "id": "rub-above-100",
@@ -349,7 +370,8 @@
   "estimate": 0.2979,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.2979
+  "first_base": 0.2979,
+  "base_url": "https://www.interfax.ru/business/1134399"
  },
  {
   "id": "ru-births-fall",
@@ -365,7 +387,8 @@
   "estimate": 0.9583,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.9583
+  "first_base": 0.9583,
+  "base_url": "https://en.wikipedia.org/wiki/Demographics_of_Russia"
  },
  {
   "id": "us-recession",
@@ -381,7 +404,8 @@
   "estimate": 0.3081,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.305
+  "first_base": 0.305,
+  "base_url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760"
  },
  {
   "id": "spx-bear-mar",
@@ -397,7 +421,8 @@
   "estimate": 0.2145,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.195
+  "first_base": 0.195,
+  "base_url": "https://polymarket.com/event/sp-500-bear-market-by"
  },
  {
   "id": "spx-above-8200",
@@ -413,7 +438,8 @@
   "estimate": 0.4103,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.4242
+  "first_base": 0.4242,
+  "base_url": "https://manifold.markets/bessarabov/will-sp-500-increase-in-2027-next-y"
  },
  {
   "id": "us30y-6",
@@ -429,7 +455,8 @@
   "estimate": 0.4464,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.4464
+  "first_base": 0.4464,
+  "base_url": "https://finance.yahoo.com/quote/%5ETYX/"
  },
  {
   "id": "fed-jan-hike",
@@ -445,7 +472,8 @@
   "estimate": 0.885,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.885
+  "first_base": 0.885,
+  "base_url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
  },
  {
   "id": "fed-no-cuts",
@@ -461,7 +489,8 @@
   "estimate": 0.465,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.495
+  "first_base": 0.495,
+  "base_url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2027"
  },
  {
   "id": "trump-removed",
@@ -477,7 +506,8 @@
   "estimate": 0.1912,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.2055
+  "first_base": 0.2055,
+  "base_url": "https://polymarket.com/event/trump-impeached-and-removed-before-2028"
  },
  {
   "id": "btc-100k",
@@ -493,7 +523,8 @@
   "estimate": 0.275,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.275
+  "first_base": 0.275,
+  "base_url": "https://polymarket.com/event/when-will-bitcoin-hit-100k"
  },
  {
   "id": "gold-above-4500",
@@ -509,7 +540,8 @@
   "estimate": 0.2654,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.2654
+  "first_base": 0.2654,
+  "base_url": "https://finance.yahoo.com/"
  },
  {
   "id": "gold-below-3000",
@@ -525,7 +557,8 @@
   "estimate": 0.2803,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.2803
+  "first_base": 0.2803,
+  "base_url": "https://finance.yahoo.com/"
  },
  {
   "id": "brent-below-60",
@@ -541,7 +574,8 @@
   "estimate": 0.2772,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.3006
+  "first_base": 0.3006,
+  "base_url": "https://www.oilandgasmiddleeast.com/news/eia-brent-forecast-2027"
  },
  {
   "id": "oil-ath",
@@ -557,7 +591,8 @@
   "estimate": 0.2242,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.205
+  "first_base": 0.205,
+  "base_url": "https://polymarket.com/event/crude-oil-all-time-high-by"
  },
  {
   "id": "oracle-downgrade",
@@ -573,7 +608,8 @@
   "estimate": 0.6899,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.665
+  "first_base": 0.665,
+  "base_url": "https://polymarket.com/event/which-ai-companies-get-a-credit-downgrade-before-2028"
  },
  {
   "id": "fr-lepen",
@@ -589,7 +625,8 @@
   "estimate": 0.4995,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.4985
+  "first_base": 0.4985,
+  "base_url": "https://polymarket.com/event/next-french-presidential-election"
  },
  {
   "id": "fr-lisnard",
@@ -605,7 +642,8 @@
   "estimate": 0.2935,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.2955
+  "first_base": 0.2955,
+  "base_url": "https://polymarket.com/event/next-french-presidential-election"
  },
  {
   "id": "fr-melenchon",
@@ -621,7 +659,8 @@
   "estimate": 0.105,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.105
+  "first_base": 0.105,
+  "base_url": "https://polymarket.com/event/next-french-presidential-election"
  },
  {
   "id": "fr-other",
@@ -637,7 +676,8 @@
   "estimate": 0.102,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.101
+  "first_base": 0.101,
+  "base_url": "https://polymarket.com/event/next-french-presidential-election"
  },
  {
   "id": "merz-out",
@@ -653,7 +693,8 @@
   "estimate": 0.25,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.255
+  "first_base": 0.255,
+  "base_url": "https://polymarket.com/event/friedrich-merz-out-as-chancellor-of-germany-before-2027"
  },
  {
   "id": "m8-quake",
@@ -669,7 +710,8 @@
   "estimate": 0.5449,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.5449
+  "first_base": 0.5449,
+  "base_url": "https://earthquake.usgs.gov/earthquakes/search/"
  },
  {
   "id": "hottest-year",
@@ -685,7 +727,8 @@
   "estimate": 0.7,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.7
+  "first_base": 0.7,
+  "base_url": "https://data.giss.nasa.gov/gistemp/"
  },
  {
   "id": "pheic",
@@ -701,7 +744,8 @@
   "estimate": 0.4048,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.4048
+  "first_base": 0.4048,
+  "base_url": "https://en.wikipedia.org/wiki/Public_health_emergency_of_international_concern"
  },
  {
   "id": "blackout-30m",
@@ -717,7 +761,8 @@
   "estimate": 0.4808,
   "outcome": null,
   "first_date": "2026-12-25",
-  "first_base": 0.4524
+  "first_base": 0.4524,
+  "base_url": "https://en.wikipedia.org/wiki/List_of_major_power_outages"
  },
  {
   "id": "ai-agi-openai",
@@ -733,7 +778,8 @@
   "estimate": 0.405,
   "outcome": null,
   "first_date": "2026-12-26",
-  "first_base": 0.405
+  "first_base": 0.405,
+  "base_url": "https://polymarket.com/event/openai-announces-it-has-achieved-agi-before-2028"
  },
  {
   "id": "ai-openai-ipo-jun",
@@ -749,7 +795,8 @@
   "estimate": 0.635,
   "outcome": null,
   "first_date": "2026-12-26",
-  "first_base": 0.635
+  "first_base": 0.635,
+  "base_url": "https://polymarket.com/event/openai-ipo-by"
  },
  {
   "id": "ai-us-law",
@@ -765,7 +812,8 @@
   "estimate": 0.66,
   "outcome": null,
   "first_date": "2026-12-26",
-  "first_base": 0.66
+  "first_base": 0.66,
+  "base_url": "https://polymarket.com/event/us-enacts-ai-safety-bill-before-2027"
  },
  {
   "id": "ai-us-cn-deal",
@@ -781,7 +829,8 @@
   "estimate": 0.33,
   "outcome": null,
   "first_date": "2026-12-26",
-  "first_base": 0.33
+  "first_base": 0.33,
+  "base_url": "https://polymarket.com/event/us-x-china-ai-safety-agreement-by"
  },
  {
   "id": "ai-nvidia-4t",
@@ -797,7 +846,8 @@
   "estimate": 0.605,
   "outcome": null,
   "first_date": "2026-12-26",
-  "first_base": 0.605
+  "first_base": 0.605,
+  "base_url": "https://polymarket.com/event/nvidia-market-cap-above-4t-end-of-2027"
  },
  {
   "id": "us-unemployment-5",
@@ -813,7 +863,8 @@
   "estimate": 0.2089,
   "outcome": null,
   "first_date": "2026-12-26",
-  "first_base": 0.2089
+  "first_base": 0.2089,
+  "base_url": "https://fred.stlouisfed.org/series/UNRATE"
  },
  {
   "id": "tech-layoffs-250k",
@@ -829,7 +880,8 @@
   "estimate": 0.5362,
   "outcome": null,
   "first_date": "2026-12-26",
-  "first_base": 0.5362
+  "first_base": 0.5362,
+  "base_url": "https://manifold.markets/Xiphias/will-there-be-250k-tech-layoffs-in"
  },
  {
   "id": "ru-unemployment-up",
@@ -845,7 +897,8 @@
   "estimate": 0.2407,
   "outcome": null,
   "first_date": "2026-12-26",
-  "first_base": 0.2407
+  "first_base": 0.2407,
+  "base_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.NE.ZS?locations=RU"
  },
  {
   "id": "cy-schengen",
@@ -861,7 +914,8 @@
   "estimate": 0.575,
   "outcome": null,
   "first_date": "2026-12-26",
-  "first_base": 0.575
+  "first_base": 0.575,
+  "base_url": "https://polymarket.com/event/cyprus-becomes-a-full-schengen-member-before-2028"
  },
  {
   "id": "cy-talks",
@@ -877,7 +931,8 @@
   "estimate": 0.1875,
   "outcome": null,
   "first_date": "2026-12-26",
-  "first_base": 0.1875
+  "first_base": 0.1875,
+  "base_url": "https://en.wikipedia.org/wiki/Cyprus_problem"
  },
  {
   "id": "trnc-pm-out",
@@ -893,7 +948,8 @@
   "estimate": 0.3605,
   "outcome": null,
   "first_date": "2026-12-26",
-  "first_base": 0.3605
+  "first_base": 0.3605,
+  "base_url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Northern_Cyprus"
  },
  {
   "id": "rs-visa-ru",
@@ -909,7 +965,8 @@
   "estimate": 0.0833,
   "outcome": null,
   "first_date": "2026-12-26",
-  "first_base": 0.0833
+  "first_base": 0.0833,
+  "base_url": "https://iz.ru/2185761/2026-10-17/v-serbii-iskliuchili-vvedenie-viz-dlia-grazhdan-rossii"
  },
  {
   "id": "cn-visa-free-2028",
@@ -925,7 +982,8 @@
   "estimate": 0.75,
   "outcome": null,
   "first_date": "2026-12-26",
-  "first_base": 0.75
+  "first_base": 0.75,
+  "base_url": "https://www.kommersant.ru/doc/8831968"
  },
  {
   "id": "eu-tourist-ban",
@@ -941,7 +999,8 @@
   "estimate": 0.0833,
   "outcome": null,
   "first_date": "2026-12-26",
-  "first_base": 0.0833
+  "first_base": 0.0833,
+  "base_url": "https://www.kommersant.ru/doc/9206085"
  },
  {
   "id": "eu-deposit-lift",
@@ -957,6 +1016,7 @@
   "estimate": 0.0833,
   "outcome": null,
   "first_date": "2026-12-26",
-  "first_base": 0.0833
+  "first_base": 0.0833,
+  "base_url": "https://www.rbc.ru/finances/17/12/2026/6b23f8dc8d170ab6ce3410e9"
  }
 ]
