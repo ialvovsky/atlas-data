@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this dataset as below."
+type: dataset
+title: "Atlas of forecasts 2027 (Атлас прогнозов)"
+authors:
+  - family-names: Alvovsky
+    given-names: Ivan
+version: "2026-12-26"
+date-released: "2026-12-26"
+url: "https://atlas.alvovsky.ru"
+repository-code: "https://github.com/ialvovsky/atlas-data"
+license: CC-BY-4.0

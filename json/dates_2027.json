@@ -1,0 +1,370 @@
+[
+ {
+  "date": "2027-01",
+  "country": "мир",
+  "layer": "природа",
+  "event": "Очень сильный Эль-Ниньо: тёплая вода в Тихом океане меняет погоду и урожаи. По прогнозу метеослужбы США (NOAA) от 10 декабря продержится до марта и ослабеет весной",
+  "meaning": "Неурожай в Азии и Америке поднимает мировые цены на еду, а год становится жарче.",
+  "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.pdf"
+ },
+ {
+  "date": "2027-01",
+  "country": "ЕС",
+  "layer": "повестки 2030 и 2050",
+  "event": "ЕС: страны весь год вводят цифровые кошельки личности (EUDI)",
+  "meaning": "Документы, а потом и платежи уходят в приложение: государству проще видеть и ограничивать операции.",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/eudi-regulation"
+ },
+ {
+  "date": "2027-01-01",
+  "country": "Россия",
+  "layer": "деньги и быт",
+  "event": "Банки сами удерживают НДФЛ с процентов по вкладам; не облагаются 160 000 ₽ за год",
+  "meaning": "Доход по вкладам станет меньше на налог, если проценты за год больше 160 000 ₽.",
+  "url": "https://www.amic.ru/news/denezhnye-perevody-vyplaty-i-samokaty-chto-izmenitsya-v-zhizni-rossiyan-v-2027-godu-599318"
+ },
+ {
+  "date": "2027-01-01",
+  "country": "Россия",
+  "layer": "деньги и быт",
+  "event": "ЦБ передаёт ФНС сведения о счетах с признаками незаявленного дохода",
+  "meaning": "Регулярные поступления на карту без пояснений могут вызвать вопросы налоговой.",
+  "url": "https://www.amic.ru/news/denezhnye-perevody-vyplaty-i-samokaty-chto-izmenitsya-v-zhizni-rossiyan-v-2027-godu-599318"
+ },
+ {
+  "date": "2027-01-01",
+  "country": "Россия",
+  "layer": "деньги и быт",
+  "event": "Патент доступен при доходе до 15 млн ₽ (было 20 млн)",
+  "meaning": "При доходе выше 15 млн ₽ придётся перейти на другой налог, он дороже.",
+  "url": "https://rb.ru/article/nalogi-2027/"
+ },
+ {
+  "date": "2027-01-01",
+  "country": "Россия",
+  "layer": "деньги и быт",
+  "event": "ФАС начинает штрафовать за рекламу в Telegram и YouTube, юрлицам 100-500 тыс. ₽",
+  "meaning": "Размещать рекламу в Telegram и YouTube станет рискованно, каналы лишатся части дохода.",
+  "url": "https://www.amic.ru/news/denezhnye-perevody-vyplaty-i-samokaty-chto-izmenitsya-v-zhizni-rossiyan-v-2027-godu-599318"
+ },
+ {
+  "date": "2027-01-01",
+  "country": "Республика Кипр",
+  "layer": "двери",
+  "event": "Республика Кипр: часть видов на жительство продлевают только через интернет",
+  "meaning": "Лично документы на эти категории больше не примут: заранее нужна учётная запись на портале gov.cy.",
+  "url": "https://cyprus-mail.com/2026/12/23/third-country-nationals-in-cyprus-to-renew-selected-permits-online-from-january"
+ },
+ {
+  "date": "2027-01-01",
+  "country": "Испания",
+  "layer": "двери",
+  "event": "Испания: для визы удалённого работника нужен доход от 3001 € в месяц. Было 2849 €",
+  "meaning": "Дверь открыта, но стоит дороже: порог растёт вместе с минимальной зарплатой.",
+  "url": "https://www.thelocal.es/20261103/how-much-will-i-need-to-earn-to-apply-for-spains-digital-nomad-visa-in-2027"
+ },
+ {
+  "date": "2027-01-07",
+  "country": "Сербия",
+  "layer": "двери",
+  "event": "Сербия: европейские компании должны закончить дела с API Bank",
+  "meaning": "В этом банке держат деньги многие россияне. Новые счета он уже не открывает, наличные выдаёт с перебоями.",
+  "url": "https://lenta.ru/news/2026/12/25/so-schetami-esche-odnogo-populyarnogo-u-rossiyan-serbskogo-banka-voznikli-serieznye-problemy/"
+ },
+ {
+  "date": "2027-01-09",
+  "country": "Северный Кипр",
+  "layer": "где жить",
+  "event": "Северный Кипр: парламент голосует о доверии правительству Инджирли. У двух партий коалиции 28 мест из 50",
+  "meaning": "От нового правительства зависят правила вида на жительство и покупки жилья. Запас в три голоса небольшой.",
+  "url": "https://www.haber7.com/dunya/haber/3688030-kktcde-yeni-donem-koalisyon-hukumeti-onaylandi"
+ },
+ {
+  "date": "2027-01-18",
+  "country": "мир",
+  "layer": "политика и санкции",
+  "event": "Давос: ежегодная встреча политиков и глав корпораций (Всемирный экономический форум)",
+  "meaning": "Перед встречей выходит отчёт о главных рисках года: с ним можно сверить наши прогнозы.",
+  "url": "https://www.davos.ch/en/experience/events/world-economic-forum-annual-meeting-2027"
+ },
+ {
+  "date": "2027-01-26",
+  "country": "США",
+  "layer": "ставки ЦБ и ФРС",
+  "event": "ФРС США: решение по ставке",
+  "meaning": "От ставки зависят доллар, акции и золото: снижение их обычно поддерживает.",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+ },
+ {
+  "date": "2027-02-01",
+  "country": "Россия",
+  "layer": "деньги и быт",
+  "event": "Страховые пенсии выше примерно на 6,8%; маткапитал на первого ребёнка около 778,5 тыс. ₽",
+  "meaning": "Пенсия вырастет, но если цены растут быстрее, покупать на неё можно меньше.",
+  "url": "https://www.amic.ru/news/denezhnye-perevody-vyplaty-i-samokaty-chto-izmenitsya-v-zhizni-rossiyan-v-2027-godu-599318"
+ },
+ {
+  "date": "2027-02-12",
+  "country": "Россия",
+  "layer": "ставки ЦБ и ФРС",
+  "event": "ЦБ РФ: решение по ключевой ставке и новый прогноз",
+  "meaning": "От ключевой ставки зависят проценты по вкладам и кредитам и курс рубля.",
+  "url": "https://www.cbr.ru/dkp/cal_mp/"
+ },
+ {
+  "date": "2027-03",
+  "country": "Кипр",
+  "layer": "где жить",
+  "event": "Кипр: лидеры двух общин отчитываются перед ООН о новых пропускных пунктах. Затем ждут встречу с новым генсеком",
+  "meaning": "Если отчёт примут, могут объявить о возобновлении переговоров. От них зависит, что станет с недвижимостью на севере острова.",
+  "url": "https://cyprus-mail.com/2026/12/23/negotiators-meet-to-review-next-steps"
+ },
+ {
+  "date": "2027-03",
+  "country": "ЕС",
+  "layer": "двери",
+  "event": "ЕС: Еврокомиссия готовит новые визовые правила для россиян",
+  "meaning": "Туристический шенген станет получить труднее. Вида на жительство это прямо не касается.",
+  "url": "https://www.kommersant.ru/doc/9206085"
+ },
+ {
+  "date": "2027-03-01",
+  "country": "Россия",
+  "layer": "деньги и быт",
+  "event": "Банки и операторы возмещают украденное мошенниками, если сами нарушили правила защиты",
+  "meaning": "Украденные деньги станет проще вернуть, если банк или оператор нарушил правила.",
+  "url": "https://www.amic.ru/news/denezhnye-perevody-vyplaty-i-samokaty-chto-izmenitsya-v-zhizni-rossiyan-v-2027-godu-599318"
+ },
+ {
+  "date": "2027-03-01",
+  "country": "Россия",
+  "layer": "деньги и быт",
+  "event": "База IMEI (номеров телефонов): операторы за месяц вносят в неё уже работающие аппараты",
+  "meaning": "Телефон, которого нет в базе, может остаться без связи.",
+  "url": "https://www.amic.ru/news/denezhnye-perevody-vyplaty-i-samokaty-chto-izmenitsya-v-zhizni-rossiyan-v-2027-godu-599318"
+ },
+ {
+  "date": "2027-03-01",
+  "country": "Россия",
+  "layer": "ИИ и работа",
+  "event": "Россия: по закону об искусственном интеллекте крупные площадки дают авторам кнопку, чтобы пометить созданное ИИ",
+  "meaning": "Помечать пока можно, но не обязательно, штрафов нет. Подробные правила для моделей правительство ещё пишет.",
+  "url": "https://news.pressfeed.ru/chto-uzhe-rabotaet-po-zakonu-ob-ii-s-1-sentyabrya-2026-goda-i-chto-vklyuchat-v-2027-m/"
+ },
+ {
+  "date": "2027-03-16",
+  "country": "США",
+  "layer": "ставки ЦБ и ФРС",
+  "event": "ФРС США: решение по ставке и прогнозы",
+  "meaning": "От ставки зависят доллар, акции и золото: снижение их обычно поддерживает.",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+ },
+ {
+  "date": "2027-03-19",
+  "country": "Россия",
+  "layer": "ставки ЦБ и ФРС",
+  "event": "ЦБ РФ: решение по ключевой ставке",
+  "meaning": "От ключевой ставки зависят проценты по вкладам и кредитам и курс рубля.",
+  "url": "https://www.cbr.ru/dkp/cal_mp/"
+ },
+ {
+  "date": "2027-03-19",
+  "country": "США",
+  "layer": "двери",
+  "event": "США: срок пересмотра 44 тысяч отказов в иммиграционных визах",
+  "meaning": "Суд отменил остановку виз для 75 стран, Россия среди них. Если госдепартамент уложится в срок, дорога к грин-карте снова открыта.",
+  "url": "https://makilawfirm.com/immigration-updates/75-country-visa-ban-clinic-v-rubio/"
+ },
+ {
+  "date": "2027-04-01",
+  "country": "Россия",
+  "layer": "деньги и быт",
+  "event": "Социальные пенсии +6,8%, вторая индексация страховых, предварительно +3,3%",
+  "meaning": "Второе повышение за год: показывает, насколько выросли цены.",
+  "url": "https://www.amic.ru/news/denezhnye-perevody-vyplaty-i-samokaty-chto-izmenitsya-v-zhizni-rossiyan-v-2027-godu-599318"
+ },
+ {
+  "date": "2027-04-27",
+  "country": "США",
+  "layer": "ставки ЦБ и ФРС",
+  "event": "ФРС США: решение по ставке",
+  "meaning": "От ставки зависят доллар, акции и золото: снижение их обычно поддерживает.",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+ },
+ {
+  "date": "2027-04-30",
+  "country": "Россия",
+  "layer": "ставки ЦБ и ФРС",
+  "event": "ЦБ РФ: решение по ключевой ставке и новый прогноз",
+  "meaning": "От ключевой ставки зависят проценты по вкладам и кредитам и курс рубля.",
+  "url": "https://www.cbr.ru/dkp/cal_mp/"
+ },
+ {
+  "date": "2027-06",
+  "country": "мир",
+  "layer": "природа",
+  "event": "Эль-Ниньо заканчивается, погода возвращается к обычной (прогноз метеослужбы США, NOAA)",
+  "meaning": "Давление погоды на цены еды слабеет.",
+  "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.pdf"
+ },
+ {
+  "date": "2027-06-08",
+  "country": "США",
+  "layer": "ставки ЦБ и ФРС",
+  "event": "ФРС США: решение по ставке и прогнозы",
+  "meaning": "От ставки зависят доллар, акции и золото: снижение их обычно поддерживает.",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+ },
+ {
+  "date": "2027-06-11",
+  "country": "Россия",
+  "layer": "ставки ЦБ и ФРС",
+  "event": "ЦБ РФ: решение по ключевой ставке",
+  "meaning": "От ключевой ставки зависят проценты по вкладам и кредитам и курс рубля.",
+  "url": "https://www.cbr.ru/dkp/cal_mp/"
+ },
+ {
+  "date": "2027-07",
+  "country": "ЕС",
+  "layer": "повестки 2030 и 2050",
+  "event": "ЕЦБ: пилот цифрового евро, второе полугодие",
+  "meaning": "Первые настоящие платежи цифровыми деньгами центробанка: проверка, насколько они ограничат наличные.",
+  "url": "https://www.ecb.europa.eu/euro/digital_euro/progress/html/index.en.html"
+ },
+ {
+  "date": "2027-07-01",
+  "country": "Россия",
+  "layer": "деньги и быт",
+  "event": "ЖКХ дорожает: Петербург +15%, Москва +13%, Московская область +14,9%",
+  "meaning": "Коммунальные платежи разгоняют инфляцию и съедают часть дохода.",
+  "url": "https://expert.ru/news/pravitelstvo-utverdilo-indeksy-povysheniya-platy-za-zhkh-na-2027-god"
+ },
+ {
+  "date": "2027-07-01",
+  "country": "Казахстан",
+  "layer": "двери",
+  "event": "Казахстан: электронное разрешение на въезд обязательно и для россиян, бесплатно",
+  "meaning": "Без разрешения не пустят: спонтанно выехать станет сложнее.",
+  "url": "https://rtvi.com/news/kazahstan-vvodit-elektronnoe-razreshenie-na-vezd-chto-izmenitsya-dlya-rossiyan-s-2027-goda/"
+ },
+ {
+  "date": "2027-07-01",
+  "country": "Республика Кипр",
+  "layer": "двери",
+  "event": "Республика Кипр: к этой дате правительство хочет войти в Шенген. Решения Евросоюза ещё нет, нужны голоса всех стран зоны",
+  "meaning": "С кипрским видом на жительство можно будет ездить по Шенгену без отдельной визы, до 90 дней из 180.",
+  "url": "https://cyprus-mail.com/2026/12/05/cyprus-and-schengen-where-things-stand-and-what-happens-next"
+ },
+ {
+  "date": "2027-07-27",
+  "country": "США",
+  "layer": "ставки ЦБ и ФРС",
+  "event": "ФРС США: решение по ставке",
+  "meaning": "От ставки зависят доллар, акции и золото: снижение их обычно поддерживает.",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+ },
+ {
+  "date": "2027-07-30",
+  "country": "Россия",
+  "layer": "ставки ЦБ и ФРС",
+  "event": "ЦБ РФ: решение по ключевой ставке и новый прогноз",
+  "meaning": "От ключевой ставки зависят проценты по вкладам и кредитам и курс рубля.",
+  "url": "https://www.cbr.ru/dkp/cal_mp/"
+ },
+ {
+  "date": "2027-09",
+  "country": "мир",
+  "layer": "природа",
+  "event": "Ла-Нинья (холодная вода в Тихом океане, обратная Эль-Ниньо) чуть вероятнее обычной погоды (прогноз NOAA)",
+  "meaning": "Другие районы получают засуху: возможен новый скачок цен на зерно и кофе.",
+  "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.pdf"
+ },
+ {
+  "date": "2027-09-01",
+  "country": "Россия",
+  "layer": "деньги и быт",
+  "event": "Электронные почтовые ящики на «Госуслугах» для людей и бизнеса",
+  "meaning": "Письмо от госоргана может считаться вручённым, даже если вы его не открыли.",
+  "url": "https://news.ru/family/pravovye-voprosy/kakie-zakony-vstupyat-v-silu-v-2027-godu-tolko-uzhe-prinyatye-izmeneniya"
+ },
+ {
+  "date": "2027-09-10",
+  "country": "Россия",
+  "layer": "ставки ЦБ и ФРС",
+  "event": "ЦБ РФ: решение по ключевой ставке",
+  "meaning": "От ключевой ставки зависят проценты по вкладам и кредитам и курс рубля.",
+  "url": "https://www.cbr.ru/dkp/cal_mp/"
+ },
+ {
+  "date": "2027-09-14",
+  "country": "США",
+  "layer": "ставки ЦБ и ФРС",
+  "event": "ФРС США: решение по ставке и прогнозы",
+  "meaning": "От ставки зависят доллар, акции и золото: снижение их обычно поддерживает.",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+ },
+ {
+  "date": "2027-10-09",
+  "country": "ЕС",
+  "layer": "политика и санкции",
+  "event": "ЕС: истекают санкции за гибридные действия РФ",
+  "meaning": "Продление покажет, готов ли ЕС к уступкам России.",
+  "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/10/08/russia-s-hybrid-activities-council-prolongs-restrictive-measures-until-october-2027/"
+ },
+ {
+  "date": "2027-10-22",
+  "country": "Россия",
+  "layer": "ставки ЦБ и ФРС",
+  "event": "ЦБ РФ: решение по ключевой ставке и новый прогноз",
+  "meaning": "От ключевой ставки зависят проценты по вкладам и кредитам и курс рубля.",
+  "url": "https://www.cbr.ru/dkp/cal_mp/"
+ },
+ {
+  "date": "2027-10-26",
+  "country": "США",
+  "layer": "ставки ЦБ и ФРС",
+  "event": "ФРС США: заседание о стратегии, решения по ставке не будет",
+  "meaning": "Решения по ставке не будет, но могут измениться правила, по которым её назначают.",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+ },
+ {
+  "date": "2027-11-16",
+  "country": "США",
+  "layer": "ставки ЦБ и ФРС",
+  "event": "ФРС США: решение по ставке и прогнозы",
+  "meaning": "От ставки зависят доллар, акции и золото: снижение их обычно поддерживает.",
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+ },
+ {
+  "date": "2027-12-02",
+  "country": "ЕС",
+  "layer": "ИИ и работа",
+  "event": "ЕС: начинают действовать строгие правила для ИИ, который отбирает людей на работу, учёбу и в сфере миграции",
+  "meaning": "Компания в ЕС должна будет проверять такую систему на ошибки и оставить решение под контролем человека.",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
+ },
+ {
+  "date": "2027-12-17",
+  "country": "Россия",
+  "layer": "ставки ЦБ и ФРС",
+  "event": "ЦБ РФ: решение по ключевой ставке",
+  "meaning": "От ключевой ставки зависят проценты по вкладам и кредитам и курс рубля.",
+  "url": "https://www.cbr.ru/dkp/cal_mp/"
+ },
+ {
+  "date": "2027-12-31",
+  "country": "Китай",
+  "layer": "двери",
+  "event": "Китай: последний день безвизового въезда для россиян",
+  "meaning": "Без продления с 1 января 2028 года снова понадобится виза.",
+  "url": "https://www.kommersant.ru/doc/8831968"
+ },
+ {
+  "date": "2027-12-31",
+  "country": "Сербия",
+  "layer": "двери",
+  "event": "Сербия: к концу года хочет подготовиться к Шенгену",
+  "meaning": "Страны Шенгена требуют от россиян визу. Чем ближе Сербия к нему, тем меньше живёт её безвиз.",
+  "url": "https://www.kommersant.ru/doc/8877421"
+ }
+]

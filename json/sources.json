@@ -1,0 +1,822 @@
+[
+ {
+  "source": "Дзян Сюэцинь",
+  "kind": "Слова экспертов",
+  "interest": "Живёт на деньги подписчиков, а драма продаётся лучше. Любое событие объясняет чьим-то замыслом, поэтому его трудно опровергнуть. О том, что случится, говорит уверенно, а сроки называет размыто.",
+  "claims": 370,
+  "links": 293,
+  "last": "2026-12-24",
+  "sites": "youtu.be",
+  "hidden": null
+ },
+ {
+  "source": "Михаил Хазин",
+  "kind": "Слова экспертов",
+  "interest": "По нашей оценке, говорит с позиции промышленников, которые спорят с Центробанком о деньгах; сам он об этом не заявляет. События обычно наступают позже, чем он обещал, и он это признаёт.",
+  "claims": 68,
+  "links": 42,
+  "last": "2026-12-23",
+  "sites": "t.me web.archive.org youtu.be",
+  "hidden": null
+ },
+ {
+  "source": "Александр Дугин",
+  "kind": "Слова экспертов",
+  "interest": "Прогноз для него часть философии: сроки называет редко, а неудачу объясняет предателями рядом с правителем.",
+  "claims": 52,
+  "links": 35,
+  "last": "2026-11-05",
+  "sites": "izborsk-club.ru t.me youtu.be",
+  "hidden": null
+ },
+ {
+  "source": "Дмитрий Евстафьев",
+  "kind": "Слова экспертов",
+  "interest": "Говорит с государственных позиций. Главного противника, «глобальный Лондон», по его же словам, трудно подтвердить документами.",
+  "claims": 40,
+  "links": 23,
+  "last": "2026-12-03",
+  "sites": "business-gazeta.ru youtu.be",
+  "hidden": null
+ },
+ {
+  "source": "Йосеф Мизрахи",
+  "kind": "Слова экспертов",
+  "interest": "Любую новость читает как знак скорого прихода Мессии, поэтому опровергнуть его трудно.",
+  "claims": 39,
+  "links": 20,
+  "last": "2026-12-23",
+  "sites": "youtu.be",
+  "hidden": null
+ },
+ {
+  "source": "Каринэ Геворгян",
+  "kind": "Слова экспертов",
+  "interest": "Противника называет условно, поэтому её объяснения трудно проверить. К Ирану относится теплее, чем к другим странам.",
+  "claims": 34,
+  "links": 19,
+  "last": "2026-12-15",
+  "sites": "am.sputniknews.ru business-gazeta.ru youtu.be",
+  "hidden": null
+ },
+ {
+  "source": "Polymarket",
+  "kind": "Рынки ставок",
+  "interest": "Зарабатывает на обороте ставок. Участники рискуют своими деньгами, но крупный игрок может сдвинуть цену на малом рынке.",
+  "claims": 32,
+  "links": 0,
+  "last": null,
+  "sites": "",
+  "hidden": "площадка ставок, закон № 244-ФЗ об азартных играх"
+ },
+ {
+  "source": "Рэй Далио",
+  "kind": "Слова экспертов",
+  "interest": "Объясняет почти всё накоплением долгов, об этом его книга. О долгах говорят и Дзян с Хазиным, поэтому, когда портал считает вероятности, мнения всех троих считаются одним.",
+  "claims": 23,
+  "links": 14,
+  "last": "2026-12-08",
+  "sites": "youtu.be",
+  "hidden": null
+ },
+ {
+  "source": "Майкл Бьюрри",
+  "kind": "Слова экспертов",
+  "interest": "Заработал на обвале 2008 года и с тех пор ждёт следующего.",
+  "claims": 16,
+  "links": 8,
+  "last": "2025-12-02",
+  "sites": "finance.yahoo.com youtu.be",
+  "hidden": null
+ },
+ {
+  "source": "Бизнес Online",
+  "kind": "СМИ",
+  "interest": "Деловая газета Татарстана.",
+  "claims": 15,
+  "links": 3,
+  "last": "2026-10-18",
+  "sites": "business-gazeta.ru",
+  "hidden": null
+ },
+ {
+  "source": "Банк России",
+  "kind": "Документы",
+  "interest": "Говорит о собственных решениях и прогнозах. Заинтересован, чтобы ему верили: ожидания влияют на цены.",
+  "claims": 11,
+  "links": 3,
+  "last": "2026-12-18",
+  "sites": "cbr.ru",
+  "hidden": null
+ },
+ {
+  "source": "Коммерсантъ",
+  "kind": "СМИ",
+  "interest": "Деловая газета Алишера Усманова.",
+  "claims": 10,
+  "links": 6,
+  "last": "2026-03-30",
+  "sites": "kommersant.ru",
+  "hidden": null
+ },
+ {
+  "source": "Википедия на английском",
+  "kind": "Справочники и сайты",
+  "interest": "Правит кто угодно. Берём только таблицы со ссылками на статистику.",
+  "claims": 9,
+  "links": 6,
+  "last": "2026-12-26",
+  "sites": "en.wikipedia.org",
+  "hidden": null
+ },
+ {
+  "source": "ФРС США",
+  "kind": "Документы",
+  "interest": "Календарь и решения центробанка из первых рук.",
+  "claims": 8,
+  "links": 1,
+  "last": null,
+  "sites": "federalreserve.gov",
+  "hidden": null
+ },
+ {
+  "source": "ФРС Сент-Луиса, база FRED",
+  "kind": "Статистика",
+  "interest": "Подразделение центробанка США. Собирает официальные ряды, сама их не считает.",
+  "claims": 8,
+  "links": 7,
+  "last": null,
+  "sites": "fred.stlouisfed.org",
+  "hidden": null
+ },
+ {
+  "source": "Амик",
+  "kind": "СМИ",
+  "interest": "Новостной сайт Барнаула.",
+  "claims": 7,
+  "links": 1,
+  "last": null,
+  "sites": "amic.ru",
+  "hidden": null
+ },
+ {
+  "source": "YouTube, записи об экспертах",
+  "kind": "Справочники и сайты",
+  "interest": "Канал отвечает за запись сам, редакции нет.",
+  "claims": 5,
+  "links": 5,
+  "last": "2026-12-07",
+  "sites": "youtu.be",
+  "hidden": null
+ },
+ {
+  "source": "Президент России, официальный сайт",
+  "kind": "Документы",
+  "interest": "Сторона событий: первоисточник заявлений, а не доказательство.",
+  "claims": 4,
+  "links": 2,
+  "last": "2026-12-10",
+  "sites": "kremlin.ru",
+  "hidden": null
+ },
+ {
+  "source": "Cyprus Mail",
+  "kind": "СМИ",
+  "interest": "Газета Республики Кипр на английском языке.",
+  "claims": 3,
+  "links": 3,
+  "last": null,
+  "sites": "cyprus-mail.com",
+  "hidden": null
+ },
+ {
+  "source": "Manifold",
+  "kind": "Рынки ставок",
+  "interest": "Ставки на игровые деньги: ошибка ничего не стоит участнику.",
+  "claims": 3,
+  "links": 0,
+  "last": null,
+  "sites": "",
+  "hidden": "площадка ставок, закон № 244-ФЗ об азартных играх"
+ },
+ {
+  "source": "Yahoo Finance",
+  "kind": "СМИ",
+  "interest": "Живёт на рекламе. Котировки берёт у бирж, статьи часто пересказывают других.",
+  "claims": 3,
+  "links": 2,
+  "last": null,
+  "sites": "finance.yahoo.com",
+  "hidden": null
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claims": 3,
+  "links": 2,
+  "last": null,
+  "sites": "data.worldbank.org",
+  "hidden": null
+ },
+ {
+  "source": "Изборский клуб",
+  "kind": "СМИ",
+  "interest": "Объединение консервативных авторов, публикует их взгляды.",
+  "claims": 3,
+  "links": 2,
+  "last": "2026-12-26",
+  "sites": "izborsk-club.ru",
+  "hidden": null
+ },
+ {
+  "source": "Интерфакс",
+  "kind": "СМИ",
+  "interest": "Частное информационное агентство.",
+  "claims": 3,
+  "links": 1,
+  "last": null,
+  "sites": "interfax.ru",
+  "hidden": null
+ },
+ {
+  "source": "Метеослужба США (NOAA), прогноз Эль-Ниньо",
+  "kind": "Статистика",
+  "interest": "Государственная служба США, метод открыт.",
+  "claims": 3,
+  "links": 1,
+  "last": null,
+  "sites": "cpc.ncep.noaa.gov",
+  "hidden": null
+ },
+ {
+  "source": "Maki Law, юристы по визам США",
+  "kind": "Справочники и сайты",
+  "interest": "Ищет клиентов среди тех, о ком пишет.",
+  "claims": 2,
+  "links": 1,
+  "last": null,
+  "sites": "makilawfirm.com",
+  "hidden": null
+ },
+ {
+  "source": "Telegram-каналы об экспертах",
+  "kind": "Справочники и сайты",
+  "interest": "Каналы не проходят редакторскую проверку.",
+  "claims": 2,
+  "links": 2,
+  "last": "2026-12-26",
+  "sites": "t.me",
+  "hidden": null
+ },
+ {
+  "source": "The Local, Испания",
+  "kind": "СМИ",
+  "interest": "Издание для иностранцев в Испании, живёт на подписке.",
+  "claims": 2,
+  "links": 1,
+  "last": null,
+  "sites": "thelocal.es",
+  "hidden": null
+ },
+ {
+  "source": "Белый дом",
+  "kind": "Документы",
+  "interest": "Сторона событий: первоисточник заявлений, а не доказательство.",
+  "claims": 2,
+  "links": 2,
+  "last": "2026-04-01",
+  "sites": "whitehouse.gov",
+  "hidden": null
+ },
+ {
+  "source": "Еврокомиссия, цифровая политика",
+  "kind": "Документы",
+  "interest": "Сама продвигает закон, о котором пишет.",
+  "claims": 2,
+  "links": 2,
+  "last": null,
+  "sites": "digital-strategy.ec.europa.eu",
+  "hidden": null
+ },
+ {
+  "source": "Лента.ру",
+  "kind": "СМИ",
+  "interest": "Холдинг «Рамблер», живёт на рекламе.",
+  "claims": 2,
+  "links": 1,
+  "last": null,
+  "sites": "lenta.ru",
+  "hidden": null
+ },
+ {
+  "source": "Наша среда",
+  "kind": "СМИ",
+  "interest": "Армянское издание на русском языке.",
+  "claims": 2,
+  "links": 1,
+  "last": "2026-12-26",
+  "sites": "nashasreda.ru",
+  "hidden": null
+ },
+ {
+  "source": "РБК",
+  "kind": "СМИ",
+  "interest": "Частный деловой холдинг, живёт на рекламе и подписке.",
+  "claims": 2,
+  "links": 1,
+  "last": null,
+  "sites": "rbc.ru",
+  "hidden": null
+ },
+ {
+  "source": "Русская весна",
+  "kind": "СМИ",
+  "interest": "Сайт, открыто поддерживающий российскую сторону в СВО.",
+  "claims": 2,
+  "links": 1,
+  "last": "2026-09",
+  "sites": "m.rusvesna.su",
+  "hidden": null
+ },
+ {
+  "source": "Смотрим (ВГТРК)",
+  "kind": "СМИ",
+  "interest": "Государственная телерадиокомпания России.",
+  "claims": 2,
+  "links": 1,
+  "last": "2026-12-26",
+  "sites": "smotrim.ru",
+  "hidden": null
+ },
+ {
+  "source": "провласть.рф",
+  "kind": "Справочники и сайты",
+  "interest": "Сайт института, где преподаёт Каринэ Геворгян. Рекламирует обучение.",
+  "claims": 2,
+  "links": 1,
+  "last": "2026-12-26",
+  "sites": "xn--80ad1akegli4g.xn--p1ai",
+  "hidden": null
+ },
+ {
+  "source": "A News",
+  "kind": "СМИ",
+  "interest": "Турецкий телеканал, близкий к правительству.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "anews.com.tr",
+  "hidden": null
+ },
+ {
+  "source": "Astrology King",
+  "kind": "Справочники и сайты",
+  "interest": "Астрологи. На вероятности не влияют.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "astrologyking.com",
+  "hidden": null
+ },
+ {
+  "source": "Astrotheme",
+  "kind": "Справочники и сайты",
+  "interest": "Астрологи. На вероятности не влияют.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "astrotheme.com",
+  "hidden": null
+ },
+ {
+  "source": "Besa, агентство недвижимости",
+  "kind": "Справочники и сайты",
+  "interest": "Продаёт жильё тем, кто переезжает.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "besa-g.com",
+  "hidden": null
+ },
+ {
+  "source": "Euronews",
+  "kind": "СМИ",
+  "interest": "Частный европейский телеканал.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "euronews.com",
+  "hidden": null
+ },
+ {
+  "source": "Global Times",
+  "kind": "СМИ",
+  "interest": "Газета Компартии Китая.",
+  "claims": 1,
+  "links": 1,
+  "last": "2026-11-29",
+  "sites": "globaltimes.cn",
+  "hidden": null
+ },
+ {
+  "source": "Haber7",
+  "kind": "СМИ",
+  "interest": "Турецкий новостной сайт.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "haber7.com",
+  "hidden": null
+ },
+ {
+  "source": "Helsinki Times",
+  "kind": "СМИ",
+  "interest": "Финская газета на английском языке.",
+  "claims": 1,
+  "links": 1,
+  "last": "2025-12-24",
+  "sites": "helsinkitimes.fi",
+  "hidden": null
+ },
+ {
+  "source": "NEWS.ru",
+  "kind": "СМИ",
+  "interest": "Частное издание, живёт на рекламе.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "news.ru",
+  "hidden": null
+ },
+ {
+  "source": "Oil & Gas Middle East",
+  "kind": "СМИ",
+  "interest": "Отраслевой журнал. Пересказывает прогноз Минэнерго США.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "oilandgasmiddleeast.com",
+  "hidden": null
+ },
+ {
+  "source": "Pressfeed",
+  "kind": "СМИ",
+  "interest": "Сервис связывает компании с журналистами. Материал о законе, не сам закон.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "news.pressfeed.ru",
+  "hidden": null
+ },
+ {
+  "source": "RTVI",
+  "kind": "СМИ",
+  "interest": "Частный телеканал.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "rtvi.com",
+  "hidden": null
+ },
+ {
+  "source": "SOVA",
+  "kind": "СМИ",
+  "interest": "Грузинское издание на русском языке.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "sovanews.tv",
+  "hidden": null
+ },
+ {
+  "source": "Sputnik Армения",
+  "kind": "СМИ",
+  "interest": "Государственное агентство «Россия сегодня».",
+  "claims": 1,
+  "links": 1,
+  "last": "2026-04-18",
+  "sites": "am.sputniknews.ru",
+  "hidden": null
+ },
+ {
+  "source": "The Astrology Podcast",
+  "kind": "Справочники и сайты",
+  "interest": "Астрологи. На вероятности не влияют.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "theastrologypodcast.com",
+  "hidden": null
+ },
+ {
+  "source": "Аргументы и факты, Казань",
+  "kind": "СМИ",
+  "interest": "Городское издание газеты «Аргументы и факты».",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "kazan.aif.ru",
+  "hidden": null
+ },
+ {
+  "source": "Бюджетное управление Конгресса США",
+  "kind": "Документы",
+  "interest": "Работает на обе партии Конгресса. Считает по действующим законам, а законы меняются.",
+  "claims": 1,
+  "links": 1,
+  "last": "2026-02",
+  "sites": "cbo.gov",
+  "hidden": null
+ },
+ {
+  "source": "Википедия на русском",
+  "kind": "Справочники и сайты",
+  "interest": "Правит кто угодно.",
+  "claims": 1,
+  "links": 1,
+  "last": "2026-12-26",
+  "sites": "ru.wikipedia.org",
+  "hidden": null
+ },
+ {
+  "source": "Газета.Ru",
+  "kind": "СМИ",
+  "interest": "Холдинг «Рамблер», живёт на рекламе.",
+  "claims": 1,
+  "links": 1,
+  "last": "2026-03-04",
+  "sites": "gazeta.ru",
+  "hidden": null
+ },
+ {
+  "source": "Геологическая служба США, каталог землетрясений",
+  "kind": "Статистика",
+  "interest": "Государственная служба США, каталог открыт.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "earthquake.usgs.gov",
+  "hidden": null
+ },
+ {
+  "source": "Говорит Москва",
+  "kind": "СМИ",
+  "interest": "Московская радиостанция.",
+  "claims": 1,
+  "links": 1,
+  "last": "2023-08-07",
+  "sites": "govoritmoskva.ru",
+  "hidden": null
+ },
+ {
+  "source": "Город Давос",
+  "kind": "Документы",
+  "interest": "Принимает форум и зарабатывает на гостях. Используем только дату.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "davos.ch",
+  "hidden": null
+ },
+ {
+  "source": "Гражданин мира, помощь с переездом",
+  "kind": "Справочники и сайты",
+  "interest": "Продаёт услуги тем, кто переезжает.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "g-mira.ru",
+  "hidden": null
+ },
+ {
+  "source": "Дипломатическая служба ЕС",
+  "kind": "Документы",
+  "interest": "Сторона событий: первоисточник заявлений, а не доказательство.",
+  "claims": 1,
+  "links": 1,
+  "last": "2025-10-16",
+  "sites": "eeas.europa.eu",
+  "hidden": null
+ },
+ {
+  "source": "Европейский центробанк",
+  "kind": "Документы",
+  "interest": "Сам продвигает цифровой евро, о котором пишет.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "ecb.europa.eu",
+  "hidden": null
+ },
+ {
+  "source": "Известия",
+  "kind": "СМИ",
+  "interest": "Входят в «Национальную Медиа Группу», позиция близка к государственной.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "iz.ru",
+  "hidden": null
+ },
+ {
+  "source": "МВФ, база долгов",
+  "kind": "Статистика",
+  "interest": "Даёт странам кредиты. Цифры получает от самих государств.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "imf.org",
+  "hidden": null
+ },
+ {
+  "source": "Медиазона",
+  "kind": "СМИ",
+  "interest": "В России внесена в реестр иностранных агентов. Берём одну справку о визах.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "zona.media",
+  "hidden": null
+ },
+ {
+  "source": "Министерство финансов США",
+  "kind": "Документы",
+  "interest": "Сторона событий: объясняет собственные санкции.",
+  "claims": 1,
+  "links": 1,
+  "last": "2022-03-03",
+  "sites": "home.treasury.gov",
+  "hidden": null
+ },
+ {
+  "source": "Москвич Mag",
+  "kind": "СМИ",
+  "interest": "Городской журнал.",
+  "claims": 1,
+  "links": 1,
+  "last": "2026-07-01",
+  "sites": "moskvichmag.ru",
+  "hidden": null
+ },
+ {
+  "source": "Московский экономический форум",
+  "kind": "Справочники и сайты",
+  "interest": "Говорит о самом себе.",
+  "claims": 1,
+  "links": 1,
+  "last": "2024-03-12",
+  "sites": "me-forum.ru",
+  "hidden": null
+ },
+ {
+  "source": "НАСА, температура Земли",
+  "kind": "Статистика",
+  "interest": "Государственное агентство США, метод расчёта открыт.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "data.giss.nasa.gov",
+  "hidden": null
+ },
+ {
+  "source": "НАТО",
+  "kind": "Документы",
+  "interest": "Сторона событий: первоисточник заявлений, а не доказательство.",
+  "claims": 1,
+  "links": 1,
+  "last": "2022-02-24",
+  "sites": "nato.int",
+  "hidden": null
+ },
+ {
+  "source": "Национальное бюро экономических исследований США",
+  "kind": "Статистика",
+  "interest": "Частный институт, который официально датирует рецессии в США. Объявляет их с опозданием на месяцы.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "nber.org",
+  "hidden": null
+ },
+ {
+  "source": "Официальное опубликование правовых актов России",
+  "kind": "Документы",
+  "interest": "Тексты законов и указов.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "publication.pravo.gov.ru",
+  "hidden": null
+ },
+ {
+  "source": "Реальное время",
+  "kind": "СМИ",
+  "interest": "Деловая газета Татарстана.",
+  "claims": 1,
+  "links": 1,
+  "last": "2026-02-28",
+  "sites": "realnoevremya.ru",
+  "hidden": null
+ },
+ {
+  "source": "Роберт Шиллер, ряды по акциям США",
+  "kind": "Статистика",
+  "interest": "Экономист, автор показателя P/E Шиллера, которым мы пользуемся.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "shillerdata.com",
+  "hidden": null
+ },
+ {
+  "source": "Русбейс",
+  "kind": "СМИ",
+  "interest": "Издание о бизнесе, живёт на рекламе и партнёрских материалах.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "rb.ru",
+  "hidden": null
+ },
+ {
+  "source": "Сайт Йосефа Мизрахи",
+  "kind": "Справочники и сайты",
+  "interest": "Сам о себе.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "divineinformation.com",
+  "hidden": null
+ },
+ {
+  "source": "Сноб",
+  "kind": "СМИ",
+  "interest": "Частное издание.",
+  "claims": 1,
+  "links": 1,
+  "last": "2026-11-04",
+  "sites": "snob.ru",
+  "hidden": null
+ },
+ {
+  "source": "Совет Европейского союза",
+  "kind": "Документы",
+  "interest": "Сторона событий: первоисточник решений ЕС.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "consilium.europa.eu",
+  "hidden": null
+ },
+ {
+  "source": "Справочник центра «Сова»",
+  "kind": "Справочники и сайты",
+  "interest": "Организацию ликвидировал суд в Москве в 2023 году. Берём одну справку о составе движения.",
+  "claims": 1,
+  "links": 1,
+  "last": "2026-12-26",
+  "sites": "ref-book.sova-center.ru",
+  "hidden": null
+ },
+ {
+  "source": "Телеканал 360",
+  "kind": "СМИ",
+  "interest": "Региональный телеканал Подмосковья.",
+  "claims": 1,
+  "links": 1,
+  "last": "2023-06-04",
+  "sites": "360.ru",
+  "hidden": null
+ },
+ {
+  "source": "Форум «Стратегия»",
+  "kind": "Справочники и сайты",
+  "interest": "Рекламирует собственные встречи.",
+  "claims": 1,
+  "links": 1,
+  "last": "2026-09-23",
+  "sites": "forum-strategy.ru",
+  "hidden": null
+ },
+ {
+  "source": "Эксперт",
+  "kind": "СМИ",
+  "interest": "Деловой журнал.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "expert.ru",
+  "hidden": null
+ },
+ {
+  "source": "Энциклопедия фонда «Хайазг»",
+  "kind": "Справочники и сайты",
+  "interest": "Биографии армян, без строгой проверки.",
+  "claims": 1,
+  "links": 1,
+  "last": "2026-12-26",
+  "sites": "ru.hayazg.info",
+  "hidden": null
+ }
+]

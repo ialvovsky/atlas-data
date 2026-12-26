@@ -1,0 +1,1867 @@
+[
+ {
+  "year": 1880,
+  "series": "gov",
+  "value": 18
+ },
+ {
+  "year": 1881,
+  "series": "gov",
+  "value": 17
+ },
+ {
+  "year": 1882,
+  "series": "gov",
+  "value": 14
+ },
+ {
+  "year": 1883,
+  "series": "gov",
+  "value": 14
+ },
+ {
+  "year": 1884,
+  "series": "gov",
+  "value": 13
+ },
+ {
+  "year": 1885,
+  "series": "gov",
+  "value": 13
+ },
+ {
+  "year": 1886,
+  "series": "gov",
+  "value": 12
+ },
+ {
+  "year": 1887,
+  "series": "gov",
+  "value": 11
+ },
+ {
+  "year": 1888,
+  "series": "gov",
+  "value": 10
+ },
+ {
+  "year": 1889,
+  "series": "gov",
+  "value": 9
+ },
+ {
+  "year": 1890,
+  "series": "gov",
+  "value": 8
+ },
+ {
+  "year": 1891,
+  "series": "gov",
+  "value": 6
+ },
+ {
+  "year": 1892,
+  "series": "gov",
+  "value": 6
+ },
+ {
+  "year": 1893,
+  "series": "gov",
+  "value": 6
+ },
+ {
+  "year": 1894,
+  "series": "gov",
+  "value": 7
+ },
+ {
+  "year": 1895,
+  "series": "gov",
+  "value": 7
+ },
+ {
+  "year": 1896,
+  "series": "gov",
+  "value": 8
+ },
+ {
+  "year": 1897,
+  "series": "gov",
+  "value": 8
+ },
+ {
+  "year": 1898,
+  "series": "gov",
+  "value": 7
+ },
+ {
+  "year": 1899,
+  "series": "gov",
+  "value": 8
+ },
+ {
+  "year": 1900,
+  "series": "gov",
+  "value": 7
+ },
+ {
+  "year": 1901,
+  "series": "gov",
+  "value": 6
+ },
+ {
+  "year": 1902,
+  "series": "gov",
+  "value": 5
+ },
+ {
+  "year": 1903,
+  "series": "gov",
+  "value": 5
+ },
+ {
+  "year": 1904,
+  "series": "gov",
+  "value": 5
+ },
+ {
+  "year": 1905,
+  "series": "gov",
+  "value": 4
+ },
+ {
+  "year": 1906,
+  "series": "gov",
+  "value": 4
+ },
+ {
+  "year": 1907,
+  "series": "gov",
+  "value": 4
+ },
+ {
+  "year": 1908,
+  "series": "gov",
+  "value": 4
+ },
+ {
+  "year": 1909,
+  "series": "gov",
+  "value": 4
+ },
+ {
+  "year": 1910,
+  "series": "gov",
+  "value": 4
+ },
+ {
+  "year": 1911,
+  "series": "gov",
+  "value": 4
+ },
+ {
+  "year": 1912,
+  "series": "gov",
+  "value": 3
+ },
+ {
+  "year": 1913,
+  "series": "gov",
+  "value": 3
+ },
+ {
+  "year": 1914,
+  "series": "gov",
+  "value": 3
+ },
+ {
+  "year": 1915,
+  "series": "gov",
+  "value": 3
+ },
+ {
+  "year": 1916,
+  "series": "gov",
+  "value": 3
+ },
+ {
+  "year": 1917,
+  "series": "gov",
+  "value": 6
+ },
+ {
+  "year": 1918,
+  "series": "gov",
+  "value": 19
+ },
+ {
+  "year": 1919,
+  "series": "gov",
+  "value": 33
+ },
+ {
+  "year": 1920,
+  "series": "gov",
+  "value": 28
+ },
+ {
+  "year": 1921,
+  "series": "gov",
+  "value": 32
+ },
+ {
+  "year": 1922,
+  "series": "gov",
+  "value": 32
+ },
+ {
+  "year": 1923,
+  "series": "gov",
+  "value": 26
+ },
+ {
+  "year": 1924,
+  "series": "gov",
+  "value": 24
+ },
+ {
+  "year": 1925,
+  "series": "gov",
+  "value": 22
+ },
+ {
+  "year": 1926,
+  "series": "gov",
+  "value": 20
+ },
+ {
+  "year": 1927,
+  "series": "gov",
+  "value": 19
+ },
+ {
+  "year": 1928,
+  "series": "gov",
+  "value": 18
+ },
+ {
+  "year": 1929,
+  "series": "gov",
+  "value": 16
+ },
+ {
+  "year": 1930,
+  "series": "gov",
+  "value": 18
+ },
+ {
+  "year": 1931,
+  "series": "gov",
+  "value": 22
+ },
+ {
+  "year": 1932,
+  "series": "gov",
+  "value": 33
+ },
+ {
+  "year": 1933,
+  "series": "gov",
+  "value": 40
+ },
+ {
+  "year": 1934,
+  "series": "gov",
+  "value": 41
+ },
+ {
+  "year": 1935,
+  "series": "gov",
+  "value": 39
+ },
+ {
+  "year": 1936,
+  "series": "gov",
+  "value": 40
+ },
+ {
+  "year": 1937,
+  "series": "gov",
+  "value": 40
+ },
+ {
+  "year": 1938,
+  "series": "gov",
+  "value": 43
+ },
+ {
+  "year": 1939,
+  "series": "gov",
+  "value": 44
+ },
+ {
+  "year": 1940,
+  "series": "gov",
+  "value": 42
+ },
+ {
+  "year": 1941,
+  "series": "gov",
+  "value": 39
+ },
+ {
+  "year": 1942,
+  "series": "gov",
+  "value": 45
+ },
+ {
+  "year": 1943,
+  "series": "gov",
+  "value": 69
+ },
+ {
+  "year": 1944,
+  "series": "gov",
+  "value": 91
+ },
+ {
+  "year": 1945,
+  "series": "gov",
+  "value": 116
+ },
+ {
+  "year": 1946,
+  "series": "gov",
+  "value": 121
+ },
+ {
+  "year": 1947,
+  "series": "gov",
+  "value": 106
+ },
+ {
+  "year": 1948,
+  "series": "gov",
+  "value": 94
+ },
+ {
+  "year": 1949,
+  "series": "gov",
+  "value": 94
+ },
+ {
+  "year": 1950,
+  "series": "gov",
+  "value": 87
+ },
+ {
+  "year": 1951,
+  "series": "gov",
+  "value": 75
+ },
+ {
+  "year": 1952,
+  "series": "gov",
+  "value": 72
+ },
+ {
+  "year": 1953,
+  "series": "gov",
+  "value": 70
+ },
+ {
+  "year": 1954,
+  "series": "gov",
+  "value": 71
+ },
+ {
+  "year": 1955,
+  "series": "gov",
+  "value": 66
+ },
+ {
+  "year": 1956,
+  "series": "gov",
+  "value": 62
+ },
+ {
+  "year": 1957,
+  "series": "gov",
+  "value": 59
+ },
+ {
+  "year": 1958,
+  "series": "gov",
+  "value": 59
+ },
+ {
+  "year": 1959,
+  "series": "gov",
+  "value": 56
+ },
+ {
+  "year": 1960,
+  "series": "gov",
+  "value": 54
+ },
+ {
+  "year": 1961,
+  "series": "gov",
+  "value": 53
+ },
+ {
+  "year": 1962,
+  "series": "gov",
+  "value": 51
+ },
+ {
+  "year": 1963,
+  "series": "gov",
+  "value": 49
+ },
+ {
+  "year": 1964,
+  "series": "gov",
+  "value": 47
+ },
+ {
+  "year": 1965,
+  "series": "gov",
+  "value": 44
+ },
+ {
+  "year": 1966,
+  "series": "gov",
+  "value": 41
+ },
+ {
+  "year": 1967,
+  "series": "gov",
+  "value": 39
+ },
+ {
+  "year": 1968,
+  "series": "gov",
+  "value": 38
+ },
+ {
+  "year": 1969,
+  "series": "gov",
+  "value": 36
+ },
+ {
+  "year": 1970,
+  "series": "gov",
+  "value": 36
+ },
+ {
+  "year": 1971,
+  "series": "gov",
+  "value": 36
+ },
+ {
+  "year": 1972,
+  "series": "gov",
+  "value": 35
+ },
+ {
+  "year": 1973,
+  "series": "gov",
+  "value": 34
+ },
+ {
+  "year": 1974,
+  "series": "gov",
+  "value": 32
+ },
+ {
+  "year": 1975,
+  "series": "gov",
+  "value": 33
+ },
+ {
+  "year": 1976,
+  "series": "gov",
+  "value": 34
+ },
+ {
+  "year": 1977,
+  "series": "gov",
+  "value": 35
+ },
+ {
+  "year": 1978,
+  "series": "gov",
+  "value": 34
+ },
+ {
+  "year": 1980,
+  "series": "gov",
+  "value": 41
+ },
+ {
+  "year": 1981,
+  "series": "gov",
+  "value": 40
+ },
+ {
+  "year": 1982,
+  "series": "gov",
+  "value": 45
+ },
+ {
+  "year": 1983,
+  "series": "gov",
+  "value": 48
+ },
+ {
+  "year": 1984,
+  "series": "gov",
+  "value": 50
+ },
+ {
+  "year": 1985,
+  "series": "gov",
+  "value": 54
+ },
+ {
+  "year": 1986,
+  "series": "gov",
+  "value": 58
+ },
+ {
+  "year": 1987,
+  "series": "gov",
+  "value": 59
+ },
+ {
+  "year": 1988,
+  "series": "gov",
+  "value": 60
+ },
+ {
+  "year": 1989,
+  "series": "gov",
+  "value": 60
+ },
+ {
+  "year": 1990,
+  "series": "gov",
+  "value": 62
+ },
+ {
+  "year": 1991,
+  "series": "gov",
+  "value": 66
+ },
+ {
+  "year": 1992,
+  "series": "gov",
+  "value": 69
+ },
+ {
+  "year": 1993,
+  "series": "gov",
+  "value": 70
+ },
+ {
+  "year": 1994,
+  "series": "gov",
+  "value": 69
+ },
+ {
+  "year": 1995,
+  "series": "gov",
+  "value": 69
+ },
+ {
+  "year": 1996,
+  "series": "gov",
+  "value": 68
+ },
+ {
+  "year": 1997,
+  "series": "gov",
+  "value": 66
+ },
+ {
+  "year": 1998,
+  "series": "gov",
+  "value": 62
+ },
+ {
+  "year": 1999,
+  "series": "gov",
+  "value": 59
+ },
+ {
+  "year": 2000,
+  "series": "gov",
+  "value": 53
+ },
+ {
+  "year": 2001,
+  "series": "gov",
+  "value": 53
+ },
+ {
+  "year": 2002,
+  "series": "gov",
+  "value": 55
+ },
+ {
+  "year": 2003,
+  "series": "gov",
+  "value": 59
+ },
+ {
+  "year": 2004,
+  "series": "gov",
+  "value": 65
+ },
+ {
+  "year": 2005,
+  "series": "gov",
+  "value": 65
+ },
+ {
+  "year": 2006,
+  "series": "gov",
+  "value": 64
+ },
+ {
+  "year": 2007,
+  "series": "gov",
+  "value": 64
+ },
+ {
+  "year": 2008,
+  "series": "gov",
+  "value": 73
+ },
+ {
+  "year": 2009,
+  "series": "gov",
+  "value": 86
+ },
+ {
+  "year": 2010,
+  "series": "gov",
+  "value": 95
+ },
+ {
+  "year": 2011,
+  "series": "gov",
+  "value": 99
+ },
+ {
+  "year": 2012,
+  "series": "gov",
+  "value": 102
+ },
+ {
+  "year": 2013,
+  "series": "gov",
+  "value": 105
+ },
+ {
+  "year": 2014,
+  "series": "gov",
+  "value": 105
+ },
+ {
+  "year": 2015,
+  "series": "gov",
+  "value": 105
+ },
+ {
+  "year": 2016,
+  "series": "gov",
+  "value": 105
+ },
+ {
+  "year": 2017,
+  "series": "gov",
+  "value": 102
+ },
+ {
+  "year": 2018,
+  "series": "gov",
+  "value": 105
+ },
+ {
+  "year": 2019,
+  "series": "gov",
+  "value": 106
+ },
+ {
+  "year": 2020,
+  "series": "gov",
+  "value": 126
+ },
+ {
+  "year": 2021,
+  "series": "gov",
+  "value": 119
+ },
+ {
+  "year": 2022,
+  "series": "gov",
+  "value": 117
+ },
+ {
+  "year": 2023,
+  "series": "gov",
+  "value": 119
+ },
+ {
+  "year": 2024,
+  "series": "gov",
+  "value": 121
+ },
+ {
+  "year": 2025,
+  "series": "gov",
+  "value": 122
+ },
+ {
+  "year": 2026,
+  "series": "gov",
+  "value": 121
+ },
+ {
+  "year": 1947,
+  "series": "all",
+  "value": 144
+ },
+ {
+  "year": 1948,
+  "series": "all",
+  "value": 139
+ },
+ {
+  "year": 1949,
+  "series": "all",
+  "value": 150
+ },
+ {
+  "year": 1950,
+  "series": "all",
+  "value": 136
+ },
+ {
+  "year": 1951,
+  "series": "all",
+  "value": 129
+ },
+ {
+  "year": 1952,
+  "series": "all",
+  "value": 131
+ },
+ {
+  "year": 1953,
+  "series": "all",
+  "value": 138
+ },
+ {
+  "year": 1954,
+  "series": "all",
+  "value": 140
+ },
+ {
+  "year": 1955,
+  "series": "all",
+  "value": 137
+ },
+ {
+  "year": 1956,
+  "series": "all",
+  "value": 137
+ },
+ {
+  "year": 1957,
+  "series": "all",
+  "value": 139
+ },
+ {
+  "year": 1958,
+  "series": "all",
+  "value": 141
+ },
+ {
+  "year": 1959,
+  "series": "all",
+  "value": 144
+ },
+ {
+  "year": 1960,
+  "series": "all",
+  "value": 149
+ },
+ {
+  "year": 1961,
+  "series": "all",
+  "value": 148
+ },
+ {
+  "year": 1962,
+  "series": "all",
+  "value": 150
+ },
+ {
+  "year": 1963,
+  "series": "all",
+  "value": 151
+ },
+ {
+  "year": 1964,
+  "series": "all",
+  "value": 153
+ },
+ {
+  "year": 1965,
+  "series": "all",
+  "value": 148
+ },
+ {
+  "year": 1966,
+  "series": "all",
+  "value": 147
+ },
+ {
+  "year": 1967,
+  "series": "all",
+  "value": 151
+ },
+ {
+  "year": 1968,
+  "series": "all",
+  "value": 148
+ },
+ {
+  "year": 1969,
+  "series": "all",
+  "value": 150
+ },
+ {
+  "year": 1970,
+  "series": "all",
+  "value": 153
+ },
+ {
+  "year": 1971,
+  "series": "all",
+  "value": 154
+ },
+ {
+  "year": 1972,
+  "series": "all",
+  "value": 153
+ },
+ {
+  "year": 1973,
+  "series": "all",
+  "value": 154
+ },
+ {
+  "year": 1974,
+  "series": "all",
+  "value": 158
+ },
+ {
+  "year": 1975,
+  "series": "all",
+  "value": 155
+ },
+ {
+  "year": 1976,
+  "series": "all",
+  "value": 158
+ },
+ {
+  "year": 1977,
+  "series": "all",
+  "value": 160
+ },
+ {
+  "year": 1978,
+  "series": "all",
+  "value": 161
+ },
+ {
+  "year": 1979,
+  "series": "all",
+  "value": 166
+ },
+ {
+  "year": 1980,
+  "series": "all",
+  "value": 168
+ },
+ {
+  "year": 1981,
+  "series": "all",
+  "value": 173
+ },
+ {
+  "year": 1982,
+  "series": "all",
+  "value": 185
+ },
+ {
+  "year": 1983,
+  "series": "all",
+  "value": 185
+ },
+ {
+  "year": 1984,
+  "series": "all",
+  "value": 196
+ },
+ {
+  "year": 1985,
+  "series": "all",
+  "value": 213
+ },
+ {
+  "year": 1986,
+  "series": "all",
+  "value": 232
+ },
+ {
+  "year": 1987,
+  "series": "all",
+  "value": 238
+ },
+ {
+  "year": 1988,
+  "series": "all",
+  "value": 242
+ },
+ {
+  "year": 1989,
+  "series": "all",
+  "value": 247
+ },
+ {
+  "year": 1990,
+  "series": "all",
+  "value": 252
+ },
+ {
+  "year": 1991,
+  "series": "all",
+  "value": 253
+ },
+ {
+  "year": 1992,
+  "series": "all",
+  "value": 251
+ },
+ {
+  "year": 1993,
+  "series": "all",
+  "value": 258
+ },
+ {
+  "year": 1994,
+  "series": "all",
+  "value": 259
+ },
+ {
+  "year": 1995,
+  "series": "all",
+  "value": 267
+ },
+ {
+  "year": 1996,
+  "series": "all",
+  "value": 269
+ },
+ {
+  "year": 1997,
+  "series": "all",
+  "value": 274
+ },
+ {
+  "year": 1998,
+  "series": "all",
+  "value": 281
+ },
+ {
+  "year": 1999,
+  "series": "all",
+  "value": 287
+ },
+ {
+  "year": 2000,
+  "series": "all",
+  "value": 291
+ },
+ {
+  "year": 2001,
+  "series": "all",
+  "value": 307
+ },
+ {
+  "year": 2002,
+  "series": "all",
+  "value": 319
+ },
+ {
+  "year": 2003,
+  "series": "all",
+  "value": 327
+ },
+ {
+  "year": 2004,
+  "series": "all",
+  "value": 343
+ },
+ {
+  "year": 2005,
+  "series": "all",
+  "value": 352
+ },
+ {
+  "year": 2006,
+  "series": "all",
+  "value": 369
+ },
+ {
+  "year": 2007,
+  "series": "all",
+  "value": 389
+ },
+ {
+  "year": 2008,
+  "series": "all",
+  "value": 398
+ },
+ {
+  "year": 2009,
+  "series": "all",
+  "value": 390
+ },
+ {
+  "year": 2010,
+  "series": "all",
+  "value": 380
+ },
+ {
+  "year": 2011,
+  "series": "all",
+  "value": 376
+ },
+ {
+  "year": 2012,
+  "series": "all",
+  "value": 375
+ },
+ {
+  "year": 2013,
+  "series": "all",
+  "value": 367
+ },
+ {
+  "year": 2014,
+  "series": "all",
+  "value": 365
+ },
+ {
+  "year": 2015,
+  "series": "all",
+  "value": 364
+ },
+ {
+  "year": 2016,
+  "series": "all",
+  "value": 364
+ },
+ {
+  "year": 2017,
+  "series": "all",
+  "value": 362
+ },
+ {
+  "year": 2018,
+  "series": "all",
+  "value": 362
+ },
+ {
+  "year": 2019,
+  "series": "all",
+  "value": 362
+ },
+ {
+  "year": 2020,
+  "series": "all",
+  "value": 394
+ },
+ {
+  "year": 2021,
+  "series": "all",
+  "value": 383
+ },
+ {
+  "year": 2022,
+  "series": "all",
+  "value": 377
+ },
+ {
+  "year": 2023,
+  "series": "all",
+  "value": 368
+ },
+ {
+  "year": 2024,
+  "series": "all",
+  "value": 364
+ },
+ {
+  "year": 2025,
+  "series": "all",
+  "value": 367
+ },
+ {
+  "year": 2026,
+  "series": "all",
+  "value": 365
+ },
+ {
+  "year": 1880,
+  "series": "rate",
+  "value": 3.7
+ },
+ {
+  "year": 1881,
+  "series": "rate",
+  "value": 3.6
+ },
+ {
+  "year": 1882,
+  "series": "rate",
+  "value": 3.6
+ },
+ {
+  "year": 1883,
+  "series": "rate",
+  "value": 3.6
+ },
+ {
+  "year": 1884,
+  "series": "rate",
+  "value": 3.5
+ },
+ {
+  "year": 1885,
+  "series": "rate",
+  "value": 3.4
+ },
+ {
+  "year": 1886,
+  "series": "rate",
+  "value": 3.5
+ },
+ {
+  "year": 1887,
+  "series": "rate",
+  "value": 3.7
+ },
+ {
+  "year": 1888,
+  "series": "rate",
+  "value": 3.5
+ },
+ {
+  "year": 1889,
+  "series": "rate",
+  "value": 3.4
+ },
+ {
+  "year": 1890,
+  "series": "rate",
+  "value": 3.6
+ },
+ {
+  "year": 1891,
+  "series": "rate",
+  "value": 3.6
+ },
+ {
+  "year": 1892,
+  "series": "rate",
+  "value": 3.7
+ },
+ {
+  "year": 1893,
+  "series": "rate",
+  "value": 3.7
+ },
+ {
+  "year": 1894,
+  "series": "rate",
+  "value": 3.5
+ },
+ {
+  "year": 1895,
+  "series": "rate",
+  "value": 3.6
+ },
+ {
+  "year": 1896,
+  "series": "rate",
+  "value": 3.4
+ },
+ {
+  "year": 1897,
+  "series": "rate",
+  "value": 3.4
+ },
+ {
+  "year": 1898,
+  "series": "rate",
+  "value": 3.1
+ },
+ {
+  "year": 1899,
+  "series": "rate",
+  "value": 3.1
+ },
+ {
+  "year": 1900,
+  "series": "rate",
+  "value": 3.1
+ },
+ {
+  "year": 1901,
+  "series": "rate",
+  "value": 3.2
+ },
+ {
+  "year": 1902,
+  "series": "rate",
+  "value": 3.3
+ },
+ {
+  "year": 1903,
+  "series": "rate",
+  "value": 3.4
+ },
+ {
+  "year": 1904,
+  "series": "rate",
+  "value": 3.5
+ },
+ {
+  "year": 1905,
+  "series": "rate",
+  "value": 3.4
+ },
+ {
+  "year": 1906,
+  "series": "rate",
+  "value": 3.6
+ },
+ {
+  "year": 1907,
+  "series": "rate",
+  "value": 3.9
+ },
+ {
+  "year": 1908,
+  "series": "rate",
+  "value": 3.8
+ },
+ {
+  "year": 1909,
+  "series": "rate",
+  "value": 3.9
+ },
+ {
+  "year": 1910,
+  "series": "rate",
+  "value": 4.0
+ },
+ {
+  "year": 1911,
+  "series": "rate",
+  "value": 4.0
+ },
+ {
+  "year": 1912,
+  "series": "rate",
+  "value": 4.4
+ },
+ {
+  "year": 1913,
+  "series": "rate",
+  "value": 4.2
+ },
+ {
+  "year": 1914,
+  "series": "rate",
+  "value": 4.2
+ },
+ {
+  "year": 1915,
+  "series": "rate",
+  "value": 4.1
+ },
+ {
+  "year": 1916,
+  "series": "rate",
+  "value": 4.2
+ },
+ {
+  "year": 1917,
+  "series": "rate",
+  "value": 4.5
+ },
+ {
+  "year": 1918,
+  "series": "rate",
+  "value": 4.5
+ },
+ {
+  "year": 1919,
+  "series": "rate",
+  "value": 4.9
+ },
+ {
+  "year": 1920,
+  "series": "rate",
+  "value": 5.1
+ },
+ {
+  "year": 1921,
+  "series": "rate",
+  "value": 4.4
+ },
+ {
+  "year": 1922,
+  "series": "rate",
+  "value": 4.3
+ },
+ {
+  "year": 1923,
+  "series": "rate",
+  "value": 4.1
+ },
+ {
+  "year": 1924,
+  "series": "rate",
+  "value": 3.9
+ },
+ {
+  "year": 1925,
+  "series": "rate",
+  "value": 3.7
+ },
+ {
+  "year": 1926,
+  "series": "rate",
+  "value": 3.4
+ },
+ {
+  "year": 1927,
+  "series": "rate",
+  "value": 3.3
+ },
+ {
+  "year": 1928,
+  "series": "rate",
+  "value": 3.6
+ },
+ {
+  "year": 1929,
+  "series": "rate",
+  "value": 3.3
+ },
+ {
+  "year": 1930,
+  "series": "rate",
+  "value": 3.3
+ },
+ {
+  "year": 1931,
+  "series": "rate",
+  "value": 3.6
+ },
+ {
+  "year": 1932,
+  "series": "rate",
+  "value": 3.3
+ },
+ {
+  "year": 1933,
+  "series": "rate",
+  "value": 3.1
+ },
+ {
+  "year": 1934,
+  "series": "rate",
+  "value": 2.8
+ },
+ {
+  "year": 1935,
+  "series": "rate",
+  "value": 2.7
+ },
+ {
+  "year": 1936,
+  "series": "rate",
+  "value": 2.7
+ },
+ {
+  "year": 1937,
+  "series": "rate",
+  "value": 2.6
+ },
+ {
+  "year": 1938,
+  "series": "rate",
+  "value": 2.4
+ },
+ {
+  "year": 1939,
+  "series": "rate",
+  "value": 2.2
+ },
+ {
+  "year": 1940,
+  "series": "rate",
+  "value": 2.0
+ },
+ {
+  "year": 1941,
+  "series": "rate",
+  "value": 2.4
+ },
+ {
+  "year": 1942,
+  "series": "rate",
+  "value": 2.5
+ },
+ {
+  "year": 1943,
+  "series": "rate",
+  "value": 2.5
+ },
+ {
+  "year": 1944,
+  "series": "rate",
+  "value": 2.4
+ },
+ {
+  "year": 1945,
+  "series": "rate",
+  "value": 2.2
+ },
+ {
+  "year": 1946,
+  "series": "rate",
+  "value": 2.2
+ },
+ {
+  "year": 1947,
+  "series": "rate",
+  "value": 2.4
+ },
+ {
+  "year": 1948,
+  "series": "rate",
+  "value": 2.3
+ },
+ {
+  "year": 1949,
+  "series": "rate",
+  "value": 2.3
+ },
+ {
+  "year": 1950,
+  "series": "rate",
+  "value": 2.5
+ },
+ {
+  "year": 1951,
+  "series": "rate",
+  "value": 2.7
+ },
+ {
+  "year": 1952,
+  "series": "rate",
+  "value": 2.8
+ },
+ {
+  "year": 1953,
+  "series": "rate",
+  "value": 2.6
+ },
+ {
+  "year": 1954,
+  "series": "rate",
+  "value": 2.5
+ },
+ {
+  "year": 1955,
+  "series": "rate",
+  "value": 3.0
+ },
+ {
+  "year": 1956,
+  "series": "rate",
+  "value": 3.6
+ },
+ {
+  "year": 1957,
+  "series": "rate",
+  "value": 3.2
+ },
+ {
+  "year": 1958,
+  "series": "rate",
+  "value": 3.9
+ },
+ {
+  "year": 1959,
+  "series": "rate",
+  "value": 4.7
+ },
+ {
+  "year": 1960,
+  "series": "rate",
+  "value": 3.8
+ },
+ {
+  "year": 1961,
+  "series": "rate",
+  "value": 4.1
+ },
+ {
+  "year": 1962,
+  "series": "rate",
+  "value": 3.9
+ },
+ {
+  "year": 1963,
+  "series": "rate",
+  "value": 4.1
+ },
+ {
+  "year": 1964,
+  "series": "rate",
+  "value": 4.2
+ },
+ {
+  "year": 1965,
+  "series": "rate",
+  "value": 4.6
+ },
+ {
+  "year": 1966,
+  "series": "rate",
+  "value": 4.8
+ },
+ {
+  "year": 1967,
+  "series": "rate",
+  "value": 5.7
+ },
+ {
+  "year": 1968,
+  "series": "rate",
+  "value": 6.0
+ },
+ {
+  "year": 1969,
+  "series": "rate",
+  "value": 7.7
+ },
+ {
+  "year": 1970,
+  "series": "rate",
+  "value": 6.4
+ },
+ {
+  "year": 1971,
+  "series": "rate",
+  "value": 5.9
+ },
+ {
+  "year": 1972,
+  "series": "rate",
+  "value": 6.4
+ },
+ {
+  "year": 1973,
+  "series": "rate",
+  "value": 6.7
+ },
+ {
+  "year": 1974,
+  "series": "rate",
+  "value": 7.4
+ },
+ {
+  "year": 1975,
+  "series": "rate",
+  "value": 8.0
+ },
+ {
+  "year": 1976,
+  "series": "rate",
+  "value": 6.9
+ },
+ {
+  "year": 1977,
+  "series": "rate",
+  "value": 7.7
+ },
+ {
+  "year": 1978,
+  "series": "rate",
+  "value": 9.0
+ },
+ {
+  "year": 1979,
+  "series": "rate",
+  "value": 10.4
+ },
+ {
+  "year": 1980,
+  "series": "rate",
+  "value": 12.8
+ },
+ {
+  "year": 1981,
+  "series": "rate",
+  "value": 13.7
+ },
+ {
+  "year": 1982,
+  "series": "rate",
+  "value": 10.5
+ },
+ {
+  "year": 1983,
+  "series": "rate",
+  "value": 11.8
+ },
+ {
+  "year": 1984,
+  "series": "rate",
+  "value": 11.5
+ },
+ {
+  "year": 1985,
+  "series": "rate",
+  "value": 9.3
+ },
+ {
+  "year": 1986,
+  "series": "rate",
+  "value": 7.1
+ },
+ {
+  "year": 1987,
+  "series": "rate",
+  "value": 9.0
+ },
+ {
+  "year": 1988,
+  "series": "rate",
+  "value": 9.1
+ },
+ {
+  "year": 1989,
+  "series": "rate",
+  "value": 7.8
+ },
+ {
+  "year": 1990,
+  "series": "rate",
+  "value": 8.1
+ },
+ {
+  "year": 1991,
+  "series": "rate",
+  "value": 7.1
+ },
+ {
+  "year": 1992,
+  "series": "rate",
+  "value": 6.8
+ },
+ {
+  "year": 1993,
+  "series": "rate",
+  "value": 5.8
+ },
+ {
+  "year": 1994,
+  "series": "rate",
+  "value": 7.8
+ },
+ {
+  "year": 1995,
+  "series": "rate",
+  "value": 5.7
+ },
+ {
+  "year": 1996,
+  "series": "rate",
+  "value": 6.3
+ },
+ {
+  "year": 1997,
+  "series": "rate",
+  "value": 5.8
+ },
+ {
+  "year": 1998,
+  "series": "rate",
+  "value": 4.7
+ },
+ {
+  "year": 1999,
+  "series": "rate",
+  "value": 6.3
+ },
+ {
+  "year": 2000,
+  "series": "rate",
+  "value": 5.2
+ },
+ {
+  "year": 2001,
+  "series": "rate",
+  "value": 5.1
+ },
+ {
+  "year": 2002,
+  "series": "rate",
+  "value": 4.0
+ },
+ {
+  "year": 2003,
+  "series": "rate",
+  "value": 4.3
+ },
+ {
+  "year": 2004,
+  "series": "rate",
+  "value": 4.2
+ },
+ {
+  "year": 2005,
+  "series": "rate",
+  "value": 4.5
+ },
+ {
+  "year": 2006,
+  "series": "rate",
+  "value": 4.6
+ },
+ {
+  "year": 2007,
+  "series": "rate",
+  "value": 4.1
+ },
+ {
+  "year": 2008,
+  "series": "rate",
+  "value": 2.4
+ },
+ {
+  "year": 2009,
+  "series": "rate",
+  "value": 3.6
+ },
+ {
+  "year": 2010,
+  "series": "rate",
+  "value": 3.3
+ },
+ {
+  "year": 2011,
+  "series": "rate",
+  "value": 2.0
+ },
+ {
+  "year": 2012,
+  "series": "rate",
+  "value": 1.7
+ },
+ {
+  "year": 2013,
+  "series": "rate",
+  "value": 2.9
+ },
+ {
+  "year": 2014,
+  "series": "rate",
+  "value": 2.2
+ },
+ {
+  "year": 2015,
+  "series": "rate",
+  "value": 2.2
+ },
+ {
+  "year": 2016,
+  "series": "rate",
+  "value": 2.5
+ },
+ {
+  "year": 2017,
+  "series": "rate",
+  "value": 2.4
+ },
+ {
+  "year": 2018,
+  "series": "rate",
+  "value": 2.8
+ },
+ {
+  "year": 2019,
+  "series": "rate",
+  "value": 1.9
+ },
+ {
+  "year": 2020,
+  "series": "rate",
+  "value": 0.9
+ },
+ {
+  "year": 2021,
+  "series": "rate",
+  "value": 1.5
+ },
+ {
+  "year": 2022,
+  "series": "rate",
+  "value": 3.6
+ },
+ {
+  "year": 2023,
+  "series": "rate",
+  "value": 4.0
+ },
+ {
+  "year": 2024,
+  "series": "rate",
+  "value": 4.4
+ },
+ {
+  "year": 2025,
+  "series": "rate",
+  "value": 4.1
+ },
+ {
+  "year": 2026,
+  "series": "rate",
+  "value": 5.1
+ }
+]
