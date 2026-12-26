@@ -100,6 +100,16 @@
   "hidden": null
  },
  {
+  "source": "Коммерсантъ",
+  "kind": "СМИ",
+  "interest": "Деловая газета Алишера Усманова.",
+  "claims": 14,
+  "links": 8,
+  "last": "2026-12-12",
+  "sites": "kommersant.ru",
+  "hidden": null
+ },
+ {
   "source": "Банк России",
   "kind": "Документы",
   "interest": "Говорит о собственных решениях и прогнозах. Заинтересован, чтобы ему верили: ожидания влияют на цены.",
@@ -110,16 +120,6 @@
   "hidden": null
  },
  {
-  "source": "Коммерсантъ",
-  "kind": "СМИ",
-  "interest": "Деловая газета Алишера Усманова.",
-  "claims": 10,
-  "links": 6,
-  "last": "2026-03-30",
-  "sites": "kommersant.ru",
-  "hidden": null
- },
- {
   "source": "Википедия на английском",
   "kind": "Справочники и сайты",
   "interest": "Правит кто угодно. Берём только таблицы со ссылками на статистику.",
@@ -127,6 +127,16 @@
   "links": 6,
   "last": "2026-12-26",
   "sites": "en.wikipedia.org",
+  "hidden": null
+ },
+ {
+  "source": "Амик",
+  "kind": "СМИ",
+  "interest": "Новостной сайт Барнаула.",
+  "claims": 8,
+  "links": 1,
+  "last": null,
+  "sites": "amic.ru",
   "hidden": null
  },
  {
@@ -150,16 +160,6 @@
   "hidden": null
  },
  {
-  "source": "Амик",
-  "kind": "СМИ",
-  "interest": "Новостной сайт Барнаула.",
-  "claims": 7,
-  "links": 1,
-  "last": null,
-  "sites": "amic.ru",
-  "hidden": null
- },
- {
   "source": "YouTube, записи об экспертах",
   "kind": "Справочники и сайты",
   "interest": "Канал отвечает за запись сам, редакции нет.",
@@ -167,6 +167,46 @@
   "links": 5,
   "last": "2026-12-07",
   "sites": "youtu.be",
+  "hidden": null
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claims": 5,
+  "links": 4,
+  "last": null,
+  "sites": "data.worldbank.org",
+  "hidden": null
+ },
+ {
+  "source": "МВФ, данные и прогнозы",
+  "kind": "Статистика",
+  "interest": "Даёт странам кредиты. Цифры получает от самих государств.",
+  "claims": 5,
+  "links": 5,
+  "last": null,
+  "sites": "imf.org",
+  "hidden": null
+ },
+ {
+  "source": "РБК",
+  "kind": "СМИ",
+  "interest": "Частный деловой холдинг, живёт на рекламе и подписке.",
+  "claims": 5,
+  "links": 4,
+  "last": "2026-12-17",
+  "sites": "rbc.ru",
+  "hidden": null
+ },
+ {
+  "source": "Cyprus Mail",
+  "kind": "СМИ",
+  "interest": "Газета Республики Кипр на английском языке.",
+  "claims": 4,
+  "links": 4,
+  "last": "2026-12-03",
+  "sites": "cyprus-mail.com",
   "hidden": null
  },
  {
@@ -180,13 +220,23 @@
   "hidden": null
  },
  {
-  "source": "Cyprus Mail",
+  "source": "Фонтанка",
   "kind": "СМИ",
-  "interest": "Газета Республики Кипр на английском языке.",
+  "interest": "Петербургское издание, живёт на рекламе.",
+  "claims": 4,
+  "links": 4,
+  "last": "2026-11-18",
+  "sites": "fontanka.ru",
+  "hidden": null
+ },
+ {
+  "source": "Maki Law, юристы по визам США",
+  "kind": "Справочники и сайты",
+  "interest": "Ищет клиентов среди тех, о ком пишет.",
   "claims": 3,
-  "links": 3,
-  "last": null,
-  "sites": "cyprus-mail.com",
+  "links": 1,
+  "last": "2026-08-21",
+  "sites": "makilawfirm.com",
   "hidden": null
  },
  {
@@ -200,6 +250,26 @@
   "hidden": "площадка ставок, закон № 244-ФЗ об азартных играх"
  },
  {
+  "source": "Sostav, блоги компаний",
+  "kind": "Справочники и сайты",
+  "interest": "Обзор написала не редакция, а автор блога. Чужие прогнозы собраны в одном месте.",
+  "claims": 3,
+  "links": 1,
+  "last": null,
+  "sites": "sostav.ru",
+  "hidden": null
+ },
+ {
+  "source": "The Local, Испания",
+  "kind": "СМИ",
+  "interest": "Издание для иностранцев в Испании, живёт на подписке.",
+  "claims": 3,
+  "links": 1,
+  "last": "2026-11-03",
+  "sites": "thelocal.es",
+  "hidden": null
+ },
+ {
   "source": "Yahoo Finance",
   "kind": "СМИ",
   "interest": "Живёт на рекламе. Котировки берёт у бирж, статьи часто пересказывают других.",
@@ -207,16 +277,6 @@
   "links": 2,
   "last": null,
   "sites": "finance.yahoo.com",
-  "hidden": null
- },
- {
-  "source": "Всемирный банк, открытые данные",
-  "kind": "Статистика",
-  "interest": "Получает цифры от самих государств и наследует их ошибки.",
-  "claims": 3,
-  "links": 2,
-  "last": null,
-  "sites": "data.worldbank.org",
   "hidden": null
  },
  {
@@ -250,13 +310,33 @@
   "hidden": null
  },
  {
-  "source": "Maki Law, юристы по визам США",
+  "source": "Сравни",
   "kind": "Справочники и сайты",
-  "interest": "Ищет клиентов среди тех, о ком пишет.",
+  "interest": "Подбирает кредиты и вклады, зарабатывает на заявках читателей.",
+  "claims": 3,
+  "links": 1,
+  "last": "2026-11-30",
+  "sites": "sravni.ru",
+  "hidden": null
+ },
+ {
+  "source": "EADaily",
+  "kind": "СМИ",
+  "interest": "Новостной сайт о России и соседних странах.",
+  "claims": 2,
+  "links": 2,
+  "last": "2026-12-23",
+  "sites": "eadaily.com",
+  "hidden": null
+ },
+ {
+  "source": "Haber7",
+  "kind": "СМИ",
+  "interest": "Турецкий новостной сайт.",
   "claims": 2,
   "links": 1,
-  "last": null,
-  "sites": "makilawfirm.com",
+  "last": "2026-12-26",
+  "sites": "haber7.com",
   "hidden": null
  },
  {
@@ -270,16 +350,6 @@
   "hidden": null
  },
  {
-  "source": "The Local, Испания",
-  "kind": "СМИ",
-  "interest": "Издание для иностранцев в Испании, живёт на подписке.",
-  "claims": 2,
-  "links": 1,
-  "last": null,
-  "sites": "thelocal.es",
-  "hidden": null
- },
- {
   "source": "Белый дом",
   "kind": "Документы",
   "interest": "Сторона событий: первоисточник заявлений, а не доказательство.",
@@ -287,6 +357,26 @@
   "links": 2,
   "last": "2026-04-01",
   "sites": "whitehouse.gov",
+  "hidden": null
+ },
+ {
+  "source": "Ведомости",
+  "kind": "СМИ",
+  "interest": "Деловая газета, живёт на рекламе и подписке.",
+  "claims": 2,
+  "links": 2,
+  "last": "2026-12-11",
+  "sites": "vedomosti.ru",
+  "hidden": null
+ },
+ {
+  "source": "Гражданин мира, помощь с переездом",
+  "kind": "Справочники и сайты",
+  "interest": "Продаёт услуги тем, кто переезжает.",
+  "claims": 2,
+  "links": 1,
+  "last": "2026-02-13",
+  "sites": "g-mira.ru",
   "hidden": null
  },
  {
@@ -320,13 +410,13 @@
   "hidden": null
  },
  {
-  "source": "РБК",
+  "source": "Русбейс",
   "kind": "СМИ",
-  "interest": "Частный деловой холдинг, живёт на рекламе и подписке.",
+  "interest": "Издание о бизнесе, живёт на рекламе и партнёрских материалах.",
   "claims": 2,
   "links": 1,
   "last": null,
-  "sites": "rbc.ru",
+  "sites": "rb.ru",
   "hidden": null
  },
  {
@@ -347,6 +437,26 @@
   "links": 1,
   "last": "2026-12-26",
   "sites": "smotrim.ru",
+  "hidden": null
+ },
+ {
+  "source": "Эксперт",
+  "kind": "СМИ",
+  "interest": "Деловой журнал.",
+  "claims": 2,
+  "links": 1,
+  "last": null,
+  "sites": "expert.ru",
+  "hidden": null
+ },
+ {
+  "source": "Янис Клюге, блог Russianomics",
+  "kind": "Справочники и сайты",
+  "interest": "Немецкий экономист. Считает контракты по выплатам из бюджетов регионов, это оценка, а не учёт.",
+  "claims": 2,
+  "links": 2,
+  "last": "2026-12-06",
+  "sites": "janiskluge.substack.com",
   "hidden": null
  },
  {
@@ -390,6 +500,16 @@
   "hidden": null
  },
  {
+  "source": "Bağımsız",
+  "kind": "СМИ",
+  "interest": "Газета Северного Кипра.",
+  "claims": 1,
+  "links": 1,
+  "last": "2026-10-02",
+  "sites": "bagimsiz.com",
+  "hidden": null
+ },
+ {
   "source": "Besa, агентство недвижимости",
   "kind": "Справочники и сайты",
   "interest": "Продаёт жильё тем, кто переезжает.",
@@ -397,6 +517,26 @@
   "links": 1,
   "last": null,
   "sites": "besa-g.com",
+  "hidden": null
+ },
+ {
+  "source": "Cyprus VIP Estates",
+  "kind": "Справочники и сайты",
+  "interest": "Продаёт жильё на Кипре тем, кто переезжает.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "cyprusvipestates.com",
+  "hidden": null
+ },
+ {
+  "source": "EastRussia",
+  "kind": "СМИ",
+  "interest": "Издание о Дальнем Востоке.",
+  "claims": 1,
+  "links": 1,
+  "last": "2026-12-01",
+  "sites": "eastrussia.ru",
   "hidden": null
  },
  {
@@ -420,16 +560,6 @@
   "hidden": null
  },
  {
-  "source": "Haber7",
-  "kind": "СМИ",
-  "interest": "Турецкий новостной сайт.",
-  "claims": 1,
-  "links": 1,
-  "last": null,
-  "sites": "haber7.com",
-  "hidden": null
- },
- {
   "source": "Helsinki Times",
   "kind": "СМИ",
   "interest": "Финская газета на английском языке.",
@@ -437,6 +567,46 @@
   "links": 1,
   "last": "2025-12-24",
   "sites": "helsinkitimes.fi",
+  "hidden": null
+ },
+ {
+  "source": "Hürriyet",
+  "kind": "СМИ",
+  "interest": "Крупная турецкая газета, владелец близок к власти.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "hurriyet.com.tr",
+  "hidden": null
+ },
+ {
+  "source": "Kipra, аренда машин",
+  "kind": "Справочники и сайты",
+  "interest": "Сдаёт машины на Северном Кипре, справочник ведёт для клиентов.",
+  "claims": 1,
+  "links": 1,
+  "last": "2026-11-01",
+  "sites": "kiprarent.com",
+  "hidden": null
+ },
+ {
+  "source": "Mağusa Haber Ajansı",
+  "kind": "СМИ",
+  "interest": "Новостной сайт из Фамагусты на Северном Кипре.",
+  "claims": 1,
+  "links": 1,
+  "last": "2026-12-01",
+  "sites": "mhahaber.com",
+  "hidden": null
+ },
+ {
+  "source": "Murblz, помощь с переездом",
+  "kind": "Справочники и сайты",
+  "interest": "Продаёт услуги тем, кто переезжает.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "murblz.com",
   "hidden": null
  },
  {
@@ -510,6 +680,26 @@
   "hidden": null
  },
  {
+  "source": "The Straits Times",
+  "kind": "СМИ",
+  "interest": "Главная газета Сингапура, часть денег даёт государство.",
+  "claims": 1,
+  "links": 1,
+  "last": "2026-11-06",
+  "sites": "straitstimes.com",
+  "hidden": null
+ },
+ {
+  "source": "iXBT",
+  "kind": "СМИ",
+  "interest": "Издание о технике, живёт на рекламе.",
+  "claims": 1,
+  "links": 1,
+  "last": "2026-07-23",
+  "sites": "ixbt.com",
+  "hidden": null
+ },
+ {
   "source": "Аргументы и факты, Казань",
   "kind": "СМИ",
   "interest": "Городское издание газеты «Аргументы и факты».",
@@ -527,6 +717,16 @@
   "links": 1,
   "last": "2026-02",
   "sites": "cbo.gov",
+  "hidden": null
+ },
+ {
+  "source": "Визовое агентство «Виза Лаб»",
+  "kind": "Справочники и сайты",
+  "interest": "Продаёт услуги тем, кто переезжает.",
+  "claims": 1,
+  "links": 1,
+  "last": "2026-07-13",
+  "sites": "visa-lab.ru",
   "hidden": null
  },
  {
@@ -580,16 +780,6 @@
   "hidden": null
  },
  {
-  "source": "Гражданин мира, помощь с переездом",
-  "kind": "Справочники и сайты",
-  "interest": "Продаёт услуги тем, кто переезжает.",
-  "claims": 1,
-  "links": 1,
-  "last": null,
-  "sites": "g-mira.ru",
-  "hidden": null
- },
- {
   "source": "Дипломатическая служба ЕС",
   "kind": "Документы",
   "interest": "Сторона событий: первоисточник заявлений, а не доказательство.",
@@ -620,13 +810,13 @@
   "hidden": null
  },
  {
-  "source": "МВФ, база долгов",
-  "kind": "Статистика",
-  "interest": "Даёт странам кредиты. Цифры получает от самих государств.",
+  "source": "Капитал страны",
+  "kind": "СМИ",
+  "interest": "Сайт об экономике России, пересказывает чужие данные.",
   "claims": 1,
   "links": 1,
-  "last": null,
-  "sites": "imf.org",
+  "last": "2026-12-21",
+  "sites": "kapital-rus.ru",
   "hidden": null
  },
  {
@@ -730,16 +920,6 @@
   "hidden": null
  },
  {
-  "source": "Русбейс",
-  "kind": "СМИ",
-  "interest": "Издание о бизнесе, живёт на рекламе и партнёрских материалах.",
-  "claims": 1,
-  "links": 1,
-  "last": null,
-  "sites": "rb.ru",
-  "hidden": null
- },
- {
   "source": "Сайт Йосефа Мизрахи",
   "kind": "Справочники и сайты",
   "interest": "Сам о себе.",
@@ -797,16 +977,6 @@
   "links": 1,
   "last": "2026-09-23",
   "sites": "forum-strategy.ru",
-  "hidden": null
- },
- {
-  "source": "Эксперт",
-  "kind": "СМИ",
-  "interest": "Деловой журнал.",
-  "claims": 1,
-  "links": 1,
-  "last": null,
-  "sites": "expert.ru",
   "hidden": null
  },
  {

@@ -1,0 +1,434 @@
+[
+ {
+  "country": "Россия",
+  "metric": "Рост цен",
+  "value": 4.8,
+  "unit": "%",
+  "better": "low",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO"
+ },
+ {
+  "country": "Беларусь",
+  "metric": "Рост цен",
+  "value": 5.1,
+  "unit": "%",
+  "better": "low",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO"
+ },
+ {
+  "country": "Казахстан",
+  "metric": "Рост цен",
+  "value": 8.2,
+  "unit": "%",
+  "better": "low",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO"
+ },
+ {
+  "country": "Республика Кипр",
+  "metric": "Рост цен",
+  "value": 1.9,
+  "unit": "%",
+  "better": "low",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO"
+ },
+ {
+  "country": "Турция",
+  "metric": "Рост цен",
+  "value": 26.5,
+  "unit": "%",
+  "better": "low",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO"
+ },
+ {
+  "country": "Германия",
+  "metric": "Рост цен",
+  "value": 3.1,
+  "unit": "%",
+  "better": "low",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO"
+ },
+ {
+  "country": "Испания",
+  "metric": "Рост цен",
+  "value": 2.7,
+  "unit": "%",
+  "better": "low",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO"
+ },
+ {
+  "country": "США",
+  "metric": "Рост цен",
+  "value": 2.8,
+  "unit": "%",
+  "better": "low",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/PCPIPCH@WEO"
+ },
+ {
+  "country": "Россия",
+  "metric": "Рост экономики",
+  "value": 0.9,
+  "unit": "%",
+  "better": "high",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO"
+ },
+ {
+  "country": "Беларусь",
+  "metric": "Рост экономики",
+  "value": 1.2,
+  "unit": "%",
+  "better": "high",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO"
+ },
+ {
+  "country": "Казахстан",
+  "metric": "Рост экономики",
+  "value": 4.9,
+  "unit": "%",
+  "better": "high",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO"
+ },
+ {
+  "country": "Республика Кипр",
+  "metric": "Рост экономики",
+  "value": 3.2,
+  "unit": "%",
+  "better": "high",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO"
+ },
+ {
+  "country": "Турция",
+  "metric": "Рост экономики",
+  "value": 3.6,
+  "unit": "%",
+  "better": "high",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO"
+ },
+ {
+  "country": "Германия",
+  "metric": "Рост экономики",
+  "value": 1.1,
+  "unit": "%",
+  "better": "high",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO"
+ },
+ {
+  "country": "Испания",
+  "metric": "Рост экономики",
+  "value": 1.8,
+  "unit": "%",
+  "better": "high",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO"
+ },
+ {
+  "country": "США",
+  "metric": "Рост экономики",
+  "value": 2.3,
+  "unit": "%",
+  "better": "high",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/NGDP_RPCH@WEO"
+ },
+ {
+  "country": "Россия",
+  "metric": "Безработица",
+  "value": 2.4,
+  "unit": "%",
+  "better": "low",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/LUR@WEO"
+ },
+ {
+  "country": "Беларусь",
+  "metric": "Безработица",
+  "value": 2.5,
+  "unit": "%",
+  "better": "low",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/LUR@WEO"
+ },
+ {
+  "country": "Казахстан",
+  "metric": "Безработица",
+  "value": 4.5,
+  "unit": "%",
+  "better": "low",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/LUR@WEO"
+ },
+ {
+  "country": "Республика Кипр",
+  "metric": "Безработица",
+  "value": 4.4,
+  "unit": "%",
+  "better": "low",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/LUR@WEO"
+ },
+ {
+  "country": "Турция",
+  "metric": "Безработица",
+  "value": 8.3,
+  "unit": "%",
+  "better": "low",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/LUR@WEO"
+ },
+ {
+  "country": "Германия",
+  "metric": "Безработица",
+  "value": 3.7,
+  "unit": "%",
+  "better": "low",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/LUR@WEO"
+ },
+ {
+  "country": "Испания",
+  "metric": "Безработица",
+  "value": 9.8,
+  "unit": "%",
+  "better": "low",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/LUR@WEO"
+ },
+ {
+  "country": "США",
+  "metric": "Безработица",
+  "value": 4.0,
+  "unit": "%",
+  "better": "low",
+  "note": "прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/LUR@WEO"
+ },
+ {
+  "country": "Россия",
+  "metric": "Продолжительность жизни",
+  "value": 73.4,
+  "unit": "года",
+  "better": "high",
+  "note": "Всемирный банк, 2024 год",
+  "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
+ },
+ {
+  "country": "Беларусь",
+  "metric": "Продолжительность жизни",
+  "value": 74.4,
+  "unit": "года",
+  "better": "high",
+  "note": "Всемирный банк, 2024 год",
+  "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
+ },
+ {
+  "country": "Казахстан",
+  "metric": "Продолжительность жизни",
+  "value": 74.5,
+  "unit": "года",
+  "better": "high",
+  "note": "Всемирный банк, 2024 год",
+  "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
+ },
+ {
+  "country": "Республика Кипр",
+  "metric": "Продолжительность жизни",
+  "value": 81.8,
+  "unit": "года",
+  "better": "high",
+  "note": "Всемирный банк, 2024 год",
+  "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
+ },
+ {
+  "country": "Турция",
+  "metric": "Продолжительность жизни",
+  "value": 77.4,
+  "unit": "года",
+  "better": "high",
+  "note": "Всемирный банк, 2024 год",
+  "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
+ },
+ {
+  "country": "Германия",
+  "metric": "Продолжительность жизни",
+  "value": 80.8,
+  "unit": "года",
+  "better": "high",
+  "note": "Всемирный банк, 2024 год",
+  "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
+ },
+ {
+  "country": "Испания",
+  "metric": "Продолжительность жизни",
+  "value": 83.9,
+  "unit": "года",
+  "better": "high",
+  "note": "Всемирный банк, 2024 год",
+  "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
+ },
+ {
+  "country": "США",
+  "metric": "Продолжительность жизни",
+  "value": 78.9,
+  "unit": "года",
+  "better": "high",
+  "note": "Всемирный банк, 2024 год",
+  "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
+ },
+ {
+  "country": "Россия",
+  "metric": "Убийства",
+  "value": 6.8,
+  "unit": "на 100 тысяч",
+  "better": "low",
+  "note": "Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",
+  "url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5"
+ },
+ {
+  "country": "Беларусь",
+  "metric": "Убийства",
+  "value": 2.4,
+  "unit": "на 100 тысяч",
+  "better": "low",
+  "note": "Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",
+  "url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5"
+ },
+ {
+  "country": "Казахстан",
+  "metric": "Убийства",
+  "value": 2.6,
+  "unit": "на 100 тысяч",
+  "better": "low",
+  "note": "Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",
+  "url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5"
+ },
+ {
+  "country": "Республика Кипр",
+  "metric": "Убийства",
+  "value": 0.8,
+  "unit": "на 100 тысяч",
+  "better": "low",
+  "note": "Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",
+  "url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5"
+ },
+ {
+  "country": "Турция",
+  "metric": "Убийства",
+  "value": 3.2,
+  "unit": "на 100 тысяч",
+  "better": "low",
+  "note": "Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",
+  "url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5"
+ },
+ {
+  "country": "Германия",
+  "metric": "Убийства",
+  "value": 0.9,
+  "unit": "на 100 тысяч",
+  "better": "low",
+  "note": "Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",
+  "url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5"
+ },
+ {
+  "country": "Испания",
+  "metric": "Убийства",
+  "value": 0.7,
+  "unit": "на 100 тысяч",
+  "better": "low",
+  "note": "Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",
+  "url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5"
+ },
+ {
+  "country": "США",
+  "metric": "Убийства",
+  "value": 5.8,
+  "unit": "на 100 тысяч",
+  "better": "low",
+  "note": "Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",
+  "url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5"
+ },
+ {
+  "country": "Россия",
+  "metric": "Доход страны на человека",
+  "value": 18.7,
+  "unit": "тыс. $",
+  "better": "high",
+  "note": "ВВП на человека, прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/NGDPDPC@WEO"
+ },
+ {
+  "country": "Беларусь",
+  "metric": "Доход страны на человека",
+  "value": 12.2,
+  "unit": "тыс. $",
+  "better": "high",
+  "note": "ВВП на человека, прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/NGDPDPC@WEO"
+ },
+ {
+  "country": "Казахстан",
+  "metric": "Доход страны на человека",
+  "value": 20.8,
+  "unit": "тыс. $",
+  "better": "high",
+  "note": "ВВП на человека, прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/NGDPDPC@WEO"
+ },
+ {
+  "country": "Республика Кипр",
+  "metric": "Доход страны на человека",
+  "value": 46.6,
+  "unit": "тыс. $",
+  "better": "high",
+  "note": "ВВП на человека, прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/NGDPDPC@WEO"
+ },
+ {
+  "country": "Турция",
+  "metric": "Доход страны на человека",
+  "value": 22.5,
+  "unit": "тыс. $",
+  "better": "high",
+  "note": "ВВП на человека, прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/NGDPDPC@WEO"
+ },
+ {
+  "country": "Германия",
+  "metric": "Доход страны на человека",
+  "value": 68.1,
+  "unit": "тыс. $",
+  "better": "high",
+  "note": "ВВП на человека, прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/NGDPDPC@WEO"
+ },
+ {
+  "country": "Испания",
+  "metric": "Доход страны на человека",
+  "value": 43.5,
+  "unit": "тыс. $",
+  "better": "high",
+  "note": "ВВП на человека, прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/NGDPDPC@WEO"
+ },
+ {
+  "country": "США",
+  "metric": "Доход страны на человека",
+  "value": 100.2,
+  "unit": "тыс. $",
+  "better": "high",
+  "note": "ВВП на человека, прогноз МВФ на 2027 год",
+  "url": "https://www.imf.org/external/datamapper/NGDPDPC@WEO"
+ }
+]
