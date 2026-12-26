@@ -20,6 +20,8 @@
 | [Источники](csv/sources.csv) | 99 | Все источники атласа: вид, чей интерес, сколько утверждений держится на каждом. | [CSV](csv/sources.csv), [JSON](json/sources.json) |
 | [Все ссылки на источники](csv/source_links.csv) | 625 | Каждая ссылка атласа: источник, что она подтверждает, дата. | [CSV](csv/source_links.csv), [JSON](json/source_links.json) |
 
+Весь атлас одним документом A4: [atlas-report.pdf](https://github.com/ialvovsky/atlas-data/releases/latest/download/atlas-report.pdf), собирается заново с каждым выпуском.
+
 ## Подключить к ИИ
 
 Весь атлас одним адресом MCP: `https://atlas.alvovsky.ru/mcp`
