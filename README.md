@@ -8,8 +8,8 @@
 
 | Набор | Строк | О чём | Скачать |
 |---|---|---|---|
-| [Прогнозы](csv/forecasts.csv) | 60 | Вероятности событий 2027 года: исходное число, наша оценка, условие проверки. | [CSV](csv/forecasts.csv), [JSON](json/forecasts.json) |
-| [Журнал прогнозов](csv/forecast_log.csv) | 435 | Каждая оценка с датой. У строки есть отпечаток: сравните два выпуска, и увидите, если прогноз исправили задним числом. | [CSV](csv/forecast_log.csv), [JSON](json/forecast_log.json) |
+| [Прогнозы](csv/forecasts.csv) | 124 | Вероятности событий 2027 года и до конца 2032 года: исходное число, наша оценка, условие проверки. | [CSV](csv/forecasts.csv), [JSON](json/forecasts.json) |
+| [Журнал прогнозов](csv/forecast_log.csv) | 683 | Каждая оценка с датой. У строки есть отпечаток: сравните два выпуска, и увидите, если прогноз исправили задним числом. | [CSV](csv/forecast_log.csv), [JSON](json/forecast_log.json) |
 | [Позиции экспертов](csv/expert_positions.csv) | 54 | Где эксперты расходятся: спор, место каждого на шкале, дословная цитата. | [CSV](csv/expert_positions.csv), [JSON](json/expert_positions.json) |
 | [Проверенные прогнозы экспертов](csv/expert_checked.csv) | 7 | Что эксперт предсказал и чем кончилось. Из этого считается, верить ли ему. | [CSV](csv/expert_checked.csv), [JSON](json/expert_checked.json) |
 | [Даты 2027 года](csv/dates_2027.csv) | 46 | Что и когда произойдёт: решения, законы, выборы. | [CSV](csv/dates_2027.csv), [JSON](json/dates_2027.json) |
@@ -17,8 +17,8 @@
 | [Обвалы акций США](csv/market_crashes.csv) | 18 | Все падения, которые мы считаем обвалами, с 1871 года, с поправкой на цены. | [CSV](csv/market_crashes.csv), [JSON](json/market_crashes.json) |
 | [Акции США по годам и месяцам](csv/stocks_monthly.csv) | 625 | Реальный ряд цен акций, наш расчёт по данным Роберта Шиллера. | [CSV](csv/stocks_monthly.csv), [JSON](json/stocks_monthly.json) |
 | [Долг США](csv/us_debt.csv) | 373 | Государственный долг, все долги экономики и ставка по годам. Данные ФРС и МВФ. | [CSV](csv/us_debt.csv), [JSON](json/us_debt.json) |
-| [Источники](csv/sources.csv) | 109 | Все источники атласа: вид, чей интерес, сколько утверждений держится на каждом. | [CSV](csv/sources.csv), [JSON](json/sources.json) |
-| [Все ссылки на источники](csv/source_links.csv) | 642 | Каждая ссылка атласа: источник, что она подтверждает, дата. | [CSV](csv/source_links.csv), [JSON](json/source_links.json) |
+| [Источники](csv/sources.csv) | 115 | Все источники атласа: вид, чей интерес, сколько утверждений держится на каждом. | [CSV](csv/sources.csv), [JSON](json/sources.json) |
+| [Все ссылки на источники](csv/source_links.csv) | 691 | Каждая ссылка атласа: источник, что она подтверждает, дата. | [CSV](csv/source_links.csv), [JSON](json/source_links.json) |
 
 Весь атлас одним документом A4: [atlas-report.pdf](https://github.com/ialvovsky/atlas-data/releases/latest/download/atlas-report.pdf), собирается заново с каждым выпуском.
 
@@ -55,7 +55,7 @@ CSV в UTF-8 с BOM, разделитель запятая: открываетс
 
 ### forecasts
 
-Вероятности событий 2027 года: исходное число, наша оценка, условие проверки.
+Вероятности событий 2027 года и до конца 2032 года: исходное число, наша оценка, условие проверки.
 
 | Поле | Что это |
 |---|---|
@@ -73,6 +73,7 @@ CSV в UTF-8 с BOM, разделитель запятая: открываетс
 | `outcome` | итог: 1 сбылось, 0 нет, пусто пока ждём |
 | `first_date` | когда вопрос появился |
 | `first_base` | исходная вероятность в тот день |
+| `by_year` | шанс к концу 2027, 2028, 2029, 2030, 2031, 2032 года через точку с запятой, если считали по годам |
 | `base_url` | прямая ссылка на источник исходного числа |
 
 ### forecast_log

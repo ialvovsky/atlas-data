@@ -3715,6 +3715,14 @@
   "source": "Банк России",
   "kind": "Документы",
   "interest": "Говорит о собственных решениях и прогнозах. Заинтересован, чтобы ему верили: ожидания влияют на цены.",
+  "claim": "Доллар подорожает на четверть или больше за один год до конца 2032-го: исходное число",
+  "date": null,
+  "url": "https://www.cbr.ru/currency_base/dynamics/"
+ },
+ {
+  "source": "Банк России",
+  "kind": "Документы",
+  "interest": "Говорит о собственных решениях и прогнозах. Заинтересован, чтобы ему верили: ожидания влияют на цены.",
   "claim": "ЦБ РФ: решение по ключевой ставке и новый прогноз",
   "date": null,
   "url": "https://www.cbr.ru/dkp/cal_mp/"
@@ -3776,20 +3784,68 @@
   "url": "https://en.wikipedia.org/wiki/2028_United_States_presidential_election"
  },
  {
-  "source": "Амик",
-  "kind": "СМИ",
-  "interest": "Новостной сайт Барнаула.",
-  "claim": "Банки сами удерживают НДФЛ с процентов по вкладам; не облагаются 160 000 ₽ за год",
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Экономика России за 2027 год сократится: исходное число",
   "date": null,
-  "url": "https://www.amic.ru/news/denezhnye-perevody-vyplaty-i-samokaty-chto-izmenitsya-v-zhizni-rossiyan-v-2027-godu-599318"
+  "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RU"
  },
  {
-  "source": "ФРС США",
-  "kind": "Документы",
-  "interest": "Календарь и решения центробанка из первых рук.",
-  "claim": "ФРС США: решение по ставке",
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Безработица в России за год вырастет: исходное число",
   "date": null,
-  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.NE.ZS?locations=RU"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Мировая экономика сократится хотя бы за один год до конца 2032-го: исходное число",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Экономика Германии сократится хотя бы за один год до конца 2032-го: исходное число",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=DE"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Экономика Китая вырастет меньше чем на 3% хотя бы за один год до конца 2032-го: исходное число",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CN"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Безработица в России за год дойдёт до 4% до конца 2032-го: исходное число",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Продолжительность жизни",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Убийства",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5"
  },
  {
   "source": "ФРС Сент-Луиса, база FRED",
@@ -3846,6 +3902,22 @@
   "claim": "Данные для графиков",
   "date": null,
   "url": "https://fred.stlouisfed.org/series/USREC"
+ },
+ {
+  "source": "Амик",
+  "kind": "СМИ",
+  "interest": "Новостной сайт Барнаула.",
+  "claim": "Банки сами удерживают НДФЛ с процентов по вкладам; не облагаются 160 000 ₽ за год",
+  "date": null,
+  "url": "https://www.amic.ru/news/denezhnye-perevody-vyplaty-i-samokaty-chto-izmenitsya-v-zhizni-rossiyan-v-2027-godu-599318"
+ },
+ {
+  "source": "ФРС США",
+  "kind": "Документы",
+  "interest": "Календарь и решения центробанка из первых рук.",
+  "claim": "ФРС США: решение по ставке",
+  "date": null,
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
  },
  {
   "source": "МВФ, данные и прогнозы",
@@ -4024,38 +4096,6 @@
   "url": "https://youtu.be/m4jhfyQ8rco?t=1880"
  },
  {
-  "source": "Всемирный банк, открытые данные",
-  "kind": "Статистика",
-  "interest": "Получает цифры от самих государств и наследует их ошибки.",
-  "claim": "Экономика России за 2027 год сократится: исходное число",
-  "date": null,
-  "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RU"
- },
- {
-  "source": "Всемирный банк, открытые данные",
-  "kind": "Статистика",
-  "interest": "Получает цифры от самих государств и наследует их ошибки.",
-  "claim": "Безработица в России за год вырастет: исходное число",
-  "date": null,
-  "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.NE.ZS?locations=RU"
- },
- {
-  "source": "Всемирный банк, открытые данные",
-  "kind": "Статистика",
-  "interest": "Получает цифры от самих государств и наследует их ошибки.",
-  "claim": "Продолжительность жизни",
-  "date": null,
-  "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
- },
- {
-  "source": "Всемирный банк, открытые данные",
-  "kind": "Статистика",
-  "interest": "Получает цифры от самих государств и наследует их ошибки.",
-  "claim": "Убийства",
-  "date": null,
-  "url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5"
- },
- {
   "source": "Cyprus Mail",
   "kind": "СМИ",
   "interest": "Газета Республики Кипр на английском языке.",
@@ -4144,6 +4184,22 @@
   "url": "https://finance.yahoo.com/"
  },
  {
+  "source": "Европейский центробанк",
+  "kind": "Документы",
+  "interest": "Сам продвигает цифровой евро, о котором пишет.",
+  "claim": "На евро перейдёт ещё хотя бы одна страна до конца 2032 года: исходное число",
+  "date": null,
+  "url": "https://www.ecb.europa.eu/euro/intro/html/index.en.html"
+ },
+ {
+  "source": "Европейский центробанк",
+  "kind": "Документы",
+  "interest": "Сам продвигает цифровой евро, о котором пишет.",
+  "claim": "ЕЦБ: пилот цифрового евро, второе полугодие",
+  "date": null,
+  "url": "https://www.ecb.europa.eu/euro/digital_euro/progress/html/index.en.html"
+ },
+ {
   "source": "Изборский клуб",
   "kind": "СМИ",
   "interest": "Объединение консервативных авторов, публикует их взгляды.",
@@ -4166,6 +4222,22 @@
   "claim": "Доллар дешевле 75 ₽ на конец года: исходное число",
   "date": null,
   "url": "https://www.interfax.ru/business/1134399"
+ },
+ {
+  "source": "КонсультантПлюс, тексты законов",
+  "kind": "Документы",
+  "interest": "Частная справочная система, тексты совпадают с официальными.",
+  "claim": "НДС в России повысят ещё раз до конца 2032 года: исходное число",
+  "date": null,
+  "url": "https://www.consultant.ru/document/cons_doc_LAW_28165/"
+ },
+ {
+  "source": "КонсультантПлюс, тексты законов",
+  "kind": "Документы",
+  "interest": "Частная справочная система, тексты совпадают с официальными.",
+  "claim": "В России ещё раз поднимут пенсионный возраст до конца 2032 года: исходное число",
+  "date": null,
+  "url": "https://www.consultant.ru/document/cons_doc_LAW_156525/"
  },
  {
   "source": "Метеослужба США (NOAA), прогноз Эль-Ниньо",
@@ -4224,6 +4296,14 @@
   "url": "https://t.me/s/gevorgyankarine"
  },
  {
+  "source": "Аргументы и факты, Казань",
+  "kind": "СМИ",
+  "interest": "Городское издание газеты «Аргументы и факты».",
+  "claim": "Мужчинам закроют выезд из России, даже если повестки нет: исходное число",
+  "date": null,
+  "url": "https://kazan.aif.ru/society/elektronnye-povestki-v-tatarstane-2026-chto-delat-i-chem-grozit-neyavka"
+ },
+ {
   "source": "Белый дом",
   "kind": "Документы",
   "interest": "Сторона событий: первоисточник заявлений, а не доказательство.",
@@ -4272,6 +4352,22 @@
   "url": "https://ru.wikipedia.org/wiki/(99942)_Апофис"
  },
  {
+  "source": "Геологическая служба США, каталог землетрясений",
+  "kind": "Статистика",
+  "interest": "Государственная служба США, каталог открыт.",
+  "claim": "Землетрясение магнитудой 8+: исходное число",
+  "date": null,
+  "url": "https://earthquake.usgs.gov/earthquakes/search/"
+ },
+ {
+  "source": "Геологическая служба США, каталог землетрясений",
+  "kind": "Статистика",
+  "interest": "Государственная служба США, каталог открыт.",
+  "claim": "Землетрясение магнитудой 9 или сильнее до конца 2032 года: исходное число",
+  "date": null,
+  "url": "https://earthquake.usgs.gov/earthquakes/browse/largest-world.php"
+ },
+ {
   "source": "Гражданин мира, помощь с переездом",
   "kind": "Справочники и сайты",
   "interest": "Продаёт услуги тем, кто переезжает.",
@@ -4296,6 +4392,30 @@
   "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
  },
  {
+  "source": "Евросоюз, официальный сайт",
+  "kind": "Документы",
+  "interest": "Сторона событий: рассказывает о себе сам.",
+  "claim": "Ещё одна страна выйдет из Евросоюза до конца 2032 года: исходное число",
+  "date": null,
+  "url": "https://european-union.europa.eu/principles-countries-history/history-eu_en"
+ },
+ {
+  "source": "Евросоюз, официальный сайт",
+  "kind": "Документы",
+  "interest": "Сторона событий: рассказывает о себе сам.",
+  "claim": "В Евросоюз примут хотя бы одну новую страну до конца 2032 года: исходное число",
+  "date": null,
+  "url": "https://european-union.europa.eu/principles-countries-history/eu-enlargement_en"
+ },
+ {
+  "source": "Известия",
+  "kind": "СМИ",
+  "interest": "Входят в «Национальную Медиа Группу», позиция близка к государственной.",
+  "claim": "Сербия введёт визы для россиян: исходное число",
+  "date": null,
+  "url": "https://iz.ru/2185761/2026-10-17/v-serbii-iskliuchili-vvedenie-viz-dlia-grazhdan-rossii"
+ },
+ {
   "source": "Капитал страны",
   "kind": "СМИ",
   "interest": "Сайт об экономике России, пересказывает чужие данные.",
@@ -4312,6 +4432,30 @@
   "url": "https://lenta.ru/news/2026/12/25/so-schetami-esche-odnogo-populyarnogo-u-rossiyan-serbskogo-banka-voznikli-serieznye-problemy/"
  },
  {
+  "source": "НАТО",
+  "kind": "Документы",
+  "interest": "Сторона событий: первоисточник заявлений, а не доказательство.",
+  "claim": "Россия напала без всякого повода и нарушила Устав ООН",
+  "date": "2022-02-24",
+  "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2022/02/24/statement-by-the-north-atlantic-council-on-russias-attack-on-ukraine"
+ },
+ {
+  "source": "НАТО",
+  "kind": "Документы",
+  "interest": "Сторона событий: первоисточник заявлений, а не доказательство.",
+  "claim": "Хотя бы одна страна выйдет из НАТО до конца 2032 года: исходное число",
+  "date": null,
+  "url": "https://www.nato.int/cps/en/natohq/official_texts_17120.htm"
+ },
+ {
+  "source": "Национальное бюро экономических исследований США",
+  "kind": "Статистика",
+  "interest": "Частный институт, который официально датирует рецессии в США. Объявляет их с опозданием на месяцы.",
+  "claim": "Рецессия в США хотя бы раз до конца 2032 года: исходное число",
+  "date": null,
+  "url": "https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions"
+ },
+ {
   "source": "Наша среда",
   "kind": "СМИ",
   "interest": "Армянское издание на русском языке.",
@@ -4320,12 +4464,28 @@
   "url": "https://nashasreda.ru/karine-gevorkyan-armyane-obladayut-vysokoj-sposobnostyu-k-regeneracii"
  },
  {
+  "source": "Официальное опубликование правовых актов России",
+  "kind": "Документы",
+  "interest": "Тексты законов и указов.",
+  "claim": "В России объявят новую волну мобилизации: исходное число",
+  "date": null,
+  "url": "http://publication.pravo.gov.ru/Document/View/0001202209210001"
+ },
+ {
   "source": "Православие и мир",
   "kind": "СМИ",
   "interest": "Издание о церкви и обществе, живёт на пожертвования.",
   "claim": "Учителей начальных классов нужно меньше: Минпросвещения ждёт, что до 100 тысяч ставок окажутся лишними",
   "date": null,
   "url": "https://www.pravmir.ru/v-nachalnyh-shkolah-rossii-v-novom-uchebnom-godu-budet-na-346-tysyach-uchenikov-menshe/"
+ },
+ {
+  "source": "Роберт Шиллер, ряды по акциям США",
+  "kind": "Статистика",
+  "interest": "Экономист, автор показателя P/E Шиллера, которым мы пользуемся.",
+  "claim": "Американские акции упадут на четверть до конца 2032 года: исходное число",
+  "date": null,
+  "url": "https://shillerdata.com/"
  },
  {
   "source": "Русбейс",
@@ -4592,14 +4752,6 @@
   "url": "https://www.ixbt.com/news/2026/07/23/rossijane-otkazyvajutsja-ot-mobilnogo-interneta--v-2026-godu-v-nekotoryh-regionah-obem-mobilnogo-trafika-upal-na-40.html"
  },
  {
-  "source": "Аргументы и факты, Казань",
-  "kind": "СМИ",
-  "interest": "Городское издание газеты «Аргументы и факты».",
-  "claim": "Мужчинам закроют выезд из России, даже если повестки нет: исходное число",
-  "date": null,
-  "url": "https://kazan.aif.ru/society/elektronnye-povestki-v-tatarstane-2026-chto-delat-i-chem-grozit-neyavka"
- },
- {
   "source": "Бюджетное управление Конгресса США",
   "kind": "Документы",
   "interest": "Работает на обе партии Конгресса. Считает по действующим законам, а законы меняются.",
@@ -4622,14 +4774,6 @@
   "claim": "4 марта 2026 года Иран запретил судам проход через пролив",
   "date": "2026-03-04",
   "url": "https://www.gazeta.ru/army/news/2026/03/04/27984607.shtml"
- },
- {
-  "source": "Геологическая служба США, каталог землетрясений",
-  "kind": "Статистика",
-  "interest": "Государственная служба США, каталог открыт.",
-  "claim": "Землетрясение магнитудой 8+: исходное число",
-  "date": null,
-  "url": "https://earthquake.usgs.gov/earthquakes/search/"
  },
  {
   "source": "Говорит Москва",
@@ -4662,22 +4806,6 @@
   "claim": "До 31 декабря должен родиться ребёнок, чтобы семья получила материнский капитал, если программу снова не продлят. Полученный сертификат не сгорает, потратить его можно и позже",
   "date": null,
   "url": "https://documentspro.ru/blog/materinskij-kapital-2026"
- },
- {
-  "source": "Европейский центробанк",
-  "kind": "Документы",
-  "interest": "Сам продвигает цифровой евро, о котором пишет.",
-  "claim": "ЕЦБ: пилот цифрового евро, второе полугодие",
-  "date": null,
-  "url": "https://www.ecb.europa.eu/euro/digital_euro/progress/html/index.en.html"
- },
- {
-  "source": "Известия",
-  "kind": "СМИ",
-  "interest": "Входят в «Национальную Медиа Группу», позиция близка к государственной.",
-  "claim": "Сербия введёт визы для россиян: исходное число",
-  "date": null,
-  "url": "https://iz.ru/2185761/2026-10-17/v-serbii-iskliuchili-vvedenie-viz-dlia-grazhdan-rossii"
  },
  {
   "source": "Клерк",
@@ -4744,28 +4872,12 @@
   "url": "https://data.giss.nasa.gov/gistemp/"
  },
  {
-  "source": "НАТО",
+  "source": "ООН, миротворческие миссии",
   "kind": "Документы",
-  "interest": "Сторона событий: первоисточник заявлений, а не доказательство.",
-  "claim": "Россия напала без всякого повода и нарушила Устав ООН",
-  "date": "2022-02-24",
-  "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2022/02/24/statement-by-the-north-atlantic-council-on-russias-attack-on-ukraine"
- },
- {
-  "source": "Национальное бюро экономических исследований США",
-  "kind": "Статистика",
-  "interest": "Частный институт, который официально датирует рецессии в США. Объявляет их с опозданием на месяцы.",
-  "claim": "Данные для графиков",
+  "interest": "Пишет о собственной работе.",
+  "claim": "Кипр объединится до конца 2032 года: исходное число",
   "date": null,
-  "url": "https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions"
- },
- {
-  "source": "Официальное опубликование правовых актов России",
-  "kind": "Документы",
-  "interest": "Тексты законов и указов.",
-  "claim": "В России объявят новую волну мобилизации: исходное число",
-  "date": null,
-  "url": "http://publication.pravo.gov.ru/Document/View/0001202209210001"
+  "url": "https://peacekeeping.un.org/en/mission/unficyp"
  },
  {
   "source": "Реальное время",
@@ -4776,12 +4888,28 @@
   "url": "https://realnoevremya.ru/news/385437-karine-gevorgyan-o-voyne-v-irane-ormuzskiy-proliv-budet-perekryt"
  },
  {
-  "source": "Роберт Шиллер, ряды по акциям США",
-  "kind": "Статистика",
-  "interest": "Экономист, автор показателя P/E Шиллера, которым мы пользуемся.",
-  "claim": "Данные для графиков",
+  "source": "Резолюции Совета Безопасности ООН",
+  "kind": "Документы",
+  "interest": "Частная копия официальных текстов.",
+  "claim": "Северный Кипр признает ещё одна страна, кроме Турции, до конца 2032 года: исходное число",
   "date": null,
-  "url": "https://shillerdata.com/"
+  "url": "http://unscr.com/en/resolutions/541"
+ },
+ {
+  "source": "Росстат",
+  "kind": "Статистика",
+  "interest": "Подчиняется правительству, часть рядов о населении перестал публиковать.",
+  "claim": "В России хотя бы за один год родится больше детей, чем годом раньше, до конца 2032-го: исходное число",
+  "date": null,
+  "url": "https://rosstat.gov.ru/folder/12781"
+ },
+ {
+  "source": "СИПРИ, Стокгольмский институт исследований мира",
+  "kind": "Справочники и сайты",
+  "interest": "Живёт на деньги шведского правительства. Данные об оружии собирает по открытым источникам.",
+  "claim": "Ядерное оружие применят в войне до конца 2032 года: исходное число",
+  "date": null,
+  "url": "https://www.sipri.org/research/armament-and-disarmament/weapons-mass-destruction/nuclear-weapons"
  },
  {
   "source": "Сайт Йосефа Мизрахи",
@@ -5132,6 +5260,270 @@
   "kind": "цена на рынке ставок",
   "interest": "",
   "claim": "Республика Кипр войдёт в Шенген",
+  "date": "2026-12-26",
+  "url": "https://polymarket.com/event/cyprus-becomes-a-full-schengen-member-before-2028"
+ },
+ {
+  "source": "polymarket.com",
+  "kind": "вопрос 2027 года, продлённый до 2032",
+  "interest": "",
+  "claim": "Перемирие Россия-Украина до конца 2032 года",
+  "date": "2026-12-26",
+  "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "Война на Украине ещё идёт 1 января 2030 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/JonathanRay/will-the-war-in-ukraine-still-be-on"
+ },
+ {
+  "source": "polymarket.com",
+  "kind": "вопрос 2027 года, продлённый до 2032",
+  "interest": "",
+  "claim": "Личная встреча Путина и Зеленского до конца 2032 года",
+  "date": "2026-12-26",
+  "url": "https://polymarket.com/event/will-putin-meet-with-zelenskyy-by"
+ },
+ {
+  "source": "polymarket.com",
+  "kind": "вопрос 2027 года, продлённый до 2032",
+  "interest": "",
+  "claim": "Удар вооружённых сил РФ по территории страны ЕС до конца 2032 года",
+  "date": "2026-12-26",
+  "url": "https://polymarket.com/event/russia-military-action-against-eu-country-byptptpt"
+ },
+ {
+  "source": "polymarket.com",
+  "kind": "вопрос 2027 года, продлённый до 2032",
+  "interest": "",
+  "claim": "РФ начнёт боевые действия ещё в одной стране до конца 2032 года",
+  "date": "2026-12-26",
+  "url": "https://polymarket.com/event/will-russia-invade-another-country-in-2026"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "Россия вторгнется в страну НАТО до 2030 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/htee/will-russia-invade-a-nato-country-b-f14ba63daa47"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "США и Россия начнут воевать друг с другом до 2030 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/GustavoMafra/will-the-us-be-at-war-with-russia-a"
+ },
+ {
+  "source": "polymarket.com",
+  "kind": "вопрос 2027 года, продлённый до 2032",
+  "interest": "",
+  "claim": "США введут войска в Иран и займут часть территории до конца 2032 года",
+  "date": "2026-12-26",
+  "url": "https://polymarket.com/event/will-the-us-invade-iran-byptptpt"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "У Ирана появится ядерное оружие до конца 2030 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/benjaminIkuta/will-iran-have-a-nuclear-weapon-by-958ce4dc195c"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "В мире появится ещё одна ядерная держава до 2030 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/MetaculusBot/will-a-new-nucleararmed-state-emerg"
+ },
+ {
+  "source": "polymarket.com",
+  "kind": "вопрос 2027 года, продлённый до 2032",
+  "interest": "",
+  "claim": "Китай начнёт вторжение на Тайвань до конца 2032 года",
+  "date": "2026-12-26",
+  "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027"
+ },
+ {
+  "source": "polymarket.com",
+  "kind": "вопрос 2027 года, продлённый до 2032",
+  "interest": "",
+  "claim": "Китай установит блокаду Тайваня до конца 2032 года",
+  "date": "2026-12-26",
+  "url": "https://polymarket.com/event/will-china-blockade-taiwan-by-in-2026"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "Путин остаётся во главе России в конце 2028 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/RemNi/will-vladimir-putin-be-the-leader-o-633da0d6a39c"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "Си Цзиньпин остаётся председателем Китая в конце 2030 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/itsTomekK/will-xi-jingping-remain-the-preside"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "Исламская республика в Иране падёт до 2030 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/BaryLevy/will-the-government-of-the-islamic-9R2hcIEElO"
+ },
+ {
+  "source": "polymarket.com",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "Президентом США в 2028 году выберут демократа",
+  "date": "2026-12-26",
+  "url": "https://polymarket.com/event/which-party-wins-2028-us-presidential-election"
+ },
+ {
+  "source": "polymarket.com",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "Трампу объявят импичмент до конца срока",
+  "date": "2026-12-26",
+  "url": "https://polymarket.com/event/will-trump-be-impeached-before-his-term-ends"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "В США начнётся гражданская война до 2030 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/IsaacKing/will-there-be-a-civil-war-in-the-un"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "Моди перестанет быть премьером Индии до 2030 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/cash/will-narendra-modi-cease-to-be-prim"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "Партия «Альтернатива для Германии» войдёт в правительство страны до конца 2030 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/WilliamDewey/will-afd-be-part-of-a-federal-gover"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "Украина станет членом Евросоюза к 1 января 2032 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/NickelChen/will-ukraine-be-a-member-state-of-t"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "Украина вступит в НАТО до 2030 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/Bob/will-ukraine-join-nato-by-2030"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "Биткоин дойдёт до миллиона долларов до конца 2030 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/predyx_markets/will-bitcoin-reach-1m-by-2030"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "Компания Nvidia будет стоить больше $10 трлн до 2030 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/IhorKendiukhov/will-nvidia-market-cap-exceed-10-tr"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "Сильный ИИ появится до 2030 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2030"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "Сильный ИИ появится до 2032 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/RemNi/will-we-get-agi-before-2032"
+ },
+ {
+  "source": "polymarket.com",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "OpenAI объявит о банкротстве до конца 2029 года",
+  "date": "2026-12-26",
+  "url": "https://polymarket.com/event/openai-announces-bankruptcy-by"
+ },
+ {
+  "source": "polymarket.com",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "CoreWeave объявит о банкротстве до конца 2029 года",
+  "date": "2026-12-26",
+  "url": "https://polymarket.com/event/coreweave-announces-bankruptcy-by"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "В мире выпустят миллион человекоподобных роботов до 2030 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/RemNi/will-1-million-humanoid-robots-be-m"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "ИИ поднимет безработицу в США выше 10% до 2030 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/ahalekelly/will-ai-cause-the-us-unemployment-r"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "Хотя бы одна страна введёт постоянный базовый доход для всех до конца 2030 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/SimoneRomeo/will-a-country-implement-universal"
+ },
+ {
+  "source": "manifold.markets",
+  "kind": "цена на рынке ставок",
+  "interest": "",
+  "claim": "Новая пандемия убьёт больше 20 млн человек до 2032 года",
+  "date": "2026-12-26",
+  "url": "https://manifold.markets/asteriskmag/will-a-pandemic-caused-by-a-novel-p"
+ },
+ {
+  "source": "polymarket.com",
+  "kind": "вопрос 2027 года, продлённый до 2032",
+  "interest": "",
+  "claim": "Республика Кипр войдёт в Шенген до конца 2032 года",
   "date": "2026-12-26",
   "url": "https://polymarket.com/event/cyprus-becomes-a-full-schengen-member-before-2028"
  }

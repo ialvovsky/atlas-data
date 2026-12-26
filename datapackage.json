@@ -4,7 +4,7 @@
  "title": "Atlas of forecasts 2027 (Атлас прогнозов)",
  "homepage": "https://atlas.alvovsky.ru",
  "version": "1.0.0",
- "created": "2026-12-26T15:32:33+00:00",
+ "created": "2026-12-26T15:49:07+00:00",
  "licenses": [
   {
    "name": "CC-BY-4.0",
@@ -24,7 +24,7 @@
   {
    "name": "forecasts",
    "title": "Прогнозы",
-   "description": "Вероятности событий 2027 года: исходное число, наша оценка, условие проверки.",
+   "description": "Вероятности событий 2027 года и до конца 2032 года: исходное число, наша оценка, условие проверки.",
    "path": "csv/forecasts.csv",
    "type": "table",
    "format": "csv",
@@ -101,6 +101,11 @@
       "name": "first_base",
       "type": "number",
       "description": "исходная вероятность в тот день"
+     },
+     {
+      "name": "by_year",
+      "type": "string",
+      "description": "шанс к концу 2027, 2028, 2029, 2030, 2031, 2032 года через точку с запятой, если считали по годам"
      },
      {
       "name": "base_url",
