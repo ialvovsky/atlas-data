@@ -9,7 +9,7 @@
 | Набор | Строк | О чём | Скачать |
 |---|---|---|---|
 | [Прогнозы](csv/forecasts.csv) | 60 | Вероятности событий 2027 года: исходное число, наша оценка, условие проверки. | [CSV](csv/forecasts.csv), [JSON](json/forecasts.json) |
-| [Журнал прогнозов](csv/forecast_log.csv) | 375 | Каждая оценка с датой. У строки есть отпечаток: сравните два выпуска, и увидите, если прогноз исправили задним числом. | [CSV](csv/forecast_log.csv), [JSON](json/forecast_log.json) |
+| [Журнал прогнозов](csv/forecast_log.csv) | 435 | Каждая оценка с датой. У строки есть отпечаток: сравните два выпуска, и увидите, если прогноз исправили задним числом. | [CSV](csv/forecast_log.csv), [JSON](json/forecast_log.json) |
 | [Позиции экспертов](csv/expert_positions.csv) | 54 | Где эксперты расходятся: спор, место каждого на шкале, дословная цитата. | [CSV](csv/expert_positions.csv), [JSON](json/expert_positions.json) |
 | [Проверенные прогнозы экспертов](csv/expert_checked.csv) | 7 | Что эксперт предсказал и чем кончилось. Из этого считается, верить ли ему. | [CSV](csv/expert_checked.csv), [JSON](json/expert_checked.json) |
 | [Даты 2027 года](csv/dates_2027.csv) | 46 | Что и когда произойдёт: решения, законы, выборы. | [CSV](csv/dates_2027.csv), [JSON](json/dates_2027.json) |
