@@ -20,6 +20,17 @@
 | [Источники](csv/sources.csv) | 99 | Все источники атласа: вид, чей интерес, сколько утверждений держится на каждом. | [CSV](csv/sources.csv), [JSON](json/sources.json) |
 | [Все ссылки на источники](csv/source_links.csv) | 629 | Каждая ссылка атласа: источник, что она подтверждает, дата. | [CSV](csv/source_links.csv), [JSON](json/source_links.json) |
 
+## Подключить к ИИ
+
+Весь атлас одним адресом MCP: `https://atlas.alvovsky.ru/mcp`
+
+```bash
+claude mcp add --transport http atlas https://atlas.alvovsky.ru/mcp
+codex mcp add atlas --url https://atlas.alvovsky.ru/mcp
+```
+
+Другие программы и готовые вопросы: https://atlas.alvovsky.ru/data
+
 ## Как открыть
 
 ```python
