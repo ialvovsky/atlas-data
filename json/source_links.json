@@ -4128,14 +4128,6 @@
   "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.pdf"
  },
  {
-  "source": "Сравни",
-  "kind": "Справочники и сайты",
-  "interest": "Подбирает кредиты и вклады, зарабатывает на заявках читателей.",
-  "claim": "Зарплату, проценты по вкладам и дивиденды сложат вместе и возьмут налог с общей суммы. Больше 13% платят те, у кого вышло больше 2,4 млн ₽ за год",
-  "date": "2026-11-30",
-  "url": "https://www.sravni.ru/text/novye-finansovye-zakony-s-1-yanvarya-2027-goda"
- },
- {
   "source": "EADaily",
   "kind": "СМИ",
   "interest": "Новостной сайт о России и соседних странах.",
@@ -4270,6 +4262,14 @@
   "claim": "Отец был генералом Службы внешней разведки",
   "date": "2026-12-26",
   "url": "https://smotrim.ru/person/277860"
+ },
+ {
+  "source": "Сравни",
+  "kind": "Справочники и сайты",
+  "interest": "Подбирает кредиты и вклады, зарабатывает на заявках читателей.",
+  "claim": "Зарплату, проценты по вкладам и дивиденды сложат вместе и возьмут налог с общей суммы. Больше 13% платят те, у кого вышло больше 2,4 млн ₽ за год",
+  "date": "2026-11-30",
+  "url": "https://www.sravni.ru/text/novye-finansovye-zakony-s-1-yanvarya-2027-goda"
  },
  {
   "source": "Эксперт",
@@ -4702,6 +4702,14 @@
   "claim": "Пишет для RT",
   "date": "2023-06-04",
   "url": "https://360.ru/tekst/obschestvo/dmitrij-evstafev-politolog-patalogoanatom"
+ },
+ {
+  "source": "Финуслуги",
+  "kind": "Справочники и сайты",
+  "interest": "Площадка Московской биржи, продаёт вклады и страховки.",
+  "claim": "Столько вернут, если лопнет банк, где лежит рублёвый вклад на срок больше трёх лет. Условие: по договору при досрочном снятии теряются проценты. За обычный вклад по-прежнему 1,4 млн",
+  "date": null,
+  "url": "https://finuslugi.ru/navigator/nakopit-i-sohranit/stat_stat_sistema-strahovaniya-vkladov-v-2026-godu"
  },
  {
   "source": "Форум «Стратегия»",

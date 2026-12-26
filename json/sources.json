@@ -310,16 +310,6 @@
   "hidden": null
  },
  {
-  "source": "Сравни",
-  "kind": "Справочники и сайты",
-  "interest": "Подбирает кредиты и вклады, зарабатывает на заявках читателей.",
-  "claims": 3,
-  "links": 1,
-  "last": "2026-11-30",
-  "sites": "sravni.ru",
-  "hidden": null
- },
- {
   "source": "EADaily",
   "kind": "СМИ",
   "interest": "Новостной сайт о России и соседних странах.",
@@ -437,6 +427,16 @@
   "links": 1,
   "last": "2026-12-26",
   "sites": "smotrim.ru",
+  "hidden": null
+ },
+ {
+  "source": "Сравни",
+  "kind": "Справочники и сайты",
+  "interest": "Подбирает кредиты и вклады, зарабатывает на заявках читателей.",
+  "claims": 2,
+  "links": 1,
+  "last": "2026-11-30",
+  "sites": "sravni.ru",
   "hidden": null
  },
  {
@@ -967,6 +967,16 @@
   "links": 1,
   "last": "2023-06-04",
   "sites": "360.ru",
+  "hidden": null
+ },
+ {
+  "source": "Финуслуги",
+  "kind": "Справочники и сайты",
+  "interest": "Площадка Московской биржи, продаёт вклады и страховки.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "finuslugi.ru",
   "hidden": null
  },
  {
