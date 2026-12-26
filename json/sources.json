@@ -80,6 +80,16 @@
   "hidden": null
  },
  {
+  "source": "Коммерсантъ",
+  "kind": "СМИ",
+  "interest": "Деловая газета Алишера Усманова.",
+  "claims": 16,
+  "links": 9,
+  "last": "2026-12-12",
+  "sites": "kommersant.ru",
+  "hidden": null
+ },
+ {
   "source": "Майкл Бьюрри",
   "kind": "Слова экспертов",
   "interest": "Заработал на обвале 2008 года и с тех пор ждёт следующего.",
@@ -100,16 +110,6 @@
   "hidden": null
  },
  {
-  "source": "Коммерсантъ",
-  "kind": "СМИ",
-  "interest": "Деловая газета Алишера Усманова.",
-  "claims": 14,
-  "links": 8,
-  "last": "2026-12-12",
-  "sites": "kommersant.ru",
-  "hidden": null
- },
- {
   "source": "Банк России",
   "kind": "Документы",
   "interest": "Говорит о собственных решениях и прогнозах. Заинтересован, чтобы ему верили: ожидания влияют на цены.",
@@ -123,8 +123,8 @@
   "source": "Википедия на английском",
   "kind": "Справочники и сайты",
   "interest": "Правит кто угодно. Берём только таблицы со ссылками на статистику.",
-  "claims": 9,
-  "links": 6,
+  "claims": 10,
+  "links": 7,
   "last": "2026-12-26",
   "sites": "en.wikipedia.org",
   "hidden": null
@@ -160,6 +160,36 @@
   "hidden": null
  },
  {
+  "source": "МВФ, данные и прогнозы",
+  "kind": "Статистика",
+  "interest": "Даёт странам кредиты. Цифры получает от самих государств.",
+  "claims": 7,
+  "links": 7,
+  "last": null,
+  "sites": "imf.org",
+  "hidden": null
+ },
+ {
+  "source": "Фонтанка",
+  "kind": "СМИ",
+  "interest": "Петербургское издание, живёт на рекламе.",
+  "claims": 7,
+  "links": 5,
+  "last": "2026-11-18",
+  "sites": "fontanka.ru",
+  "hidden": null
+ },
+ {
+  "source": "РБК",
+  "kind": "СМИ",
+  "interest": "Частный деловой холдинг, живёт на рекламе и подписке.",
+  "claims": 6,
+  "links": 5,
+  "last": "2026-12-17",
+  "sites": "rbc.ru",
+  "hidden": null
+ },
+ {
   "source": "YouTube, записи об экспертах",
   "kind": "Справочники и сайты",
   "interest": "Канал отвечает за запись сам, редакции нет.",
@@ -180,26 +210,6 @@
   "hidden": null
  },
  {
-  "source": "МВФ, данные и прогнозы",
-  "kind": "Статистика",
-  "interest": "Даёт странам кредиты. Цифры получает от самих государств.",
-  "claims": 5,
-  "links": 5,
-  "last": null,
-  "sites": "imf.org",
-  "hidden": null
- },
- {
-  "source": "РБК",
-  "kind": "СМИ",
-  "interest": "Частный деловой холдинг, живёт на рекламе и подписке.",
-  "claims": 5,
-  "links": 4,
-  "last": "2026-12-17",
-  "sites": "rbc.ru",
-  "hidden": null
- },
- {
   "source": "Cyprus Mail",
   "kind": "СМИ",
   "interest": "Газета Республики Кипр на английском языке.",
@@ -217,16 +227,6 @@
   "links": 2,
   "last": "2026-12-10",
   "sites": "kremlin.ru",
-  "hidden": null
- },
- {
-  "source": "Фонтанка",
-  "kind": "СМИ",
-  "interest": "Петербургское издание, живёт на рекламе.",
-  "claims": 4,
-  "links": 4,
-  "last": "2026-11-18",
-  "sites": "fontanka.ru",
   "hidden": null
  },
  {
@@ -310,6 +310,16 @@
   "hidden": null
  },
  {
+  "source": "Эксперт",
+  "kind": "СМИ",
+  "interest": "Деловой журнал.",
+  "claims": 3,
+  "links": 1,
+  "last": null,
+  "sites": "expert.ru",
+  "hidden": null
+ },
+ {
   "source": "EADaily",
   "kind": "СМИ",
   "interest": "Новостной сайт о России и соседних странах.",
@@ -360,6 +370,16 @@
   "hidden": null
  },
  {
+  "source": "Википедия на русском",
+  "kind": "Справочники и сайты",
+  "interest": "Правит кто угодно.",
+  "claims": 2,
+  "links": 2,
+  "last": "2026-12-26",
+  "sites": "ru.wikipedia.org",
+  "hidden": null
+ },
+ {
   "source": "Гражданин мира, помощь с переездом",
   "kind": "Справочники и сайты",
   "interest": "Продаёт услуги тем, кто переезжает.",
@@ -380,6 +400,16 @@
   "hidden": null
  },
  {
+  "source": "Капитал страны",
+  "kind": "СМИ",
+  "interest": "Сайт об экономике России, пересказывает чужие данные.",
+  "claims": 2,
+  "links": 1,
+  "last": "2026-12-21",
+  "sites": "kapital-rus.ru",
+  "hidden": null
+ },
+ {
   "source": "Лента.ру",
   "kind": "СМИ",
   "interest": "Холдинг «Рамблер», живёт на рекламе.",
@@ -397,6 +427,16 @@
   "links": 1,
   "last": "2026-12-26",
   "sites": "nashasreda.ru",
+  "hidden": null
+ },
+ {
+  "source": "Православие и мир",
+  "kind": "СМИ",
+  "interest": "Издание о церкви и обществе, живёт на пожертвования.",
+  "claims": 2,
+  "links": 1,
+  "last": null,
+  "sites": "pravmir.ru",
   "hidden": null
  },
  {
@@ -437,16 +477,6 @@
   "links": 1,
   "last": "2026-11-30",
   "sites": "sravni.ru",
-  "hidden": null
- },
- {
-  "source": "Эксперт",
-  "kind": "СМИ",
-  "interest": "Деловой журнал.",
-  "claims": 2,
-  "links": 1,
-  "last": null,
-  "sites": "expert.ru",
   "hidden": null
  },
  {
@@ -620,6 +650,16 @@
   "hidden": null
  },
  {
+  "source": "New Kerala",
+  "kind": "СМИ",
+  "interest": "Индийский сайт, перепечатывает ленты агентств.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "newkerala.com",
+  "hidden": null
+ },
+ {
   "source": "Oil & Gas Middle East",
   "kind": "СМИ",
   "interest": "Отраслевой журнал. Пересказывает прогноз Минэнерго США.",
@@ -627,6 +667,16 @@
   "links": 1,
   "last": null,
   "sites": "oilandgasmiddleeast.com",
+  "hidden": null
+ },
+ {
+  "source": "Population Clock",
+  "kind": "Справочники и сайты",
+  "interest": "Сайт со счётчиком населения, данные берёт у ООН.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "populationclock.org",
   "hidden": null
  },
  {
@@ -690,6 +740,16 @@
   "hidden": null
  },
  {
+  "source": "Tproger",
+  "kind": "СМИ",
+  "interest": "Издание для программистов, живёт на рекламе.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "tproger.ru",
+  "hidden": null
+ },
+ {
   "source": "iXBT",
   "kind": "СМИ",
   "interest": "Издание о технике, живёт на рекламе.",
@@ -727,16 +787,6 @@
   "links": 1,
   "last": "2026-07-13",
   "sites": "visa-lab.ru",
-  "hidden": null
- },
- {
-  "source": "Википедия на русском",
-  "kind": "Справочники и сайты",
-  "interest": "Правит кто угодно.",
-  "claims": 1,
-  "links": 1,
-  "last": "2026-12-26",
-  "sites": "ru.wikipedia.org",
   "hidden": null
  },
  {
@@ -790,6 +840,16 @@
   "hidden": null
  },
  {
+  "source": "Документы Про",
+  "kind": "Справочники и сайты",
+  "interest": "Сервис для юристов, продаёт подписку на помощника с ИИ.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "documentspro.ru",
+  "hidden": null
+ },
+ {
   "source": "Европейский центробанк",
   "kind": "Документы",
   "interest": "Сам продвигает цифровой евро, о котором пишет.",
@@ -810,13 +870,23 @@
   "hidden": null
  },
  {
-  "source": "Капитал страны",
-  "kind": "СМИ",
-  "interest": "Сайт об экономике России, пересказывает чужие данные.",
+  "source": "Клерк",
+  "kind": "Справочники и сайты",
+  "interest": "Сайт для бухгалтеров, часть статей пишут сами компании в своих блогах.",
   "claims": 1,
   "links": 1,
-  "last": "2026-12-21",
-  "sites": "kapital-rus.ru",
+  "last": null,
+  "sites": "klerk.ru",
+  "hidden": null
+ },
+ {
+  "source": "Комитет за ответственный бюджет, США",
+  "kind": "Справочники и сайты",
+  "interest": "Добивается сокращения долга, поэтому подчёркивает его рост.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "crfb.org",
   "hidden": null
  },
  {
@@ -837,6 +907,16 @@
   "links": 1,
   "last": "2022-03-03",
   "sites": "home.treasury.gov",
+  "hidden": null
+ },
+ {
+  "source": "Минтруд России",
+  "kind": "Документы",
+  "interest": "Ведомство само отвечает за рынок труда, о котором делает прогноз.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "mintrud.gov.ru",
   "hidden": null
  },
  {
@@ -957,6 +1037,16 @@
   "links": 1,
   "last": "2026-12-26",
   "sites": "ref-book.sova-center.ru",
+  "hidden": null
+ },
+ {
+  "source": "ТОП68",
+  "kind": "СМИ",
+  "interest": "Тамбовское городское издание.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "top68.ru",
   "hidden": null
  },
  {

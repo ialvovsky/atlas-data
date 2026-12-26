@@ -17,8 +17,8 @@
 | [Обвалы акций США](csv/market_crashes.csv) | 18 | Все падения, которые мы считаем обвалами, с 1871 года, с поправкой на цены. | [CSV](csv/market_crashes.csv), [JSON](json/market_crashes.json) |
 | [Акции США по годам и месяцам](csv/stocks_monthly.csv) | 625 | Реальный ряд цен акций, наш расчёт по данным Роберта Шиллера. | [CSV](csv/stocks_monthly.csv), [JSON](json/stocks_monthly.json) |
 | [Долг США](csv/us_debt.csv) | 373 | Государственный долг, все долги экономики и ставка по годам. Данные ФРС и МВФ. | [CSV](csv/us_debt.csv), [JSON](json/us_debt.json) |
-| [Источники](csv/sources.csv) | 100 | Все источники атласа: вид, чей интерес, сколько утверждений держится на каждом. | [CSV](csv/sources.csv), [JSON](json/sources.json) |
-| [Все ссылки на источники](csv/source_links.csv) | 626 | Каждая ссылка атласа: источник, что она подтверждает, дата. | [CSV](csv/source_links.csv), [JSON](json/source_links.json) |
+| [Источники](csv/sources.csv) | 109 | Все источники атласа: вид, чей интерес, сколько утверждений держится на каждом. | [CSV](csv/sources.csv), [JSON](json/sources.json) |
+| [Все ссылки на источники](csv/source_links.csv) | 642 | Каждая ссылка атласа: источник, что она подтверждает, дата. | [CSV](csv/source_links.csv), [JSON](json/source_links.json) |
 
 Весь атлас одним документом A4: [atlas-report.pdf](https://github.com/ialvovsky/atlas-data/releases/latest/download/atlas-report.pdf), собирается заново с каждым выпуском.
 
