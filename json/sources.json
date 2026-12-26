@@ -163,8 +163,8 @@
   "source": "Коммерсантъ",
   "kind": "СМИ",
   "interest": "Деловая газета Алишера Усманова.",
-  "claims": 17,
-  "links": 9,
+  "claims": 16,
+  "links": 8,
   "last": "2026-12-12",
   "sites": "kommersant.ru",
   "hidden": null
@@ -230,6 +230,16 @@
   "hidden": null
  },
  {
+  "source": "РБК",
+  "kind": "СМИ",
+  "interest": "Частный деловой холдинг, живёт на рекламе и подписке.",
+  "claims": 8,
+  "links": 7,
+  "last": "2026-12-17",
+  "sites": "rbc.ru",
+  "hidden": null
+ },
+ {
   "source": "ФРС США",
   "kind": "Документы",
   "interest": "Календарь и решения центробанка из первых рук.",
@@ -270,16 +280,6 @@
   "hidden": null
  },
  {
-  "source": "РБК",
-  "kind": "СМИ",
-  "interest": "Частный деловой холдинг, живёт на рекламе и подписке.",
-  "claims": 6,
-  "links": 5,
-  "last": "2026-12-17",
-  "sites": "rbc.ru",
-  "hidden": null
- },
- {
   "source": "YouTube, записи об экспертах",
   "kind": "Справочники и сайты",
   "interest": "Канал отвечает за запись сам, редакции нет.",
@@ -297,6 +297,16 @@
   "links": 4,
   "last": "2026-12-03",
   "sites": "cyprus-mail.com",
+  "hidden": null
+ },
+ {
+  "source": "Интерфакс",
+  "kind": "СМИ",
+  "interest": "Частное информационное агентство.",
+  "claims": 4,
+  "links": 2,
+  "last": null,
+  "sites": "interfax.ru",
   "hidden": null
  },
  {
@@ -350,6 +360,16 @@
   "hidden": null
  },
  {
+  "source": "Ведомости",
+  "kind": "СМИ",
+  "interest": "Деловая газета, живёт на рекламе и подписке.",
+  "claims": 3,
+  "links": 3,
+  "last": "2026-12-11",
+  "sites": "vedomosti.ru",
+  "hidden": null
+ },
+ {
   "source": "Европейский центробанк",
   "kind": "Документы",
   "interest": "Сам продвигает цифровой евро, о котором пишет.",
@@ -367,16 +387,6 @@
   "links": 2,
   "last": "2026-12-26",
   "sites": "izborsk-club.ru",
-  "hidden": null
- },
- {
-  "source": "Интерфакс",
-  "kind": "СМИ",
-  "interest": "Частное информационное агентство.",
-  "claims": 3,
-  "links": 1,
-  "last": null,
-  "sites": "interfax.ru",
   "hidden": null
  },
  {
@@ -457,16 +467,6 @@
   "links": 2,
   "last": "2026-04-01",
   "sites": "whitehouse.gov",
-  "hidden": null
- },
- {
-  "source": "Ведомости",
-  "kind": "СМИ",
-  "interest": "Деловая газета, живёт на рекламе и подписке.",
-  "claims": 2,
-  "links": 2,
-  "last": "2026-12-11",
-  "sites": "vedomosti.ru",
   "hidden": null
  },
  {
@@ -730,16 +730,6 @@
   "hidden": null
  },
  {
-  "source": "Euronews",
-  "kind": "СМИ",
-  "interest": "Частный европейский телеканал.",
-  "claims": 1,
-  "links": 1,
-  "last": null,
-  "sites": "euronews.com",
-  "hidden": null
- },
- {
   "source": "Fortune",
   "kind": "СМИ",
   "interest": "Деловой журнал США, принадлежит тайскому предпринимателю Чатчавалу Джиараванону.",
@@ -937,6 +927,16 @@
   "links": 1,
   "last": null,
   "sites": "tproger.ru",
+  "hidden": null
+ },
+ {
+  "source": "Vialto Partners",
+  "kind": "Справочники и сайты",
+  "interest": "Продаёт компаниям помощь с переездом сотрудников.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "vialtopartners.com",
   "hidden": null
  },
  {

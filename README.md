@@ -12,13 +12,13 @@
 | [Журнал прогнозов](csv/forecast_log.csv) | 807 | Каждая оценка с датой. У строки есть отпечаток: сравните два выпуска, и увидите, если прогноз исправили задним числом. | [CSV](csv/forecast_log.csv), [JSON](json/forecast_log.json) |
 | [Позиции экспертов](csv/expert_positions.csv) | 84 | Где эксперты расходятся: спор, место каждого на шкале, дословная цитата. | [CSV](csv/expert_positions.csv), [JSON](json/expert_positions.json) |
 | [Проверенные прогнозы экспертов](csv/expert_checked.csv) | 7 | Что эксперт предсказал и чем кончилось. Из этого считается, верить ли ему. | [CSV](csv/expert_checked.csv), [JSON](json/expert_checked.json) |
-| [Даты 2027 года](csv/dates_2027.csv) | 46 | Что и когда произойдёт: решения, законы, выборы. | [CSV](csv/dates_2027.csv), [JSON](json/dates_2027.json) |
+| [Даты 2027 года](csv/dates_2027.csv) | 50 | Что и когда произойдёт: решения, законы, выборы. | [CSV](csv/dates_2027.csv), [JSON](json/dates_2027.json) |
 | [Восемь стран в сравнении](csv/countries_2027.csv) | 48 | Цены, рост, безработица, срок жизни, убийства и доход: Россия и семь стран, куда чаще думают уехать. | [CSV](csv/countries_2027.csv), [JSON](json/countries_2027.json) |
 | [Обвалы акций США](csv/market_crashes.csv) | 18 | Все падения, которые мы считаем обвалами, с 1871 года, с поправкой на цены. | [CSV](csv/market_crashes.csv), [JSON](json/market_crashes.json) |
 | [Акции США по годам и месяцам](csv/stocks_monthly.csv) | 625 | Реальный ряд цен акций, наш расчёт по данным Роберта Шиллера. | [CSV](csv/stocks_monthly.csv), [JSON](json/stocks_monthly.json) |
 | [Долг США](csv/us_debt.csv) | 373 | Государственный долг, все долги экономики и ставка по годам. Данные ФРС и МВФ. | [CSV](csv/us_debt.csv), [JSON](json/us_debt.json) |
 | [Источники](csv/sources.csv) | 125 | Все источники атласа: вид, чей интерес, сколько утверждений держится на каждом. | [CSV](csv/sources.csv), [JSON](json/sources.json) |
-| [Все ссылки на источники](csv/source_links.csv) | 806 | Каждая ссылка атласа: источник, что она подтверждает, дата. | [CSV](csv/source_links.csv), [JSON](json/source_links.json) |
+| [Все ссылки на источники](csv/source_links.csv) | 809 | Каждая ссылка атласа: источник, что она подтверждает, дата. | [CSV](csv/source_links.csv), [JSON](json/source_links.json) |
 
 Весь атлас одним документом A4: [atlas-report.pdf](https://github.com/ialvovsky/atlas-data/releases/latest/download/atlas-report.pdf), собирается заново с каждым выпуском.
 
