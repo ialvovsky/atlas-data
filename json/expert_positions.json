@@ -180,6 +180,18 @@
   "url": "https://theportal.wiki/wiki/18%3A_Slipping_the_DISC%3A_State_of_The_Portal_and_Chapter_2020"
  },
  {
+  "question": "Что движет историей",
+  "left": "Деньги, интересы, география",
+  "right": "Бог и чужой замысел",
+  "expert": "Сэм Альтман",
+  "position": -1,
+  "summary": "Главным двигателем считает науку",
+  "quote": "Scientific progress is the biggest driver of overall progress.",
+  "quote_ru": "научный прогресс сильнее всего движет общий прогресс",
+  "said": "2025-06-17",
+  "url": "https://youtu.be/aY2o2S2OVus?t=60"
+ },
+ {
   "question": "Близок ли конец света",
   "left": "Нет",
   "right": "Да, буквально",
@@ -274,6 +286,18 @@
   "quote_ru": "слабые люди и ядерное оружие приводят к концу времён",
   "said": "2025-07-18",
   "url": "https://theportal.wiki/wiki/%E2%80%9CThe_Beginning_Of_The_END%E2%80%9D_-_Eric_Weinstein_%26_Bill_O%E2%80%99Reilly_on_Trump%2C_Epstein%2C_Putin_%26_Israel_%28YouTube_Content%29"
+ },
+ {
+  "question": "Близок ли конец света",
+  "left": "Нет",
+  "right": "Да, буквально",
+  "expert": "Сэм Альтман",
+  "position": 0,
+  "summary": "Риск гибели людей признаёт, срока и числа не называет",
+  "quote": "is something that we all should take incredibly seriously",
+  "quote_ru": "к этому всем нам надо относиться предельно серьёзно",
+  "said": "2026-10-06",
+  "url": "https://youtu.be/05pEkW9WUxc?t=1020"
  },
  {
   "question": "Будет ли большая война с Ираном",
@@ -528,6 +552,18 @@
   "url": "https://theportal.wiki/wiki/The_Diary_of_a_CEO_-_UFO_Cover-Up_Analyst%3A_The_Secret_Alien_Programs_Nobody_Is_Talking_About%21_%28YouTube_Content%29"
  },
  {
+  "question": "Трамп",
+  "left": "Предатель, опасен",
+  "right": "Союзник",
+  "expert": "Сэм Альтман",
+  "position": 1,
+  "summary": "Хвалит за стройки, раньше был против",
+  "quote": "he’ll really do the right thing",
+  "quote_ru": "он правда поступит правильно",
+  "said": "2025-06-12",
+  "url": "https://youtu.be/yTu0ak4GoyM?t=780"
+ },
+ {
   "question": "Путин",
   "left": "Против",
   "right": "За",
@@ -754,6 +790,18 @@
   "quote_ru": "вот этот ИИ и есть большое цунами",
   "said": "2026-10-12",
   "url": "https://theportal.wiki/wiki/The_Diary_of_a_CEO_-_UFO_Cover-Up_Analyst%3A_The_Secret_Alien_Programs_Nobody_Is_Talking_About%21_%28YouTube_Content%29"
+ },
+ {
+  "question": "Искусственный интеллект",
+  "left": "Угроза",
+  "right": "Польза",
+  "expert": "Сэм Альтман",
+  "position": 1,
+  "summary": "Сам его строит, ждёт лекарств и просит ограничить",
+  "quote": "I do not want to stop technological progress. I want that cure for cancer.",
+  "quote_ru": "я не хочу останавливать прогресс. Я хочу это лекарство от рака",
+  "said": "2026-10-06",
+  "url": "https://youtu.be/iKFqJOSWHTE?t=1920"
  },
  {
   "question": "Израиль",
