@@ -230,6 +230,16 @@
   "hidden": null
  },
  {
+  "source": "Википедия на русском",
+  "kind": "Справочники и сайты",
+  "interest": "Правит кто угодно.",
+  "claims": 8,
+  "links": 5,
+  "last": "2026-12-28",
+  "sites": "ru.wikipedia.org",
+  "hidden": null
+ },
+ {
   "source": "РБК",
   "kind": "СМИ",
   "interest": "Частный деловой холдинг, живёт на рекламе и подписке.",
@@ -247,16 +257,6 @@
   "links": 1,
   "last": null,
   "sites": "federalreserve.gov",
-  "hidden": null
- },
- {
-  "source": "Википедия на русском",
-  "kind": "Справочники и сайты",
-  "interest": "Правит кто угодно.",
-  "claims": 7,
-  "links": 4,
-  "last": "2026-12-26",
-  "sites": "ru.wikipedia.org",
   "hidden": null
  },
  {
@@ -1050,16 +1050,6 @@
   "hidden": null
  },
  {
-  "source": "Медиазона",
-  "kind": "СМИ",
-  "interest": "В России внесена в реестр иностранных агентов. Берём одну справку о визах.",
-  "claims": 1,
-  "links": 1,
-  "last": null,
-  "sites": "zona.media",
-  "hidden": null
- },
- {
   "source": "Министерство финансов США",
   "kind": "Документы",
   "interest": "Сторона событий: объясняет собственные санкции.",
@@ -1117,6 +1107,16 @@
   "links": 1,
   "last": null,
   "sites": "peacekeeping.un.org",
+  "hidden": null
+ },
+ {
+  "source": "Парламентская газета",
+  "kind": "СМИ",
+  "interest": "Издание Федерального собрания, пишет с позиции парламента. Берём одну справку о визах.",
+  "claims": 1,
+  "links": 1,
+  "last": null,
+  "sites": "pnp.ru",
   "hidden": null
  },
  {
@@ -1187,16 +1187,6 @@
   "links": 1,
   "last": null,
   "sites": "consilium.europa.eu",
-  "hidden": null
- },
- {
-  "source": "Справочник центра «Сова»",
-  "kind": "Справочники и сайты",
-  "interest": "Организацию ликвидировал суд в Москве в 2023 году. Берём одну справку о составе движения.",
-  "claims": 1,
-  "links": 1,
-  "last": "2026-12-26",
-  "sites": "ref-book.sova-center.ru",
   "hidden": null
  },
  {
