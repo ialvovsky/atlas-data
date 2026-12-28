@@ -3,8 +3,8 @@
  "name": "atlas-data",
  "title": "Atlas of forecasts 2027 (Атлас прогнозов)",
  "homepage": "https://atlas.alvovsky.ru",
- "version": "1.1.0",
- "created": "2026-12-28T12:23:39+00:00",
+ "version": "1.2.0",
+ "created": "2026-12-28T19:09:44+00:00",
  "licenses": [
   {
    "name": "CC-BY-4.0",
@@ -183,6 +183,73 @@
       "name": "hash",
       "type": "string",
       "description": "отпечаток строки"
+     }
+    ]
+   }
+  },
+  {
+   "name": "forecast_changes",
+   "title": "Изменения прогнозов",
+   "description": "Каждый сдвиг числа: когда, с какого на какое, из-за чего и по какой версии метода посчитано.",
+   "path": "csv/forecast_changes.csv",
+   "type": "table",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8-sig",
+   "schema": {
+    "fields": [
+     {
+      "name": "at",
+      "type": "string",
+      "description": "время пересчёта, UTC"
+     },
+     {
+      "name": "id",
+      "type": "string",
+      "description": "номер вопроса из forecasts"
+     },
+     {
+      "name": "question",
+      "type": "string",
+      "description": "вопрос"
+     },
+     {
+      "name": "base_before",
+      "type": "number",
+      "description": "исходная вероятность до",
+      "unit": "prob",
+      "unitTitle": "вероятность от 0 до 1"
+     },
+     {
+      "name": "base_after",
+      "type": "number",
+      "description": "исходная вероятность после",
+      "unit": "prob",
+      "unitTitle": "вероятность от 0 до 1"
+     },
+     {
+      "name": "estimate_before",
+      "type": "number",
+      "description": "наша оценка до",
+      "unit": "prob",
+      "unitTitle": "вероятность от 0 до 1"
+     },
+     {
+      "name": "estimate_after",
+      "type": "number",
+      "description": "наша оценка после",
+      "unit": "prob",
+      "unitTitle": "вероятность от 0 до 1"
+     },
+     {
+      "name": "cause",
+      "type": "string",
+      "description": "из-за чего сдвинулось"
+     },
+     {
+      "name": "method",
+      "type": "string",
+      "description": "версия формул; пусто до 28.12.2026, когда её не записывали"
      }
     ]
    }
