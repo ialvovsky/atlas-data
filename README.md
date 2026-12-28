@@ -18,7 +18,7 @@
 | [Акции США по годам и месяцам](csv/stocks_monthly.csv) | 625 | Реальный ряд цен акций, наш расчёт по данным Роберта Шиллера. | [CSV](csv/stocks_monthly.csv), [JSON](json/stocks_monthly.json) |
 | [Долг США](csv/us_debt.csv) | 373 | Государственный долг, все долги экономики и ставка по годам. Данные ФРС и МВФ. | [CSV](csv/us_debt.csv), [JSON](json/us_debt.json) |
 | [Источники](csv/sources.csv) | 124 | Все источники атласа: вид, чей интерес, сколько утверждений держится на каждом. | [CSV](csv/sources.csv), [JSON](json/sources.json) |
-| [Все ссылки на источники](csv/source_links.csv) | 809 | Каждая ссылка атласа: источник, что она подтверждает, дата. | [CSV](csv/source_links.csv), [JSON](json/source_links.json) |
+| [Все ссылки на источники](csv/source_links.csv) | 891 | Каждая ссылка атласа: источник, что она подтверждает, дата. | [CSV](csv/source_links.csv), [JSON](json/source_links.json) |
 
 Весь атлас одним документом A4: [atlas-report.pdf](https://github.com/ialvovsky/atlas-data/releases/latest/download/atlas-report.pdf), собирается заново с каждым выпуском.
 
