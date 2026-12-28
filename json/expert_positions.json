@@ -168,6 +168,18 @@
   "url": "https://youtu.be/OypsfQ_ZCTM?t=720"
  },
  {
+  "question": "Что движет историей",
+  "left": "Деньги, интересы, география",
+  "right": "Бог и чужой замысел",
+  "expert": "Эрик Вайнштейн",
+  "position": -1,
+  "summary": "Всё объясняет ростом, который кончился",
+  "quote": "the expectation is still present in the form of an embedded growth obligation",
+  "quote_ru": "ожидание никуда не делось: в систему встроено обязательство расти",
+  "said": "2020-01-15",
+  "url": "https://theportal.wiki/wiki/18%3A_Slipping_the_DISC%3A_State_of_The_Portal_and_Chapter_2020"
+ },
+ {
   "question": "Близок ли конец света",
   "left": "Нет",
   "right": "Да, буквально",
@@ -250,6 +262,18 @@
   "quote_ru": "каждые 10–12 тысяч лет происходит какая-то огромная катастрофа",
   "said": "2025-04-28",
   "url": "https://singjupost.com/transcript-of-catherine-fitts-on-the-tucker-carlson-show/?singlepage=1"
+ },
+ {
+  "question": "Близок ли конец света",
+  "left": "Нет",
+  "right": "Да, буквально",
+  "expert": "Эрик Вайнштейн",
+  "position": 1,
+  "summary": "Боится ядерной войны, срока не называет",
+  "quote": "Weak men and nuclear weapons make end times",
+  "quote_ru": "слабые люди и ядерное оружие приводят к концу времён",
+  "said": "2025-07-18",
+  "url": "https://theportal.wiki/wiki/%E2%80%9CThe_Beginning_Of_The_END%E2%80%9D_-_Eric_Weinstein_%26_Bill_O%E2%80%99Reilly_on_Trump%2C_Epstein%2C_Putin_%26_Israel_%28YouTube_Content%29"
  },
  {
   "question": "Будет ли большая война с Ираном",
@@ -492,6 +516,18 @@
   "url": "https://youtu.be/_prCrFItO38?t=2040"
  },
  {
+  "question": "Трамп",
+  "left": "Предатель, опасен",
+  "right": "Союзник",
+  "expert": "Эрик Вайнштейн",
+  "position": 0,
+  "summary": "Видит в нём и пользу, и корысть",
+  "quote": "He's a very good and very bad man",
+  "quote_ru": "он очень хороший и очень плохой человек",
+  "said": "2026-10-12",
+  "url": "https://theportal.wiki/wiki/The_Diary_of_a_CEO_-_UFO_Cover-Up_Analyst%3A_The_Secret_Alien_Programs_Nobody_Is_Talking_About%21_%28YouTube_Content%29"
+ },
+ {
   "question": "Путин",
   "left": "Против",
   "right": "За",
@@ -574,6 +610,18 @@
   "quote_ru": "думаю, Путин сделал меньше, если сравнить с тем, сколько людей убили мы после 11 сентября",
   "said": "2024-06-26",
   "url": "https://youtu.be/sTXqHi0lOX8?t=1140"
+ },
+ {
+  "question": "Путин",
+  "left": "Против",
+  "right": "За",
+  "expert": "Эрик Вайнштейн",
+  "position": -1,
+  "summary": "Победы ему не желает, но считает умелым",
+  "quote": "I very much don't want Vladimir Putin to taste victory",
+  "quote_ru": "я очень не хочу, чтобы Владимир Путин узнал вкус победы",
+  "said": "2024-03-07",
+  "url": "https://theportal.wiki/wiki/%E2%80%9CWe_Don%27t_Know_How_Long_We_Have_Left%E2%80%9D_Eric_Weinstein_On_Nuclear_Threat_To_Humanity_%28YouTube_Content%29"
  },
  {
   "question": "Искусственный интеллект",
@@ -696,6 +744,18 @@
   "url": "https://youtu.be/BKcOm32ZEGk?t=1500"
  },
  {
+  "question": "Искусственный интеллект",
+  "left": "Угроза",
+  "right": "Польза",
+  "expert": "Эрик Вайнштейн",
+  "position": 0,
+  "summary": "Сравнивает с цунами, но сам с ним работает",
+  "quote": "This AI thing is really the big tsunami",
+  "quote_ru": "вот этот ИИ и есть большое цунами",
+  "said": "2026-10-12",
+  "url": "https://theportal.wiki/wiki/The_Diary_of_a_CEO_-_UFO_Cover-Up_Analyst%3A_The_Secret_Alien_Programs_Nobody_Is_Talking_About%21_%28YouTube_Content%29"
+ },
+ {
   "question": "Израиль",
   "left": "Против его политики",
   "right": "За",
@@ -790,6 +850,18 @@
   "quote_ru": "массовое убийство детей это сатанизм",
   "said": "2026-06-05",
   "url": "https://youtu.be/_prCrFItO38?t=1500"
+ },
+ {
+  "question": "Израиль",
+  "left": "Против его политики",
+  "right": "За",
+  "expert": "Эрик Вайнштейн",
+  "position": 1,
+  "summary": "Поддерживает Израиль, но не Нетаньяху",
+  "quote": "It's very tough to be a huge Israel supporter and not be a Netanyahu supporter",
+  "quote_ru": "очень трудно горячо поддерживать Израиль и не поддерживать Нетаньяху",
+  "said": "2026-10-26",
+  "url": "https://theportal.wiki/wiki/Prakhar_Gupta_PGX_224_-_Eric_Weinstein_on_AI%2C_Anti-Immigration_%26_What_America_gets_Wrong_about_India_%28YouTube_Content%29"
  },
  {
   "question": "Доллар и порядок, который держат США",
