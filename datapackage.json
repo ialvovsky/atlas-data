@@ -3,7 +3,7 @@
  "name": "atlas-data",
  "title": "Atlas of forecasts 2027 (Атлас прогнозов)",
  "homepage": "https://atlas.alvovsky.ru",
- "version": "1.0.0",
+ "version": "1.1.0",
  "created": "2026-12-28T12:23:39+00:00",
  "licenses": [
   {
@@ -65,7 +65,9 @@
      {
       "name": "base",
       "type": "number",
-      "description": "исходная вероятность, от 0 до 1"
+      "description": "исходная вероятность, от 0 до 1",
+      "unit": "prob",
+      "unitTitle": "вероятность от 0 до 1"
      },
      {
       "name": "base_method",
@@ -80,17 +82,23 @@
      {
       "name": "base_grade",
       "type": "integer",
-      "description": "крепость исходного числа: 0 слабая, 1 средняя, 2 крепкая"
+      "description": "крепость исходного числа: 0 слабая, 1 средняя, 2 крепкая",
+      "unit": "grade3",
+      "unitTitle": "ступень 0, 1, 2"
      },
      {
       "name": "estimate",
       "type": "number",
-      "description": "вероятность с учётом слов экспертов, от 0 до 1"
+      "description": "вероятность с учётом слов экспертов, от 0 до 1",
+      "unit": "prob",
+      "unitTitle": "вероятность от 0 до 1"
      },
      {
       "name": "outcome",
       "type": "integer",
-      "description": "итог: 1 сбылось, 0 нет, пусто пока ждём"
+      "description": "итог: 1 сбылось, 0 нет, пусто пока ждём",
+      "unit": "flag",
+      "unitTitle": "1 да, 0 нет"
      },
      {
       "name": "first_date",
@@ -100,7 +108,9 @@
      {
       "name": "first_base",
       "type": "number",
-      "description": "исходная вероятность в тот день"
+      "description": "исходная вероятность в тот день",
+      "unit": "prob",
+      "unitTitle": "вероятность от 0 до 1"
      },
      {
       "name": "by_year",
@@ -144,22 +154,30 @@
      {
       "name": "base",
       "type": "number",
-      "description": "исходная вероятность"
+      "description": "исходная вероятность",
+      "unit": "prob",
+      "unitTitle": "вероятность от 0 до 1"
      },
      {
       "name": "estimate",
       "type": "number",
-      "description": "наша оценка"
+      "description": "наша оценка",
+      "unit": "prob",
+      "unitTitle": "вероятность от 0 до 1"
      },
      {
       "name": "volume",
       "type": "integer",
-      "description": "сумма ставок на рынке, доллары"
+      "description": "сумма ставок на рынке, доллары",
+      "unit": "usd",
+      "unitTitle": "долл."
      },
      {
       "name": "outcome",
       "type": "integer",
-      "description": "итог"
+      "description": "итог",
+      "unit": "flag",
+      "unitTitle": "1 да, 0 нет"
      },
      {
       "name": "hash",
@@ -203,7 +221,9 @@
      {
       "name": "position",
       "type": "integer",
-      "description": "место от -2 до +2, наше толкование"
+      "description": "место от -2 до +2, наше толкование",
+      "unit": "scale2",
+      "unitTitle": "место от -2 до +2"
      },
      {
       "name": "summary",
@@ -262,12 +282,16 @@
      {
       "name": "hit",
       "type": "integer",
-      "description": "1 сбылось, 0 нет"
+      "description": "1 сбылось, 0 нет",
+      "unit": "flag",
+      "unitTitle": "1 да, 0 нет"
      },
      {
       "name": "base",
       "type": "number",
-      "description": "вероятность события на тот день"
+      "description": "вероятность события на тот день",
+      "unit": "prob",
+      "unitTitle": "вероятность от 0 до 1"
      },
      {
       "name": "why",
@@ -368,6 +392,11 @@
       "description": "единица"
      },
      {
+      "name": "unit_code",
+      "type": "string",
+      "description": "код единицы, один на весь атлас"
+     },
+     {
       "name": "better",
       "type": "string",
       "description": "low лучше меньше, high лучше больше"
@@ -414,7 +443,9 @@
      {
       "name": "drop",
       "type": "number",
-      "description": "глубина падения, доля"
+      "description": "глубина падения, доля",
+      "unit": "share",
+      "unitTitle": "доля от 0 до 1"
      },
      {
       "name": "name",
@@ -443,7 +474,9 @@
      {
       "name": "value",
       "type": "integer",
-      "description": "уровень с поправкой на цены"
+      "description": "уровень с поправкой на цены",
+      "unit": "index",
+      "unitTitle": "пунктов"
      }
     ]
    }
@@ -462,7 +495,9 @@
      {
       "name": "year",
       "type": "integer",
-      "description": "год"
+      "description": "год",
+      "unit": "year",
+      "unitTitle": "год"
      },
      {
       "name": "series",
@@ -472,7 +507,9 @@
      {
       "name": "value",
       "type": "number",
-      "description": "процент"
+      "description": "процент",
+      "unit": "pct",
+      "unitTitle": "%"
      }
     ]
    }
@@ -506,12 +543,16 @@
      {
       "name": "claims",
       "type": "integer",
-      "description": "сколько утверждений атласа опирается"
+      "description": "сколько утверждений атласа опирается",
+      "unit": "count",
+      "unitTitle": "штук"
      },
      {
       "name": "links",
       "type": "integer",
-      "description": "сколько разных адресов"
+      "description": "сколько разных адресов",
+      "unit": "count",
+      "unitTitle": "штук"
      },
      {
       "name": "last",

@@ -1,49 +1,49 @@
-﻿country,metric,value,unit,better,note,url
-Россия,Рост цен,4.8,%,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/PCPIPCH@WEO
-Беларусь,Рост цен,5.1,%,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/PCPIPCH@WEO
-Казахстан,Рост цен,8.2,%,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/PCPIPCH@WEO
-Республика Кипр,Рост цен,1.9,%,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/PCPIPCH@WEO
-Турция,Рост цен,26.5,%,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/PCPIPCH@WEO
-Германия,Рост цен,3.1,%,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/PCPIPCH@WEO
-Испания,Рост цен,2.7,%,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/PCPIPCH@WEO
-США,Рост цен,2.8,%,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/PCPIPCH@WEO
-Россия,Рост экономики,0.9,%,high,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/NGDP_RPCH@WEO
-Беларусь,Рост экономики,1.2,%,high,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/NGDP_RPCH@WEO
-Казахстан,Рост экономики,4.9,%,high,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/NGDP_RPCH@WEO
-Республика Кипр,Рост экономики,3.2,%,high,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/NGDP_RPCH@WEO
-Турция,Рост экономики,3.6,%,high,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/NGDP_RPCH@WEO
-Германия,Рост экономики,1.1,%,high,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/NGDP_RPCH@WEO
-Испания,Рост экономики,1.8,%,high,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/NGDP_RPCH@WEO
-США,Рост экономики,2.3,%,high,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/NGDP_RPCH@WEO
-Россия,Безработица,2.4,%,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/LUR@WEO
-Беларусь,Безработица,2.5,%,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/LUR@WEO
-Казахстан,Безработица,4.5,%,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/LUR@WEO
-Республика Кипр,Безработица,4.4,%,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/LUR@WEO
-Турция,Безработица,8.3,%,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/LUR@WEO
-Германия,Безработица,3.7,%,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/LUR@WEO
-Испания,Безработица,9.8,%,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/LUR@WEO
-США,Безработица,4.0,%,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/LUR@WEO
-Россия,Продолжительность жизни,73.4,года,high,"Всемирный банк, 2024 год",https://data.worldbank.org/indicator/SP.DYN.LE00.IN
-Беларусь,Продолжительность жизни,74.4,года,high,"Всемирный банк, 2024 год",https://data.worldbank.org/indicator/SP.DYN.LE00.IN
-Казахстан,Продолжительность жизни,74.5,года,high,"Всемирный банк, 2024 год",https://data.worldbank.org/indicator/SP.DYN.LE00.IN
-Республика Кипр,Продолжительность жизни,81.8,года,high,"Всемирный банк, 2024 год",https://data.worldbank.org/indicator/SP.DYN.LE00.IN
-Турция,Продолжительность жизни,77.4,года,high,"Всемирный банк, 2024 год",https://data.worldbank.org/indicator/SP.DYN.LE00.IN
-Германия,Продолжительность жизни,80.8,года,high,"Всемирный банк, 2024 год",https://data.worldbank.org/indicator/SP.DYN.LE00.IN
-Испания,Продолжительность жизни,83.9,года,high,"Всемирный банк, 2024 год",https://data.worldbank.org/indicator/SP.DYN.LE00.IN
-США,Продолжительность жизни,78.9,года,high,"Всемирный банк, 2024 год",https://data.worldbank.org/indicator/SP.DYN.LE00.IN
-Россия,Убийства,6.8,на 100 тысяч,low,"Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",https://data.worldbank.org/indicator/VC.IHR.PSRC.P5
-Беларусь,Убийства,2.4,на 100 тысяч,low,"Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",https://data.worldbank.org/indicator/VC.IHR.PSRC.P5
-Казахстан,Убийства,2.6,на 100 тысяч,low,"Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",https://data.worldbank.org/indicator/VC.IHR.PSRC.P5
-Республика Кипр,Убийства,0.8,на 100 тысяч,low,"Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",https://data.worldbank.org/indicator/VC.IHR.PSRC.P5
-Турция,Убийства,3.2,на 100 тысяч,low,"Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",https://data.worldbank.org/indicator/VC.IHR.PSRC.P5
-Германия,Убийства,0.9,на 100 тысяч,low,"Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",https://data.worldbank.org/indicator/VC.IHR.PSRC.P5
-Испания,Убийства,0.7,на 100 тысяч,low,"Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",https://data.worldbank.org/indicator/VC.IHR.PSRC.P5
-США,Убийства,5.8,на 100 тысяч,low,"Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",https://data.worldbank.org/indicator/VC.IHR.PSRC.P5
-Россия,Доход страны на человека,18.7,тыс. $,high,"ВВП на человека, прогноз МВФ на 2027 год",https://www.imf.org/external/datamapper/NGDPDPC@WEO
-Беларусь,Доход страны на человека,12.2,тыс. $,high,"ВВП на человека, прогноз МВФ на 2027 год",https://www.imf.org/external/datamapper/NGDPDPC@WEO
-Казахстан,Доход страны на человека,20.8,тыс. $,high,"ВВП на человека, прогноз МВФ на 2027 год",https://www.imf.org/external/datamapper/NGDPDPC@WEO
-Республика Кипр,Доход страны на человека,46.6,тыс. $,high,"ВВП на человека, прогноз МВФ на 2027 год",https://www.imf.org/external/datamapper/NGDPDPC@WEO
-Турция,Доход страны на человека,22.5,тыс. $,high,"ВВП на человека, прогноз МВФ на 2027 год",https://www.imf.org/external/datamapper/NGDPDPC@WEO
-Германия,Доход страны на человека,68.1,тыс. $,high,"ВВП на человека, прогноз МВФ на 2027 год",https://www.imf.org/external/datamapper/NGDPDPC@WEO
-Испания,Доход страны на человека,43.5,тыс. $,high,"ВВП на человека, прогноз МВФ на 2027 год",https://www.imf.org/external/datamapper/NGDPDPC@WEO
-США,Доход страны на человека,100.2,тыс. $,high,"ВВП на человека, прогноз МВФ на 2027 год",https://www.imf.org/external/datamapper/NGDPDPC@WEO
+﻿country,metric,value,unit,unit_code,better,note,url
+Россия,Рост цен,4.8,%,pct,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/PCPIPCH@WEO
+Беларусь,Рост цен,5.1,%,pct,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/PCPIPCH@WEO
+Казахстан,Рост цен,8.2,%,pct,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/PCPIPCH@WEO
+Республика Кипр,Рост цен,1.9,%,pct,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/PCPIPCH@WEO
+Турция,Рост цен,26.5,%,pct,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/PCPIPCH@WEO
+Германия,Рост цен,3.1,%,pct,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/PCPIPCH@WEO
+Испания,Рост цен,2.7,%,pct,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/PCPIPCH@WEO
+США,Рост цен,2.8,%,pct,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/PCPIPCH@WEO
+Россия,Рост экономики,0.9,%,pct,high,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/NGDP_RPCH@WEO
+Беларусь,Рост экономики,1.2,%,pct,high,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/NGDP_RPCH@WEO
+Казахстан,Рост экономики,4.9,%,pct,high,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/NGDP_RPCH@WEO
+Республика Кипр,Рост экономики,3.2,%,pct,high,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/NGDP_RPCH@WEO
+Турция,Рост экономики,3.6,%,pct,high,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/NGDP_RPCH@WEO
+Германия,Рост экономики,1.1,%,pct,high,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/NGDP_RPCH@WEO
+Испания,Рост экономики,1.8,%,pct,high,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/NGDP_RPCH@WEO
+США,Рост экономики,2.3,%,pct,high,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/NGDP_RPCH@WEO
+Россия,Безработица,2.4,%,pct,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/LUR@WEO
+Беларусь,Безработица,2.5,%,pct,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/LUR@WEO
+Казахстан,Безработица,4.5,%,pct,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/LUR@WEO
+Республика Кипр,Безработица,4.4,%,pct,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/LUR@WEO
+Турция,Безработица,8.3,%,pct,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/LUR@WEO
+Германия,Безработица,3.7,%,pct,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/LUR@WEO
+Испания,Безработица,9.8,%,pct,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/LUR@WEO
+США,Безработица,4.0,%,pct,low,прогноз МВФ на 2027 год,https://www.imf.org/external/datamapper/LUR@WEO
+Россия,Продолжительность жизни,73.4,года,years,high,"Всемирный банк, 2024 год",https://data.worldbank.org/indicator/SP.DYN.LE00.IN
+Беларусь,Продолжительность жизни,74.4,года,years,high,"Всемирный банк, 2024 год",https://data.worldbank.org/indicator/SP.DYN.LE00.IN
+Казахстан,Продолжительность жизни,74.5,года,years,high,"Всемирный банк, 2024 год",https://data.worldbank.org/indicator/SP.DYN.LE00.IN
+Республика Кипр,Продолжительность жизни,81.8,года,years,high,"Всемирный банк, 2024 год",https://data.worldbank.org/indicator/SP.DYN.LE00.IN
+Турция,Продолжительность жизни,77.4,года,years,high,"Всемирный банк, 2024 год",https://data.worldbank.org/indicator/SP.DYN.LE00.IN
+Германия,Продолжительность жизни,80.8,года,years,high,"Всемирный банк, 2024 год",https://data.worldbank.org/indicator/SP.DYN.LE00.IN
+Испания,Продолжительность жизни,83.9,года,years,high,"Всемирный банк, 2024 год",https://data.worldbank.org/indicator/SP.DYN.LE00.IN
+США,Продолжительность жизни,78.9,года,years,high,"Всемирный банк, 2024 год",https://data.worldbank.org/indicator/SP.DYN.LE00.IN
+Россия,Убийства,6.8,на 100 тысяч,per_100k,low,"Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",https://data.worldbank.org/indicator/VC.IHR.PSRC.P5
+Беларусь,Убийства,2.4,на 100 тысяч,per_100k,low,"Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",https://data.worldbank.org/indicator/VC.IHR.PSRC.P5
+Казахстан,Убийства,2.6,на 100 тысяч,per_100k,low,"Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",https://data.worldbank.org/indicator/VC.IHR.PSRC.P5
+Республика Кипр,Убийства,0.8,на 100 тысяч,per_100k,low,"Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",https://data.worldbank.org/indicator/VC.IHR.PSRC.P5
+Турция,Убийства,3.2,на 100 тысяч,per_100k,low,"Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",https://data.worldbank.org/indicator/VC.IHR.PSRC.P5
+Германия,Убийства,0.9,на 100 тысяч,per_100k,low,"Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",https://data.worldbank.org/indicator/VC.IHR.PSRC.P5
+Испания,Убийства,0.7,на 100 тысяч,per_100k,low,"Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",https://data.worldbank.org/indicator/VC.IHR.PSRC.P5
+США,Убийства,5.8,на 100 тысяч,per_100k,low,"Всемирный банк, последний доступный год: Россия 2021, Беларусь 2019, Казахстан 2022, остальные 2023",https://data.worldbank.org/indicator/VC.IHR.PSRC.P5
+Россия,Доход страны на человека,18.7,тыс. $,usd_k,high,"ВВП на человека, прогноз МВФ на 2027 год",https://www.imf.org/external/datamapper/NGDPDPC@WEO
+Беларусь,Доход страны на человека,12.2,тыс. $,usd_k,high,"ВВП на человека, прогноз МВФ на 2027 год",https://www.imf.org/external/datamapper/NGDPDPC@WEO
+Казахстан,Доход страны на человека,20.8,тыс. $,usd_k,high,"ВВП на человека, прогноз МВФ на 2027 год",https://www.imf.org/external/datamapper/NGDPDPC@WEO
+Республика Кипр,Доход страны на человека,46.6,тыс. $,usd_k,high,"ВВП на человека, прогноз МВФ на 2027 год",https://www.imf.org/external/datamapper/NGDPDPC@WEO
+Турция,Доход страны на человека,22.5,тыс. $,usd_k,high,"ВВП на человека, прогноз МВФ на 2027 год",https://www.imf.org/external/datamapper/NGDPDPC@WEO
+Германия,Доход страны на человека,68.1,тыс. $,usd_k,high,"ВВП на человека, прогноз МВФ на 2027 год",https://www.imf.org/external/datamapper/NGDPDPC@WEO
+Испания,Доход страны на человека,43.5,тыс. $,usd_k,high,"ВВП на человека, прогноз МВФ на 2027 год",https://www.imf.org/external/datamapper/NGDPDPC@WEO
+США,Доход страны на человека,100.2,тыс. $,usd_k,high,"ВВП на человека, прогноз МВФ на 2027 год",https://www.imf.org/external/datamapper/NGDPDPC@WEO
