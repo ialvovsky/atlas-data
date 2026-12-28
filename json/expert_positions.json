@@ -156,6 +156,18 @@
   "url": "https://t.me/delyagin/41748"
  },
  {
+  "question": "Что движет историей",
+  "left": "Деньги, интересы, география",
+  "right": "Бог и чужой замысел",
+  "expert": "Кэндис Оуэнс",
+  "position": 2,
+  "summary": "Видит войну добра и зла",
+  "quote": "it's also not about left versus right it is angels versus demons",
+  "quote_ru": "дело и не в левых против правых, это ангелы против демонов",
+  "said": "2024-06-12",
+  "url": "https://youtu.be/OypsfQ_ZCTM?t=720"
+ },
+ {
   "question": "Близок ли конец света",
   "left": "Нет",
   "right": "Да, буквально",
@@ -468,6 +480,18 @@
   "url": "https://youtu.be/Z7egCSu2qz8?t=1320"
  },
  {
+  "question": "Трамп",
+  "left": "Предатель, опасен",
+  "right": "Союзник",
+  "expert": "Кэндис Оуэнс",
+  "position": -1,
+  "summary": "Поддерживала, потом разочаровалась",
+  "quote": "the great letdown of Trump",
+  "quote_ru": "огромное разочарование в Трампе",
+  "said": "2026-06-05",
+  "url": "https://youtu.be/_prCrFItO38?t=2040"
+ },
+ {
   "question": "Путин",
   "left": "Против",
   "right": "За",
@@ -538,6 +562,18 @@
   "quote_ru": "я не марионетка Путина и не его защитник",
   "said": "2025-02-19",
   "url": "https://youtu.be/K-t4gO1jdTY?t=180"
+ },
+ {
+  "question": "Путин",
+  "left": "Против",
+  "right": "За",
+  "expert": "Кэндис Оуэнс",
+  "position": 1,
+  "summary": "Полагает, что США после 2001 года убили больше людей",
+  "quote": "I would imagine Putin has done less relative to how many people we have killed since 9/11",
+  "quote_ru": "думаю, Путин сделал меньше, если сравнить с тем, сколько людей убили мы после 11 сентября",
+  "said": "2024-06-26",
+  "url": "https://youtu.be/sTXqHi0lOX8?t=1140"
  },
  {
   "question": "Искусственный интеллект",
@@ -648,6 +684,18 @@
   "url": "https://youtu.be/Vj2giIsBH2Q?t=4440"
  },
  {
+  "question": "Искусственный интеллект",
+  "left": "Угроза",
+  "right": "Польза",
+  "expert": "Кэндис Оуэнс",
+  "position": -2,
+  "summary": "Боится, что им будут управлять людьми",
+  "quote": "Something about the entire AI movement feels wrong",
+  "quote_ru": "во всём движении вокруг ИИ что-то не так",
+  "said": "2026-01-14",
+  "url": "https://youtu.be/BKcOm32ZEGk?t=1500"
+ },
+ {
   "question": "Израиль",
   "left": "Против его политики",
   "right": "За",
@@ -730,6 +778,18 @@
   "quote_ru": "то, что делает израильское государство, уничтожая палестинцев геноцидом",
   "said": "2026-12-08",
   "url": "https://youtu.be/k9I3ANQCw_k?t=900"
+ },
+ {
+  "question": "Израиль",
+  "left": "Против его политики",
+  "right": "За",
+  "expert": "Кэндис Оуэнс",
+  "position": -2,
+  "summary": "Осуждает войну в Газе",
+  "quote": "the mass murder of children is satanic",
+  "quote_ru": "массовое убийство детей это сатанизм",
+  "said": "2026-06-05",
+  "url": "https://youtu.be/_prCrFItO38?t=1500"
  },
  {
   "question": "Доллар и порядок, который держат США",
