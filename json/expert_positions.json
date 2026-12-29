@@ -204,6 +204,18 @@
   "url": "https://youtu.be/-c2zvob2TN0?t=2640"
  },
  {
+  "question": "Что движет историей",
+  "left": "Деньги, интересы, география",
+  "right": "Бог и чужой замысел",
+  "expert": "Дарио Амодеи",
+  "position": -1,
+  "summary": "Историю двигает техника, и ИИ появился бы всё равно",
+  "quote": "Its creation was probably inevitable",
+  "quote_ru": "её появление, вероятно, было неизбежно",
+  "said": "2026-01-26",
+  "url": "https://darioamodei.com/essay/the-adolescence-of-technology"
+ },
+ {
   "question": "Близок ли конец света",
   "left": "Нет",
   "right": "Да, буквально",
@@ -322,6 +334,18 @@
   "quote_ru": "хотя бы несколько процентов на то, что это угроза самому нашему существованию",
   "said": "2026-10-20",
   "url": "https://youtu.be/AQnwQHMnCrE?t=60"
+ },
+ {
+  "question": "Близок ли конец света",
+  "left": "Нет",
+  "right": "Да, буквально",
+  "expert": "Дарио Амодеи",
+  "position": 0,
+  "summary": "Риск гибели людей признаёт, но считает его намного ниже 10%",
+  "quote": "my view is the chance is much lower than that",
+  "quote_ru": "я считаю, что вероятность намного ниже",
+  "said": "2026-12-14",
+  "url": "https://youtu.be/drOg1MMECHI?t=3240"
  },
  {
   "question": "Будет ли большая война с Ираном",
@@ -600,6 +624,18 @@
   "url": "https://youtu.be/XuoqKYxDHVc?t=3600"
  },
  {
+  "question": "Трамп",
+  "left": "Предатель, опасен",
+  "right": "Союзник",
+  "expert": "Дарио Амодеи",
+  "position": 0,
+  "summary": "Спорил с его Пентагоном, но оценок самому Трампу не даёт",
+  "quote": "is not going to say Donald Trump is great or Donald Trump is terrible",
+  "quote_ru": "не станет говорить, что Дональд Трамп прекрасен или что Дональд Трамп ужасен",
+  "said": "2026-02-12",
+  "url": "https://youtu.be/N5JDzS9MQYI?t=2520"
+ },
+ {
   "question": "Путин",
   "left": "Против",
   "right": "За",
@@ -706,6 +742,18 @@
   "quote_ru": "дело не в том, что я за Россию",
   "said": "2026-07-29",
   "url": "https://youtu.be/XuoqKYxDHVc?t=3120"
+ },
+ {
+  "question": "Путин",
+  "left": "Против",
+  "right": "За",
+  "expert": "Дарио Амодеи",
+  "position": -1,
+  "summary": "Не хочет, чтобы Россия получила перевес в ИИ",
+  "quote": "We don't want a world where China and Russia can build",
+  "quote_ru": "мы не хотим мира, где Китай и Россия могут построить",
+  "said": "2026-06-17",
+  "url": "https://youtu.be/x2VHFgyawPE?t=2280"
  },
  {
   "question": "Искусственный интеллект",
@@ -862,6 +910,18 @@
   "quote_ru": "самый вероятный исход: эпоха поразительного изобилия",
   "said": "2026-07-29",
   "url": "https://youtu.be/XuoqKYxDHVc?t=60"
+ },
+ {
+  "question": "Искусственный интеллект",
+  "left": "Угроза",
+  "right": "Польза",
+  "expert": "Дарио Амодеи",
+  "position": 1,
+  "summary": "Сам его строит, ждёт лекарств и просит замедлить",
+  "quote": "what I see as a fundamentally positive future",
+  "quote_ru": "будущее, которое я считаю по сути хорошим",
+  "said": "2024-10-11",
+  "url": "https://darioamodei.com/essay/machines-of-loving-grace"
  },
  {
   "question": "Израиль",
