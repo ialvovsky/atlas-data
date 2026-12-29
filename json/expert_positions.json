@@ -240,6 +240,18 @@
   "url": "https://youtu.be/Mde2q7GFCrw?t=1500"
  },
  {
+  "question": "Что движет историей",
+  "left": "Деньги, интересы, география",
+  "right": "Бог и чужой замысел",
+  "expert": "Дональд Трамп",
+  "position": -1,
+  "summary": "Войны решает выгода: пять из них, уверяет он, остановила угроза пошлин",
+  "quote": "I have settled 8 Wars, 5 of which were due to the mere mention of Tariffs",
+  "quote_ru": "я уладил 8 войн, 5 из них одним упоминанием пошлин",
+  "said": "2026-12-02",
+  "url": "https://truthsocial.com/@realDonaldTrump/117714915643228448"
+ },
+ {
   "question": "Близок ли конец света",
   "left": "Нет",
   "right": "Да, буквально",
@@ -454,6 +466,18 @@
   "quote_ru": "у нас не хватит боеприпасов на ещё одну сорокадневную воздушную кампанию против Ирана",
   "said": "2026-12-23",
   "url": "https://youtu.be/1JmnNw0SC4U?t=360"
+ },
+ {
+  "question": "Будет ли большая война с Ираном",
+  "left": "Не будет",
+  "right": "Будет или не закончится",
+  "expert": "Дональд Трамп",
+  "position": -1,
+  "summary": "В октябре 2026 года обещал, что война закончится очень скоро",
+  "quote": "And it's going to end very soon",
+  "quote_ru": "и она закончится очень скоро",
+  "said": "2026-10-12",
+  "url": "https://www.govinfo.gov/content/pkg/DCPD-202600701/html/DCPD-202600701.htm"
  },
  {
   "question": "Будет ли война России с Европой",
@@ -828,6 +852,18 @@
   "url": "https://youtu.be/T6ID3AHavXg?t=960"
  },
  {
+  "question": "Путин",
+  "left": "Против",
+  "right": "За",
+  "expert": "Дональд Трамп",
+  "position": 0,
+  "summary": "Говорит, что ладит и с Путиным, и с Зеленским",
+  "quote": "I get along with President Putin. I get along with President Zelenskyy",
+  "quote_ru": "я лажу с президентом Путиным. Я лажу с президентом Зеленским",
+  "said": "2026-07-29",
+  "url": "https://www.govinfo.gov/content/pkg/DCPD-202600500/html/DCPD-202600500.htm"
+ },
+ {
   "question": "Искусственный интеллект",
   "left": "Угроза",
   "right": "Польза",
@@ -1020,6 +1056,18 @@
   "url": "https://youtu.be/FNZhxTtOL-I?t=120"
  },
  {
+  "question": "Искусственный интеллект",
+  "left": "Угроза",
+  "right": "Польза",
+  "expert": "Дональд Трамп",
+  "position": 1,
+  "summary": "Восхищается, но призывает к осторожности",
+  "quote": "It's actually amazing, but we have to be careful",
+  "quote_ru": "на самом деле это потрясающе, но нам надо быть осторожными",
+  "said": "2026-09-22",
+  "url": "https://www.govinfo.gov/content/pkg/DCPD-202600628/html/DCPD-202600628.htm"
+ },
+ {
   "question": "Израиль",
   "left": "Против его политики",
   "right": "За",
@@ -1138,6 +1186,18 @@
   "quote_ru": "он стал худшим врагом израильского национализма",
   "said": "2026-05-26",
   "url": "https://youtu.be/9NCxS__rtAo?t=420"
+ },
+ {
+  "question": "Израиль",
+  "left": "Против его политики",
+  "right": "За",
+  "expert": "Дональд Трамп",
+  "position": 2,
+  "summary": "Называет себя лучшим другом Израиля",
+  "quote": "I've been the best friend to Israel, I think, that they've ever had",
+  "quote_ru": "думаю, я лучший друг Израиля, какой у него был",
+  "said": "2026-02-12",
+  "url": "https://www.govinfo.gov/content/pkg/DCPD-202600098/html/DCPD-202600098.htm"
  },
  {
   "question": "Доллар и порядок, который держат США",
@@ -1284,6 +1344,18 @@
   "url": "https://youtu.be/AQnwQHMnCrE?t=840"
  },
  {
+  "question": "Доллар и порядок, который держат США",
+  "left": "Устоит",
+  "right": "Рухнет",
+  "expert": "Дональд Трамп",
+  "position": -2,
+  "summary": "При умном президенте, считает он, доллар останется главным",
+  "quote": "The dollar is king",
+  "quote_ru": "доллар это король",
+  "said": "2025-07-08",
+  "url": "https://www.govinfo.gov/content/pkg/DCPD-202500755/html/DCPD-202500755.htm"
+ },
+ {
   "question": "Лондон как скрытый противник",
   "left": "Не видит",
   "right": "Главный противник",
@@ -1426,5 +1498,17 @@
   "quote_ru": null,
   "said": "2026-12-20",
   "url": "https://t.me/delyagin/41955"
+ },
+ {
+  "question": "Евросоюз",
+  "left": "Распадётся или бессилен",
+  "right": "Устоит",
+  "expert": "Дональд Трамп",
+  "position": -1,
+  "summary": "Европа, по его словам, губит себя миграцией и ветряками",
+  "quote": "They're destroying themselves",
+  "quote_ru": "они разрушают сами себя",
+  "said": "2026-01-21",
+  "url": "https://www.govinfo.gov/content/pkg/DCPD-202600046/html/DCPD-202600046.htm"
  }
 ]

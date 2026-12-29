@@ -23,8 +23,8 @@
   "source": "Википедия на английском",
   "kind": "Справочники и сайты",
   "interest": "Правит кто угодно. Берём только таблицы со ссылками на статистику.",
-  "claims": 61,
-  "links": 21,
+  "claims": 68,
+  "links": 23,
   "last": "2026-12-29",
   "sites": "en.wikipedia.org",
   "hidden": null
@@ -97,6 +97,16 @@
   "links": 22,
   "last": "2026-12-21",
   "sites": "t.me",
+  "hidden": null
+ },
+ {
+  "source": "Дональд Трамп",
+  "kind": "Слова экспертов",
+  "interest": "Президент США: сам решает то, о чём говорит. Его слова это намерение и интерес, а не независимый прогноз. Успехи часто преувеличивает.",
+  "claims": 37,
+  "links": 22,
+  "last": "2026-12-02",
+  "sites": "govinfo.gov lexfridman.com truthsocial.com youtu.be",
   "hidden": null
  },
  {
