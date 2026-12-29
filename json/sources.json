@@ -20,6 +20,16 @@
   "hidden": null
  },
  {
+  "source": "Википедия на английском",
+  "kind": "Справочники и сайты",
+  "interest": "Правит кто угодно. Берём только таблицы со ссылками на статистику.",
+  "claims": 61,
+  "links": 21,
+  "last": "2026-12-29",
+  "sites": "en.wikipedia.org",
+  "hidden": null
+ },
+ {
   "source": "Александр Дугин",
   "kind": "Слова экспертов",
   "interest": "Прогноз для него часть философии. Сроки называет редко, а неудачу объясняет предателями рядом с правителем.",
@@ -27,16 +37,6 @@
   "links": 41,
   "last": "2026-11-05",
   "sites": "izborsk-club.ru t.me youtu.be",
-  "hidden": null
- },
- {
-  "source": "Википедия на английском",
-  "kind": "Справочники и сайты",
-  "interest": "Правит кто угодно. Берём только таблицы со ссылками на статистику.",
-  "claims": 55,
-  "links": 20,
-  "last": "2026-12-29",
-  "sites": "en.wikipedia.org",
   "hidden": null
  },
  {
@@ -167,6 +167,16 @@
   "links": 23,
   "last": "2026-12-27",
   "sites": "techcrunch.com youtu.be",
+  "hidden": null
+ },
+ {
+  "source": "Юваль Ной Харари",
+  "kind": "Слова экспертов",
+  "interest": "Историк и автор популярных книг. Об ИИ судит со стороны, сам его не создаёт. Тревожные темы помогают продавать его книги.",
+  "claims": 33,
+  "links": 20,
+  "last": "2026-12-23",
+  "sites": "youtu.be",
   "hidden": null
  },
  {
@@ -810,6 +820,16 @@
   "hidden": null
  },
  {
+  "source": "Current Affairs",
+  "kind": "СМИ",
+  "interest": "Левый журнал США, публикует резкую критику известных людей.",
+  "claims": 1,
+  "links": 1,
+  "last": "2022-07-06",
+  "sites": "currentaffairs.org",
+  "hidden": null
+ },
+ {
   "source": "Cyprus VIP Estates",
   "kind": "Справочники и сайты",
   "interest": "Продаёт жильё на Кипре тем, кто переезжает.",
@@ -867,6 +887,16 @@
   "links": 1,
   "last": null,
   "sites": "hurriyet.com.tr",
+  "hidden": null
+ },
+ {
+  "source": "JTA, Еврейское телеграфное агентство",
+  "kind": "СМИ",
+  "interest": "Американское агентство, пишет о жизни евреев в мире.",
+  "claims": 1,
+  "links": 1,
+  "last": "2019-07-26",
+  "sites": "jta.org",
   "hidden": null
  },
  {
@@ -1037,6 +1067,16 @@
   "links": 1,
   "last": "2026-11-06",
   "sites": "straitstimes.com",
+  "hidden": null
+ },
+ {
+  "source": "The Times of Israel",
+  "kind": "СМИ",
+  "interest": "Израильская интернет-газета, смотрит на события из Израиля.",
+  "claims": 1,
+  "links": 1,
+  "last": "2022-03-05",
+  "sites": "timesofisrael.com",
   "hidden": null
  },
  {

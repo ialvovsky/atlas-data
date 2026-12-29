@@ -228,6 +228,18 @@
   "url": "https://youtu.be/EbVI1ivnigI?t=120"
  },
  {
+  "question": "Что движет историей",
+  "left": "Деньги, интересы, география",
+  "right": "Бог и чужой замысел",
+  "expert": "Юваль Ной Харари",
+  "position": -1,
+  "summary": "Историю двигают выдумки, в которые люди верят вместе, например деньги",
+  "quote": "Money is the most successful story ever told",
+  "quote_ru": "деньги это самая успешная история из всех, что люди рассказывали",
+  "said": "2023-07-17",
+  "url": "https://youtu.be/Mde2q7GFCrw?t=1500"
+ },
+ {
   "question": "Близок ли конец света",
   "left": "Нет",
   "right": "Да, буквально",
@@ -370,6 +382,18 @@
   "quote_ru": null,
   "said": "2023-10-14",
   "url": "https://youtu.be/QHHWw1aUxKk?t=2400"
+ },
+ {
+  "question": "Близок ли конец света",
+  "left": "Нет",
+  "right": "Да, буквально",
+  "expert": "Юваль Ной Харари",
+  "position": 0,
+  "summary": "Исход не предрешён: всё зависит от решений людей",
+  "quote": "I can't predict which way it goes",
+  "quote_ru": "я не могу предсказать, куда всё повернёт",
+  "said": "2026-12-17",
+  "url": "https://youtu.be/uz2tUS_Vc9k?t=1140"
  },
  {
   "question": "Будет ли большая война с Ираном",
@@ -660,6 +684,18 @@
   "url": "https://youtu.be/N5JDzS9MQYI?t=2520"
  },
  {
+  "question": "Трамп",
+  "left": "Предатель, опасен",
+  "right": "Союзник",
+  "expert": "Юваль Ной Харари",
+  "position": -1,
+  "summary": "Считает, что Трамп пока только разрушил доверие в мире",
+  "quote": "destroyed trust",
+  "quote_ru": "разрушил доверие",
+  "said": "2026-10-17",
+  "url": "https://youtu.be/ECVqUU4uCY8?t=2520"
+ },
+ {
   "question": "Путин",
   "left": "Против",
   "right": "За",
@@ -778,6 +814,18 @@
   "quote_ru": "мы не хотим мира, где Китай и Россия могут построить",
   "said": "2026-06-17",
   "url": "https://youtu.be/x2VHFgyawPE?t=2280"
+ },
+ {
+  "question": "Путин",
+  "left": "Против",
+  "right": "За",
+  "expert": "Юваль Ной Харари",
+  "position": -1,
+  "summary": "Войну в Украине называет империализмом старого образца",
+  "quote": "This is imperialism of a kind we have not seen since 1945",
+  "quote_ru": "такого империализма мы не видели с 1945 года",
+  "said": "2026-11-16",
+  "url": "https://youtu.be/T6ID3AHavXg?t=960"
  },
  {
   "question": "Искусственный интеллект",
@@ -960,6 +1008,18 @@
   "url": "https://youtu.be/fubxRaI1Z8g?t=900"
  },
  {
+  "question": "Искусственный интеллект",
+  "left": "Угроза",
+  "right": "Польза",
+  "expert": "Юваль Ной Харари",
+  "position": -1,
+  "summary": "Боится, что ИИ возьмёт верх, если гонку не замедлить",
+  "quote": "In 10 years the AIS will take over. But this is not inevitable",
+  "quote_ru": "через 10 лет ИИ возьмёт верх. Но это не неизбежно",
+  "said": "2026-08-26",
+  "url": "https://youtu.be/FNZhxTtOL-I?t=120"
+ },
+ {
   "question": "Израиль",
   "left": "Против его политики",
   "right": "За",
@@ -1066,6 +1126,18 @@
   "quote_ru": "очень трудно горячо поддерживать Израиль и не поддерживать Нетаньяху",
   "said": "2026-10-26",
   "url": "https://theportal.wiki/wiki/Prakhar_Gupta_PGX_224_-_Eric_Weinstein_on_AI%2C_Anti-Immigration_%26_What_America_gets_Wrong_about_India_%28YouTube_Content%29"
+ },
+ {
+  "question": "Израиль",
+  "left": "Против его политики",
+  "right": "За",
+  "expert": "Юваль Ной Харари",
+  "position": -1,
+  "summary": "Против политики Нетаньяху, но за право Израиля жить в безопасности",
+  "quote": "he has been the worst enemy of Israeli nationalism",
+  "quote_ru": "он стал худшим врагом израильского национализма",
+  "said": "2026-05-26",
+  "url": "https://youtu.be/9NCxS__rtAo?t=420"
  },
  {
   "question": "Доллар и порядок, который держат США",
