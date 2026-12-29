@@ -8,9 +8,9 @@
 
 | Набор | Строк | О чём | Скачать |
 |---|---|---|---|
-| [Прогнозы](csv/forecasts.csv) | 124 | Вероятности событий 2027 года и до конца 2032 года: исходное число, наша оценка, условие проверки. | [CSV](csv/forecasts.csv), [JSON](json/forecasts.json) |
-| [Журнал прогнозов](csv/forecast_log.csv) | 3287 | Каждая оценка с датой. У строки есть отпечаток: сравните два выпуска, и увидите, если прогноз исправили задним числом. | [CSV](csv/forecast_log.csv), [JSON](json/forecast_log.json) |
-| [Изменения прогнозов](csv/forecast_changes.csv) | 515 | Каждый сдвиг числа: когда, с какого на какое, из-за чего и по какой версии метода посчитано. | [CSV](csv/forecast_changes.csv), [JSON](json/forecast_changes.json) |
+| [Прогнозы](csv/forecasts.csv) | 125 | Вероятности событий 2027 года и до конца 2032 года: исходное число, наша оценка, условие проверки. | [CSV](csv/forecasts.csv), [JSON](json/forecasts.json) |
+| [Журнал прогнозов](csv/forecast_log.csv) | 3412 | Каждая оценка с датой. У строки есть отпечаток: сравните два выпуска, и увидите, если прогноз исправили задним числом. | [CSV](csv/forecast_log.csv), [JSON](json/forecast_log.json) |
+| [Изменения прогнозов](csv/forecast_changes.csv) | 539 | Каждый сдвиг числа: когда, с какого на какое, из-за чего и по какой версии метода посчитано. | [CSV](csv/forecast_changes.csv), [JSON](json/forecast_changes.json) |
 | [Позиции экспертов](csv/expert_positions.csv) | 126 | Где эксперты расходятся: спор, место каждого на шкале, дословная цитата. | [CSV](csv/expert_positions.csv), [JSON](json/expert_positions.json) |
 | [Проверенные прогнозы экспертов](csv/expert_checked.csv) | 7 | Что эксперт предсказал и чем кончилось. Из этого считается, верить ли ему. | [CSV](csv/expert_checked.csv), [JSON](json/expert_checked.json) |
 | [Даты 2027 года](csv/dates_2027.csv) | 50 | Что и когда произойдёт: решения, законы, выборы. | [CSV](csv/dates_2027.csv), [JSON](json/dates_2027.json) |
@@ -19,7 +19,7 @@
 | [Акции США по годам и месяцам](csv/stocks_monthly.csv) | 625 | Реальный ряд цен акций, наш расчёт по данным Роберта Шиллера. | [CSV](csv/stocks_monthly.csv), [JSON](json/stocks_monthly.json) |
 | [Долг США](csv/us_debt.csv) | 373 | Государственный долг, все долги экономики и ставка по годам. Данные ФРС и МВФ. | [CSV](csv/us_debt.csv), [JSON](json/us_debt.json) |
 | [Источники](csv/sources.csv) | 145 | Все источники атласа: вид, чей интерес, сколько утверждений держится на каждом. | [CSV](csv/sources.csv), [JSON](json/sources.json) |
-| [Все ссылки на источники](csv/source_links.csv) | 1089 | Каждая ссылка атласа: источник, что она подтверждает, дата. | [CSV](csv/source_links.csv), [JSON](json/source_links.json) |
+| [Все ссылки на источники](csv/source_links.csv) | 1090 | Каждая ссылка атласа: источник, что она подтверждает, дата. | [CSV](csv/source_links.csv), [JSON](json/source_links.json) |
 
 Весь атлас одним документом A4: [atlas-report.pdf](https://github.com/ialvovsky/atlas-data/releases/latest/download/atlas-report.pdf), собирается заново с каждым выпуском.
 

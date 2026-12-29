@@ -32868,5 +32868,1255 @@
   "volume": null,
   "outcome": null,
   "hash": "a368d9836bf95686"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ua-ceasefire-jun",
+  "base": 0.165,
+  "estimate": 0.165,
+  "volume": 144260,
+  "outcome": null,
+  "hash": "03ec959cf62e916f"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ua-ceasefire-dec",
+  "base": 0.335,
+  "estimate": 0.335,
+  "volume": 390434,
+  "outcome": null,
+  "hash": "c11738a0da30bddb"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "putin-zelensky",
+  "base": 0.17,
+  "estimate": 0.17,
+  "volume": 22989,
+  "outcome": null,
+  "hash": "5981ce59337c9d61"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "zelensky-out-jun",
+  "base": 0.13,
+  "estimate": 0.13,
+  "volume": 170669,
+  "outcome": null,
+  "hash": "ac37289f2ac9139f"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-eu-strike",
+  "base": 0.405,
+  "estimate": 0.405,
+  "volume": 249461,
+  "outcome": null,
+  "hash": "5b115337138e2724"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-invade-other",
+  "base": 0.205,
+  "estimate": 0.205,
+  "volume": 374435,
+  "outcome": null,
+  "hash": "05ec3c3b56a8de8d"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "us-invade-iran",
+  "base": 0.205,
+  "estimate": 0.205,
+  "volume": 19665,
+  "outcome": null,
+  "hash": "9de49ddad2fc1bf0"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "il-ir-truce",
+  "base": 0.35,
+  "estimate": 0.35,
+  "volume": 22396,
+  "outcome": null,
+  "hash": "b68f7644255670e0"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "us-blockade-end-jun",
+  "base": 0.42,
+  "estimate": 0.42,
+  "volume": 42444,
+  "outcome": null,
+  "hash": "665a3f9877dc4f77"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "hormuz-deal",
+  "base": 0.45,
+  "estimate": 0.45,
+  "volume": 24012,
+  "outcome": null,
+  "hash": "2b1cd5d3eefba352"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "cn-tw-invade",
+  "base": 0.095,
+  "estimate": 0.095,
+  "volume": 4937165,
+  "outcome": null,
+  "hash": "edf9ccea67c80353"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "cn-tw-blockade",
+  "base": 0.135,
+  "estimate": 0.135,
+  "volume": 113342,
+  "outcome": null,
+  "hash": "8972f3aecfc62f73"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-mobilization",
+  "base": 0.25,
+  "estimate": 0.25,
+  "volume": null,
+  "outcome": null,
+  "hash": "9b266d1ba8cbbcfa"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-exit-ban",
+  "base": 0.0833,
+  "estimate": 0.0833,
+  "volume": null,
+  "outcome": null,
+  "hash": "a35f46e9b9325297"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "putin-out-jun",
+  "base": 0.065,
+  "estimate": 0.065,
+  "volume": 1191739,
+  "outcome": null,
+  "hash": "38cb489f5d617bb5"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "putin-end-2027",
+  "base": 0.9158,
+  "estimate": 0.9158,
+  "volume": null,
+  "outcome": null,
+  "hash": "61477b9d3580255b"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-rate-below-14",
+  "base": 0.6071,
+  "estimate": 0.6071,
+  "volume": null,
+  "outcome": null,
+  "hash": "629783faf331c335"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-cpi-above-55",
+  "base": 0.6071,
+  "estimate": 0.6071,
+  "volume": null,
+  "outcome": null,
+  "hash": "539c8862c2ac27d2"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-gdp-fall",
+  "base": 0.1607,
+  "estimate": 0.1607,
+  "volume": null,
+  "outcome": null,
+  "hash": "38efa7bd12fd069e"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "rub-below-75",
+  "base": 0.2444,
+  "estimate": 0.2444,
+  "volume": null,
+  "outcome": null,
+  "hash": "acf52d7ef63d321d"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "rub-75-100",
+  "base": 0.4657,
+  "estimate": 0.4657,
+  "volume": null,
+  "outcome": null,
+  "hash": "5c848649b7242e0a"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "rub-above-100",
+  "base": 0.2899,
+  "estimate": 0.2899,
+  "volume": null,
+  "outcome": null,
+  "hash": "e293e40802204bfd"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-births-fall",
+  "base": 0.9583,
+  "estimate": 0.9583,
+  "volume": null,
+  "outcome": null,
+  "hash": "d77d2c865871ed27"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "us-recession",
+  "base": 0.29,
+  "estimate": 0.29,
+  "volume": 78506,
+  "outcome": null,
+  "hash": "7519e188c3e367d5"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "spx-bear-mar",
+  "base": 0.18,
+  "estimate": 0.18,
+  "volume": 14233,
+  "outcome": null,
+  "hash": "bd6c4250e860eb08"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "spx-above-8200",
+  "base": 0.4239,
+  "estimate": 0.4239,
+  "volume": null,
+  "outcome": null,
+  "hash": "c2b7854ba623c886"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "us30y-6",
+  "base": 0.4577,
+  "estimate": 0.4577,
+  "volume": null,
+  "outcome": null,
+  "hash": "e16ceda9c43d5969"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "fed-jan-hike",
+  "base": 0.865,
+  "estimate": 0.865,
+  "volume": 8314318,
+  "outcome": null,
+  "hash": "d45a97f45bafb0ee"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "fed-no-cuts",
+  "base": 0.445,
+  "estimate": 0.445,
+  "volume": 160216,
+  "outcome": null,
+  "hash": "a25c203b3482a463"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "trump-removed",
+  "base": 0.196,
+  "estimate": 0.196,
+  "volume": 209142,
+  "outcome": null,
+  "hash": "ba5ba86856ed42e5"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "btc-100k",
+  "base": 0.245,
+  "estimate": 0.245,
+  "volume": 41084,
+  "outcome": null,
+  "hash": "f3850358e75c1157"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "gold-above-4500",
+  "base": 0.1782,
+  "estimate": 0.1782,
+  "volume": null,
+  "outcome": null,
+  "hash": "e97316c83f2f1963"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "gold-below-3000",
+  "base": 0.2165,
+  "estimate": 0.2165,
+  "volume": null,
+  "outcome": null,
+  "hash": "7714a573ed591d4f"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "brent-below-60",
+  "base": 0.2808,
+  "estimate": 0.2808,
+  "volume": null,
+  "outcome": null,
+  "hash": "f4f95339e413b06c"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "oil-ath",
+  "base": 0.19,
+  "estimate": 0.19,
+  "volume": 44496,
+  "outcome": null,
+  "hash": "512740113035379e"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "oracle-downgrade",
+  "base": 0.695,
+  "estimate": 0.695,
+  "volume": 106662,
+  "outcome": null,
+  "hash": "919771273a2cf3f8"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "fr-lepen",
+  "base": 0.4895,
+  "estimate": 0.4895,
+  "volume": 8748098,
+  "outcome": null,
+  "hash": "967ac1d2b94d0f35"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "fr-lisnard",
+  "base": 0.2985,
+  "estimate": 0.2985,
+  "volume": 13209660,
+  "outcome": null,
+  "hash": "bb5f4c974ee01655"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "fr-melenchon",
+  "base": 0.085,
+  "estimate": 0.085,
+  "volume": 6559919,
+  "outcome": null,
+  "hash": "fdf2a1c3591072f2"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "fr-other",
+  "base": 0.127,
+  "estimate": 0.127,
+  "volume": null,
+  "outcome": null,
+  "hash": "fca1fc26197d930d"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "merz-out",
+  "base": 0.25,
+  "estimate": 0.25,
+  "volume": 32200,
+  "outcome": null,
+  "hash": "175029815da3e906"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "m8-quake",
+  "base": 0.5449,
+  "estimate": 0.5449,
+  "volume": null,
+  "outcome": null,
+  "hash": "300b26fea7d21fd3"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "hottest-year",
+  "base": 0.7,
+  "estimate": 0.7,
+  "volume": null,
+  "outcome": null,
+  "hash": "d9d5f76154ec4c37"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "messiah-return",
+  "base": 0.035,
+  "estimate": 0.035,
+  "volume": 12236,
+  "outcome": null,
+  "hash": "2348ec7901c3b081"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "pheic",
+  "base": 0.4048,
+  "estimate": 0.4048,
+  "volume": null,
+  "outcome": null,
+  "hash": "1851ae09d73cc7dd"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "blackout-30m",
+  "base": 0.4524,
+  "estimate": 0.4524,
+  "volume": null,
+  "outcome": null,
+  "hash": "1a5f384605f0d2c9"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ai-agi-openai",
+  "base": 0.415,
+  "estimate": 0.415,
+  "volume": 11701,
+  "outcome": null,
+  "hash": "54a0b3e6169ca4a3"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ai-openai-ipo-jun",
+  "base": 0.545,
+  "estimate": 0.545,
+  "volume": 107567,
+  "outcome": null,
+  "hash": "70316fc93500fafc"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ai-us-law",
+  "base": 0.66,
+  "estimate": 0.66,
+  "volume": 4933,
+  "outcome": null,
+  "hash": "f40144b057b69a27"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ai-us-cn-deal",
+  "base": 0.315,
+  "estimate": 0.315,
+  "volume": 17931,
+  "outcome": null,
+  "hash": "3dbf29af53e5774d"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ai-nvidia-4t",
+  "base": 0.55,
+  "estimate": 0.55,
+  "volume": 9695,
+  "outcome": null,
+  "hash": "43e593ba6b168274"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "us-unemployment-5",
+  "base": 0.2089,
+  "estimate": 0.2089,
+  "volume": null,
+  "outcome": null,
+  "hash": "a65f6e261ccb5214"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "tech-layoffs-250k",
+  "base": 0.5165,
+  "estimate": 0.5165,
+  "volume": null,
+  "outcome": null,
+  "hash": "2730fc883ffa7242"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-unemployment-up",
+  "base": 0.2407,
+  "estimate": 0.2407,
+  "volume": null,
+  "outcome": null,
+  "hash": "b1912edb1e65bafc"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "cy-schengen",
+  "base": 0.54,
+  "estimate": 0.54,
+  "volume": 3232,
+  "outcome": null,
+  "hash": "74cd5ef90f468b63"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "cy-talks",
+  "base": 0.1875,
+  "estimate": 0.1875,
+  "volume": null,
+  "outcome": null,
+  "hash": "f74645585ee92a48"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "trnc-pm-out",
+  "base": 0.3605,
+  "estimate": 0.3605,
+  "volume": null,
+  "outcome": null,
+  "hash": "4b19bbc8b78e3f97"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "rs-visa-ru",
+  "base": 0.0833,
+  "estimate": 0.0833,
+  "volume": null,
+  "outcome": null,
+  "hash": "d98ada00bbc298ad"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "cn-visa-free-2028",
+  "base": 0.75,
+  "estimate": 0.75,
+  "volume": null,
+  "outcome": null,
+  "hash": "a723851535f29fc5"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "eu-tourist-ban",
+  "base": 0.0833,
+  "estimate": 0.0833,
+  "volume": null,
+  "outcome": null,
+  "hash": "85af3d5068b052f3"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "eu-deposit-lift",
+  "base": 0.0833,
+  "estimate": 0.0833,
+  "volume": null,
+  "outcome": null,
+  "hash": "39bf3cf529891869"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ua-ceasefire-32",
+  "base": 0.82,
+  "estimate": 0.82,
+  "volume": null,
+  "outcome": null,
+  "hash": "17e08cd0f11cecfb"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ua-war-2030",
+  "base": 0.1895,
+  "estimate": 0.1895,
+  "volume": null,
+  "outcome": null,
+  "hash": "55e02536c9ea38f5"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "putin-zelensky-32",
+  "base": 0.5531,
+  "estimate": 0.5531,
+  "volume": null,
+  "outcome": null,
+  "hash": "c090d3491760c0cf"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-eu-strike-32",
+  "base": 0.8836,
+  "estimate": 0.8836,
+  "volume": null,
+  "outcome": null,
+  "hash": "3483ba0fc11911ba"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-invade-other-32",
+  "base": 0.6271,
+  "estimate": 0.6271,
+  "volume": null,
+  "outcome": null,
+  "hash": "714a3f79e2d62fe9"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "nato-invade-2030",
+  "base": 0.2298,
+  "estimate": 0.2298,
+  "volume": null,
+  "outcome": null,
+  "hash": "0f848dbc8eacc2d5"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "us-ru-war-2030",
+  "base": 0.1176,
+  "estimate": 0.1176,
+  "volume": null,
+  "outcome": null,
+  "hash": "1db304d770117f8f"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "us-invade-iran-32",
+  "base": 0.6271,
+  "estimate": 0.6271,
+  "volume": null,
+  "outcome": null,
+  "hash": "97d2719e0fd7afcc"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ir-nuke-2030",
+  "base": 0.2896,
+  "estimate": 0.2896,
+  "volume": null,
+  "outcome": null,
+  "hash": "6c2f4e9798a47a3c"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "nuke-state-2030",
+  "base": 0.3731,
+  "estimate": 0.3731,
+  "volume": null,
+  "outcome": null,
+  "hash": "69fe142f7c7931d4"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "nuke-use-32",
+  "base": 0.035,
+  "estimate": 0.035,
+  "volume": null,
+  "outcome": null,
+  "hash": "97e16b656cb8eda8"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "cn-tw-invade-32",
+  "base": 0.3534,
+  "estimate": 0.3534,
+  "volume": null,
+  "outcome": null,
+  "hash": "3ce9563fefd8e9be"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "cn-tw-blockade-32",
+  "base": 0.4674,
+  "estimate": 0.4674,
+  "volume": null,
+  "outcome": null,
+  "hash": "98098c5af9d25dc6"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "nato-exit-32",
+  "base": 0.0367,
+  "estimate": 0.0367,
+  "volume": null,
+  "outcome": null,
+  "hash": "20d0bc702169d26b"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-mobilization-32",
+  "base": 0.4874,
+  "estimate": 0.4874,
+  "volume": null,
+  "outcome": null,
+  "hash": "1dd5e27a5e44e345"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-exit-ban-32",
+  "base": 0.1891,
+  "estimate": 0.1891,
+  "volume": null,
+  "outcome": null,
+  "hash": "cb7f5cb8d6dd651d"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "eu-tourist-ban-32",
+  "base": 0.1891,
+  "estimate": 0.1891,
+  "volume": null,
+  "outcome": null,
+  "hash": "f523b567050d333e"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "rs-visa-ru-32",
+  "base": 0.1891,
+  "estimate": 0.1891,
+  "volume": null,
+  "outcome": null,
+  "hash": "a75e4e7008682018"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "putin-end-2028",
+  "base": 0.8882,
+  "estimate": 0.8882,
+  "volume": null,
+  "outcome": null,
+  "hash": "18d8b11e6f515f14"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "xi-end-2030",
+  "base": 0.6036,
+  "estimate": 0.6036,
+  "volume": null,
+  "outcome": null,
+  "hash": "fdf669333485a5c2"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ir-regime-2030",
+  "base": 0.2582,
+  "estimate": 0.2582,
+  "volume": null,
+  "outcome": null,
+  "hash": "ddfba22db9f0f7e4"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "us-dem-2028",
+  "base": 0.655,
+  "estimate": 0.655,
+  "volume": 1751144,
+  "outcome": null,
+  "hash": "242773a44b1441ec"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "trump-impeach-2028",
+  "base": 0.69,
+  "estimate": 0.69,
+  "volume": 172838,
+  "outcome": null,
+  "hash": "c4c7a5e1e28bf9a6"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "us-civil-war-2030",
+  "base": 0.0534,
+  "estimate": 0.0534,
+  "volume": null,
+  "outcome": null,
+  "hash": "3fcd6521a262dcd5"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "modi-out-2030",
+  "base": 0.7754,
+  "estimate": 0.7754,
+  "volume": null,
+  "outcome": null,
+  "hash": "57df66ffc0a83672"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "afd-gov-2030",
+  "base": 0.2316,
+  "estimate": 0.2316,
+  "volume": null,
+  "outcome": null,
+  "hash": "0949aaae18d0ee79"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ua-eu-2032",
+  "base": 0.4257,
+  "estimate": 0.4257,
+  "volume": null,
+  "outcome": null,
+  "hash": "e182fa840072fde8"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ua-nato-2030",
+  "base": 0.1771,
+  "estimate": 0.1771,
+  "volume": null,
+  "outcome": null,
+  "hash": "0d6f2455647dc305"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "eu-exit-32",
+  "base": 0.223,
+  "estimate": 0.223,
+  "volume": null,
+  "outcome": null,
+  "hash": "676cd6ea8cd8f213"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "eu-new-member-32",
+  "base": 0.5468,
+  "estimate": 0.5468,
+  "volume": null,
+  "outcome": null,
+  "hash": "fc26ab554ecd8f1f"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-gdp-fall-32",
+  "base": 0.6176,
+  "estimate": 0.6176,
+  "volume": null,
+  "outcome": null,
+  "hash": "a8df458d5d73c977"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-cpi-10-32",
+  "base": 0.7656,
+  "estimate": 0.7656,
+  "volume": null,
+  "outcome": null,
+  "hash": "7b60023316f7d86c"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-rate-20-32",
+  "base": 0.6111,
+  "estimate": 0.6111,
+  "volume": null,
+  "outcome": null,
+  "hash": "83d88b98767e847d"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "rub-jump-32",
+  "base": 0.6047,
+  "estimate": 0.6047,
+  "volume": null,
+  "outcome": null,
+  "hash": "450ec6853499ed81"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-vat-32",
+  "base": 0.4632,
+  "estimate": 0.4632,
+  "volume": null,
+  "outcome": null,
+  "hash": "32362c9baff5bb62"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-ndfl-32",
+  "base": 0.4248,
+  "estimate": 0.4248,
+  "volume": null,
+  "outcome": null,
+  "hash": "c34bf8d95ba8cbcd"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-pension-age-32",
+  "base": 0.2779,
+  "estimate": 0.2779,
+  "volume": null,
+  "outcome": null,
+  "hash": "7fc3bad2b1f56d00"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "us-recession-32",
+  "base": 0.742,
+  "estimate": 0.742,
+  "volume": null,
+  "outcome": null,
+  "hash": "0b758776c4b4eb2e"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "crash-32",
+  "base": 0.519,
+  "estimate": 0.519,
+  "volume": null,
+  "outcome": null,
+  "hash": "50d5429f5d66c4f3"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "world-gdp-fall-32",
+  "base": 0.2001,
+  "estimate": 0.2001,
+  "volume": null,
+  "outcome": null,
+  "hash": "1d5ae27be573a078"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "de-gdp-fall-32",
+  "base": 0.592,
+  "estimate": 0.592,
+  "volume": null,
+  "outcome": null,
+  "hash": "9bf30c3df7bf4171"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "cn-gdp-3-32",
+  "base": 0.2125,
+  "estimate": 0.2125,
+  "volume": null,
+  "outcome": null,
+  "hash": "8698f84647a2a944"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "euro-new-32",
+  "base": 0.904,
+  "estimate": 0.904,
+  "volume": null,
+  "outcome": null,
+  "hash": "003153d79c3e6ec2"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "euro-exit-32",
+  "base": 0.0947,
+  "estimate": 0.0947,
+  "volume": null,
+  "outcome": null,
+  "hash": "e012a095133485f1"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "btc-1m-2030",
+  "base": 0.0525,
+  "estimate": 0.0525,
+  "volume": null,
+  "outcome": null,
+  "hash": "7d068bd61bd1b062"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "nvidia-10t-2030",
+  "base": 0.4194,
+  "estimate": 0.4194,
+  "volume": null,
+  "outcome": null,
+  "hash": "95abbbf3c521cc8e"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ai-agi-2030",
+  "base": 0.5672,
+  "estimate": 0.5672,
+  "volume": null,
+  "outcome": null,
+  "hash": "124eddcbd0b91317"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ai-agi-2032",
+  "base": 0.6901,
+  "estimate": 0.6901,
+  "volume": null,
+  "outcome": null,
+  "hash": "06ee28a4a0dc4e08"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ai-openai-bankrupt-2029",
+  "base": 0.195,
+  "estimate": 0.195,
+  "volume": 138268,
+  "outcome": null,
+  "hash": "08ca26477146c341"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ai-coreweave-bankrupt-2029",
+  "base": 0.33,
+  "estimate": 0.33,
+  "volume": 167719,
+  "outcome": null,
+  "hash": "fb68da27cee55528"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ai-humanoid-1m-2030",
+  "base": 0.6017,
+  "estimate": 0.6017,
+  "volume": null,
+  "outcome": null,
+  "hash": "5bf5eac8ee94ede7"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "us-unemployment-8-32",
+  "base": 0.373,
+  "estimate": 0.373,
+  "volume": null,
+  "outcome": null,
+  "hash": "018bbc3025720ddd"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "us-unemployment-ai-2030",
+  "base": 0.2782,
+  "estimate": 0.2782,
+  "volume": null,
+  "outcome": null,
+  "hash": "85f97229c0d57f55"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-unemployment-4-32",
+  "base": 0.1541,
+  "estimate": 0.1541,
+  "volume": null,
+  "outcome": null,
+  "hash": "7b82050ad6773df5"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "basic-income-2030",
+  "base": 0.3461,
+  "estimate": 0.3461,
+  "volume": null,
+  "outcome": null,
+  "hash": "eccde49b437e007d"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "ru-births-up-32",
+  "base": 0.1924,
+  "estimate": 0.1924,
+  "volume": null,
+  "outcome": null,
+  "hash": "6468b08ad5ee116c"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "m9-quake-32",
+  "base": 0.3461,
+  "estimate": 0.3461,
+  "volume": null,
+  "outcome": null,
+  "hash": "a2c046f61b0f2a09"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "pheic-32",
+  "base": 0.9339,
+  "estimate": 0.9339,
+  "volume": null,
+  "outcome": null,
+  "hash": "50f555247af02071"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "pandemic-20m-2032",
+  "base": 0.1864,
+  "estimate": 0.1864,
+  "volume": null,
+  "outcome": null,
+  "hash": "84bc19dd596cdd1c"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "blackout-30m-32",
+  "base": 0.9566,
+  "estimate": 0.9566,
+  "volume": null,
+  "outcome": null,
+  "hash": "4c1be2c7ce64aa0a"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "cy-schengen-32",
+  "base": 0.9551,
+  "estimate": 0.9551,
+  "volume": null,
+  "outcome": null,
+  "hash": "3b12e7a0eae12bc8"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "cy-talks-32",
+  "base": 0.6745,
+  "estimate": 0.6745,
+  "volume": null,
+  "outcome": null,
+  "hash": "c0c6a16fd18e07e3"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "cy-unite-32",
+  "base": 0.0529,
+  "estimate": 0.0529,
+  "volume": null,
+  "outcome": null,
+  "hash": "d59c91e5a7f2b294"
+ },
+ {
+  "at": "2026-12-29T12:32:45+00:00",
+  "kind": "forecast",
+  "id": "trnc-recognised-32",
+  "base": 0.0629,
+  "estimate": 0.0629,
+  "volume": null,
+  "outcome": null,
+  "hash": "ac18812d0eed0d78"
  }
 ]
