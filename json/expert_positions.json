@@ -192,6 +192,18 @@
   "url": "https://youtu.be/aY2o2S2OVus?t=60"
  },
  {
+  "question": "Что движет историей",
+  "left": "Деньги, интересы, география",
+  "right": "Бог и чужой замысел",
+  "expert": "Илон Маск",
+  "position": -1,
+  "summary": "Видит циклы: цивилизации поднимаются и падают",
+  "quote": "there's cycles of civilization",
+  "quote_ru": "у цивилизаций есть циклы",
+  "said": "2026-12-01",
+  "url": "https://youtu.be/-c2zvob2TN0?t=2640"
+ },
+ {
   "question": "Близок ли конец света",
   "left": "Нет",
   "right": "Да, буквально",
@@ -298,6 +310,18 @@
   "quote_ru": "к этому всем нам надо относиться предельно серьёзно",
   "said": "2026-10-06",
   "url": "https://youtu.be/05pEkW9WUxc?t=1020"
+ },
+ {
+  "question": "Близок ли конец света",
+  "left": "Нет",
+  "right": "Да, буквально",
+  "expert": "Илон Маск",
+  "position": 0,
+  "summary": "Риск от ИИ признаёт, но ждёт изобилия",
+  "quote": "at least some percentage chance of it being an existential threat",
+  "quote_ru": "хотя бы несколько процентов на то, что это угроза самому нашему существованию",
+  "said": "2026-10-20",
+  "url": "https://youtu.be/AQnwQHMnCrE?t=60"
  },
  {
   "question": "Будет ли большая война с Ираном",
@@ -564,6 +588,18 @@
   "url": "https://youtu.be/yTu0ak4GoyM?t=780"
  },
  {
+  "question": "Трамп",
+  "left": "Предатель, опасен",
+  "right": "Союзник",
+  "expert": "Илон Маск",
+  "position": 1,
+  "summary": "Помог избрать, ссорился, снова хвалит",
+  "quote": "a vastly better than the alternative",
+  "quote_ru": "намного лучше, чем другой вариант",
+  "said": "2026-07-29",
+  "url": "https://youtu.be/XuoqKYxDHVc?t=3600"
+ },
+ {
   "question": "Путин",
   "left": "Против",
   "right": "За",
@@ -658,6 +694,18 @@
   "quote_ru": "я очень не хочу, чтобы Владимир Путин узнал вкус победы",
   "said": "2024-03-07",
   "url": "https://theportal.wiki/wiki/%E2%80%9CWe_Don%27t_Know_How_Long_We_Have_Left%E2%80%9D_Eric_Weinstein_On_Nuclear_Threat_To_Humanity_%28YouTube_Content%29"
+ },
+ {
+  "question": "Путин",
+  "left": "Против",
+  "right": "За",
+  "expert": "Илон Маск",
+  "position": 0,
+  "summary": "Советует Украине уступить, но себя сторонником России не считает",
+  "quote": "This is not me being pro-Russia",
+  "quote_ru": "дело не в том, что я за Россию",
+  "said": "2026-07-29",
+  "url": "https://youtu.be/XuoqKYxDHVc?t=3120"
  },
  {
   "question": "Искусственный интеллект",
@@ -802,6 +850,18 @@
   "quote_ru": "я не хочу останавливать прогресс. Я хочу это лекарство от рака",
   "said": "2026-10-06",
   "url": "https://youtu.be/iKFqJOSWHTE?t=1920"
+ },
+ {
+  "question": "Искусственный интеллект",
+  "left": "Угроза",
+  "right": "Польза",
+  "expert": "Илон Маск",
+  "position": 1,
+  "summary": "Сам его строит, риск признаёт",
+  "quote": "The most likely outcome is an age of amazing abundance",
+  "quote_ru": "самый вероятный исход: эпоха поразительного изобилия",
+  "said": "2026-07-29",
+  "url": "https://youtu.be/XuoqKYxDHVc?t=60"
  },
  {
   "question": "Израиль",
@@ -1042,6 +1102,18 @@
   "quote_ru": null,
   "said": "2026-11-24",
   "url": "https://t.me/delyagin/41648"
+ },
+ {
+  "question": "Доллар и порядок, который держат США",
+  "left": "Устоит",
+  "right": "Рухнет",
+  "expert": "Илон Маск",
+  "position": 0,
+  "summary": "Госдолг погубит страну, если не помогут ИИ и роботы",
+  "quote": "the only way we're going to solve the national debt is with AI and robots",
+  "quote_ru": "справиться с госдолгом мы сможем только с помощью ИИ и роботов",
+  "said": "2026-10-20",
+  "url": "https://youtu.be/AQnwQHMnCrE?t=840"
  },
  {
   "question": "Лондон как скрытый противник",
