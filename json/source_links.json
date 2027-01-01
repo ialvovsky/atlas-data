@@ -2352,6 +2352,214 @@
   "url": "https://youtu.be/_blj8zKdKgA?t=0"
  },
  {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Экономика России за 2027 год сократится: исходное число",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RU"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Безработица в России за год вырастет: исходное число",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=RU"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Мировая экономика сократится хотя бы за один год до конца 2032-го: исходное число",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Экономика Германии сократится хотя бы за один год до конца 2032-го: исходное число",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=DE"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Экономика Китая вырастет меньше чем на 3% хотя бы за один год до конца 2032-го: исходное число",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CN"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Безработица в России за год дойдёт до 4% до конца 2032-го: исходное число",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Продолжительность жизни",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Убийства",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Экономика на одного жителя",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Живут на 8,3 доллара в день и меньше",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/SI.POV.UMIC"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Неравенство доходов",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/SI.POV.GINI"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Рост экономики",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Смертность младенцев",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/SP.DYN.IMRT.IN"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Врачи",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/SH.MED.PHYS.ZS"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Платят за лечение сами",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/SH.XPD.OOPC.CH.ZS"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Грязь в воздухе",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Гибель на дорогах",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/SH.STA.TRAF.P5"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Политическая устойчивость",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/GOV_WGI_PV_SC"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Законы работают",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/GOV_WGI_RL_SC"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Защита от коррупции",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/GOV_WGI_CC_SC"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Свобода слова и выборов",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/GOV_WGI_VA_SC"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Домашний интернет",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/IT.NET.BBND.P2"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Размер переводов от тех, кто работает за границей, по отношению ко всей экономике",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Электричества теряется по дороге от станции до дома",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/EG.ELC.LOSS.ZS"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Военные расходы по отношению ко всей экономике. В Кыргызстане, на втором месте из пяти, 2,9%",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS"
+ },
+ {
+  "source": "Всемирный банк, открытые данные",
+  "kind": "Статистика",
+  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "claim": "Настолько за год изменилось число жителей",
+  "date": null,
+  "url": "https://data.worldbank.org/indicator/SP.POP.GROW"
+ },
+ {
   "source": "Михаил Хазин",
   "kind": "Слова экспертов",
   "interest": "По нашей оценке, говорит с позиции промышленников, которые спорят с Центробанком о деньгах; сам он об этом не заявляет. События обычно наступают позже, чем он обещал, и он это признаёт.",
@@ -2886,6 +3094,14 @@
   "claim": "На Северном Кипре сменится премьер-министр: исходное число",
   "date": null,
   "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Northern_Cyprus"
+ },
+ {
+  "source": "Википедия на английском",
+  "kind": "Справочники и сайты",
+  "interest": "Правит кто угодно. Берём только таблицы со ссылками на статистику.",
+  "claim": "Жапаров победит на выборах президента Кыргызстана: исходное число",
+  "date": null,
+  "url": "https://en.wikipedia.org/wiki/President_of_Kyrgyzstan"
  },
  {
   "source": "Википедия на английском",
@@ -6696,6 +6912,110 @@
   "url": "https://finance.yahoo.com/technology/ai/articles/big-short-michael-burry-getting-082909137.html"
  },
  {
+  "source": "Евростат",
+  "kind": "Статистика",
+  "interest": "Статистика Евросоюза. Данные присылают сами страны.",
+  "claim": "Рост цен за год",
+  "date": null,
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
+ },
+ {
+  "source": "Евростат",
+  "kind": "Статистика",
+  "interest": "Статистика Евросоюза. Данные присылают сами страны.",
+  "claim": "Минимальная зарплата",
+  "date": null,
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur/default/table"
+ },
+ {
+  "source": "Евростат",
+  "kind": "Статистика",
+  "interest": "Статистика Евросоюза. Данные присылают сами страны.",
+  "claim": "Неравенство доходов",
+  "date": null,
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_di12/default/table"
+ },
+ {
+  "source": "Евростат",
+  "kind": "Статистика",
+  "interest": "Статистика Евросоюза. Данные присылают сами страны.",
+  "claim": "Безработица",
+  "date": null,
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfu3rt/default/table"
+ },
+ {
+  "source": "Евростат",
+  "kind": "Статистика",
+  "interest": "Статистика Евросоюза. Данные присылают сами страны.",
+  "claim": "Рост экономики",
+  "date": null,
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table"
+ },
+ {
+  "source": "Евростат",
+  "kind": "Статистика",
+  "interest": "Статистика Евросоюза. Данные присылают сами страны.",
+  "claim": "Продолжительность жизни",
+  "date": null,
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_r_mlifexp/default/table"
+ },
+ {
+  "source": "Евростат",
+  "kind": "Статистика",
+  "interest": "Статистика Евросоюза. Данные присылают сами страны.",
+  "claim": "Убийства",
+  "date": null,
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/crim_off_cat/default/table"
+ },
+ {
+  "source": "Евростат",
+  "kind": "Статистика",
+  "interest": "Статистика Евросоюза. Данные присылают сами страны.",
+  "claim": "Электричество дома",
+  "date": null,
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_204/default/table"
+ },
+ {
+  "source": "Евростат",
+  "kind": "Статистика",
+  "interest": "Статистика Евросоюза. Данные присылают сами страны.",
+  "claim": "Граждане России среди жителей Турции",
+  "date": null,
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table"
+ },
+ {
+  "source": "Евростат",
+  "kind": "Статистика",
+  "interest": "Статистика Евросоюза. Данные присылают сами страны.",
+  "claim": "Живут в съёмном жилье",
+  "date": null,
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho02/default/table"
+ },
+ {
+  "source": "Евростат",
+  "kind": "Статистика",
+  "interest": "Статистика Евросоюза. Данные присылают сами страны.",
+  "claim": "Отдают за жильё больше 40% дохода",
+  "date": null,
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvho07a/default/table"
+ },
+ {
+  "source": "Евростат",
+  "kind": "Статистика",
+  "interest": "Статистика Евросоюза. Данные присылают сами страны.",
+  "claim": "Живут на доход ниже 60% от срединного, так в Евросоюзе считают бедность",
+  "date": null,
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_li02/default/table"
+ },
+ {
+  "source": "Евростат",
+  "kind": "Статистика",
+  "interest": "Статистика Евросоюза. Данные присылают сами страны.",
+  "claim": "Настолько за год подорожало жильё",
+  "date": null,
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_q/default/table"
+ },
+ {
   "source": "Коммерсантъ",
   "kind": "СМИ",
   "interest": "Деловая газета Алишера Усманова.",
@@ -6872,68 +7192,20 @@
   "url": "https://ru.wikipedia.org/wiki/(99942)_Апофис"
  },
  {
-  "source": "Всемирный банк, открытые данные",
+  "source": "Статкомитет Северного Кипра",
   "kind": "Статистика",
-  "interest": "Получает цифры от самих государств и наследует их ошибки.",
-  "claim": "Экономика России за 2027 год сократится: исходное число",
+  "interest": "Подчиняется правительству. Последняя перепись была в 2011 году, население с тех пор считают по расчёту.",
+  "claim": "Рост цен за год",
   "date": null,
-  "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=RU"
+  "url": "https://stat.gov.ct.tr/"
  },
  {
-  "source": "Всемирный банк, открытые данные",
+  "source": "Статкомитет Северного Кипра",
   "kind": "Статистика",
-  "interest": "Получает цифры от самих государств и наследует их ошибки.",
-  "claim": "Безработица в России за год вырастет: исходное число",
-  "date": null,
-  "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=RU"
- },
- {
-  "source": "Всемирный банк, открытые данные",
-  "kind": "Статистика",
-  "interest": "Получает цифры от самих государств и наследует их ошибки.",
-  "claim": "Мировая экономика сократится хотя бы за один год до конца 2032-го: исходное число",
-  "date": null,
-  "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=1W"
- },
- {
-  "source": "Всемирный банк, открытые данные",
-  "kind": "Статистика",
-  "interest": "Получает цифры от самих государств и наследует их ошибки.",
-  "claim": "Экономика Германии сократится хотя бы за один год до конца 2032-го: исходное число",
-  "date": null,
-  "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=DE"
- },
- {
-  "source": "Всемирный банк, открытые данные",
-  "kind": "Статистика",
-  "interest": "Получает цифры от самих государств и наследует их ошибки.",
-  "claim": "Экономика Китая вырастет меньше чем на 3% хотя бы за один год до конца 2032-го: исходное число",
-  "date": null,
-  "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CN"
- },
- {
-  "source": "Всемирный банк, открытые данные",
-  "kind": "Статистика",
-  "interest": "Получает цифры от самих государств и наследует их ошибки.",
-  "claim": "Безработица в России за год дойдёт до 4% до конца 2032-го: исходное число",
-  "date": null,
-  "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS"
- },
- {
-  "source": "Всемирный банк, открытые данные",
-  "kind": "Статистика",
-  "interest": "Получает цифры от самих государств и наследует их ошибки.",
+  "interest": "Подчиняется правительству. Последняя перепись была в 2011 году, население с тех пор считают по расчёту.",
   "claim": "Продолжительность жизни",
   "date": null,
-  "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
- },
- {
-  "source": "Всемирный банк, открытые данные",
-  "kind": "Статистика",
-  "interest": "Получает цифры от самих государств и наследует их ошибки.",
-  "claim": "Убийства",
-  "date": null,
-  "url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5"
+  "url": "https://stat.gov.ct.tr/Portals/39/ISTATIISTIK_YILLIK_2024_1.pdf"
  },
  {
   "source": "Амик",
@@ -7240,6 +7512,54 @@
   "url": "https://cyprus-mail.com/2026/12/05/cyprus-and-schengen-where-things-stand-and-what-happens-next"
  },
  {
+  "source": "PwC, налоги по странам",
+  "kind": "Справочники и сайты",
+  "interest": "Продаёт налоговые консультации.",
+  "claim": "Налог на прибыль компаний",
+  "date": null,
+  "url": "https://taxsummaries.pwc.com/quick-charts/corporate-income-tax-cit-rates"
+ },
+ {
+  "source": "PwC, налоги по странам",
+  "kind": "Справочники и сайты",
+  "interest": "Продаёт налоговые консультации.",
+  "claim": "Самая высокая ставка налога с зарплаты",
+  "date": null,
+  "url": "https://taxsummaries.pwc.com/quick-charts/personal-income-tax-pit-rates"
+ },
+ {
+  "source": "Банк международных расчётов",
+  "kind": "Статистика",
+  "interest": "Принадлежит центральным банкам, данные получает от них.",
+  "claim": "Рост цен за год",
+  "date": null,
+  "url": "https://data.bis.org"
+ },
+ {
+  "source": "Нацстатком Кыргызстана",
+  "kind": "Статистика",
+  "interest": "Подчиняется правительству.",
+  "claim": "Рост цен за год",
+  "date": null,
+  "url": "https://stat.gov.kg/ru/statistics/download/operational/335/"
+ },
+ {
+  "source": "Нацстатком Кыргызстана",
+  "kind": "Статистика",
+  "interest": "Подчиняется правительству.",
+  "claim": "Средняя зарплата",
+  "date": null,
+  "url": "https://stat.gov.kg/ru/statistics/download/operational/303/"
+ },
+ {
+  "source": "Нацстатком Кыргызстана",
+  "kind": "Статистика",
+  "interest": "Подчиняется правительству.",
+  "claim": "Живут за национальной чертой бедности",
+  "date": null,
+  "url": "https://stat.gov.kg/ru/statistics/uroven-zhizni-naseleniya/"
+ },
+ {
   "source": "Президент России, официальный сайт",
   "kind": "Документы",
   "interest": "Сторона событий: первоисточник заявлений, а не доказательство.",
@@ -7262,6 +7582,54 @@
   "claim": "Американские акции упадут на четверть до конца 2032 года: исходное число",
   "date": null,
   "url": "https://shillerdata.com/"
+ },
+ {
+  "source": "Росстат",
+  "kind": "Статистика",
+  "interest": "Подчиняется правительству, часть рядов о населении перестал публиковать.",
+  "claim": "В России хотя бы за один год родится больше детей, чем годом раньше, до конца 2032-го: исходное число",
+  "date": null,
+  "url": "https://rosstat.gov.ru/folder/12781"
+ },
+ {
+  "source": "Росстат",
+  "kind": "Статистика",
+  "interest": "Подчиняется правительству, часть рядов о населении перестал публиковать.",
+  "claim": "Средняя зарплата",
+  "date": null,
+  "url": "https://rosstat.gov.ru/labor_market_employment_salaries"
+ },
+ {
+  "source": "Росстат",
+  "kind": "Статистика",
+  "interest": "Подчиняется правительству, часть рядов о населении перестал публиковать.",
+  "claim": "Рост экономики",
+  "date": null,
+  "url": "https://rosstat.gov.ru/statistics/accounts"
+ },
+ {
+  "source": "Статслужба Кипра",
+  "kind": "Статистика",
+  "interest": "Ведомство правительства, работает по правилам Евростата. Север острова не охватывает.",
+  "claim": "Рост цен за год",
+  "date": null,
+  "url": "https://cystatdb.cystat.gov.cy/"
+ },
+ {
+  "source": "EADaily",
+  "kind": "СМИ",
+  "interest": "Новостной сайт о России и соседних странах.",
+  "claim": "Хабаровский край первым предупредил, что на Новый год мобильный интернет могут отключить. Работать будут сайты из «белого списка» и городской Wi-Fi",
+  "date": "2026-12-23",
+  "url": "https://eadaily.com/ru/news/2026/12/23/pervyy-region-poshel-gde-v-rossii-otklyuchat-internet-na-novyy-god"
+ },
+ {
+  "source": "EADaily",
+  "kind": "СМИ",
+  "interest": "Новостной сайт о России и соседних странах.",
+  "claim": "Минимальная зарплата с 1 января, на 6,8% больше. За ней растут минимальные больничные и декретные",
+  "date": "2026-11-30",
+  "url": "https://eadaily.com/ru/news/2026/12/01/putin-podpisal-zakon-o-povyshenii-mrot-s-2027-goda-do-28-935-rubley"
  },
  {
   "source": "Maki Law, юристы по визам США",
@@ -7408,28 +7776,20 @@
   "url": "https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions"
  },
  {
+  "source": "Сравни",
+  "kind": "Справочники и сайты",
+  "interest": "Подбирает кредиты и вклады, зарабатывает на заявках читателей.",
+  "claim": "Зарплату, проценты по вкладам и дивиденды сложат вместе и возьмут налог с общей суммы. Больше 13% платят те, у кого вышло больше 2,4 млн ₽ за год",
+  "date": "2026-11-30",
+  "url": "https://www.sravni.ru/text/novye-finansovye-zakony-s-1-yanvarya-2027-goda"
+ },
+ {
   "source": "Эксперт",
   "kind": "СМИ",
   "interest": "Деловой журнал.",
   "claim": "ЖКХ дорожает: Петербург +15%, Москва +13%, Московская область +14,9%",
   "date": null,
   "url": "https://expert.ru/news/pravitelstvo-utverdilo-indeksy-povysheniya-platy-za-zhkh-na-2027-god"
- },
- {
-  "source": "EADaily",
-  "kind": "СМИ",
-  "interest": "Новостной сайт о России и соседних странах.",
-  "claim": "Хабаровский край первым предупредил, что на Новый год мобильный интернет могут отключить. Работать будут сайты из «белого списка» и городской Wi-Fi",
-  "date": "2026-12-23",
-  "url": "https://eadaily.com/ru/news/2026/12/23/pervyy-region-poshel-gde-v-rossii-otklyuchat-internet-na-novyy-god"
- },
- {
-  "source": "EADaily",
-  "kind": "СМИ",
-  "interest": "Новостной сайт о России и соседних странах.",
-  "claim": "Минимальная зарплата с 1 января, на 6,8% больше. За ней растут минимальные больничные и декретные",
-  "date": "2026-11-30",
-  "url": "https://eadaily.com/ru/news/2026/12/01/putin-podpisal-zakon-o-povyshenii-mrot-s-2027-goda-do-28-935-rubley"
  },
  {
   "source": "Haber7",
@@ -7478,6 +7838,22 @@
   "claim": "Мужчинам закроют выезд из России, даже если повестки нет: исходное число",
   "date": null,
   "url": "https://kazan.aif.ru/society/elektronnye-povestki-v-tatarstane-2026-chto-delat-i-chem-grozit-neyavka"
+ },
+ {
+  "source": "База законов «Параграф»",
+  "kind": "Справочники и сайты",
+  "interest": "Продаёт доступ к базе законов.",
+  "claim": "Налог на прибыль компаний",
+  "date": null,
+  "url": "https://prg.kz/m/amp/document/31756556/16/2470000"
+ },
+ {
+  "source": "База законов «Параграф»",
+  "kind": "Справочники и сайты",
+  "interest": "Продаёт доступ к базе законов.",
+  "claim": "Самая высокая ставка налога с зарплаты",
+  "date": null,
+  "url": "https://prg.kz/m/amp/document/31756556/14/1980000"
  },
  {
   "source": "Белый дом",
@@ -7640,12 +8016,12 @@
   "url": "https://smotrim.ru/person/277860"
  },
  {
-  "source": "Сравни",
+  "source": "Торговая палата Северного Кипра",
   "kind": "Справочники и сайты",
-  "interest": "Подбирает кредиты и вклады, зарабатывает на заявках читателей.",
-  "claim": "Зарплату, проценты по вкладам и дивиденды сложат вместе и возьмут налог с общей суммы. Больше 13% платят те, у кого вышло больше 2,4 млн ₽ за год",
-  "date": "2026-11-30",
-  "url": "https://www.sravni.ru/text/novye-finansovye-zakony-s-1-yanvarya-2027-goda"
+  "interest": "Привлекает инвесторов и показывает страну с выгодной стороны.",
+  "claim": "Экономика на одного жителя",
+  "date": null,
+  "url": "https://www.ktto.net/wp-content/uploads/2025/12/Rakamlarla-Kuzey-Kibris-Turk-Cumhuriyeti-ve-Yatirim-Ortami-TR-2025-.pdf"
  },
  {
   "source": "Янис Клюге, блог Russianomics",
@@ -7672,12 +8048,28 @@
   "url": "https://xn--80ad1akegli4g.xn--p1ai/"
  },
  {
+  "source": "24.kg",
+  "kind": "СМИ",
+  "interest": "Информационное агентство Кыргызстана.",
+  "claim": "Кыргызстан: выборы президента. Девять кандидатов, действующий президент Жапаров идёт на второй срок",
+  "date": null,
+  "url": "https://24.kg/article/vybory-prezidenta-cik-kyrgyzstana-zaregistriruet-devyat-kandidatov"
+ },
+ {
   "source": "A News",
   "kind": "СМИ",
   "interest": "Турецкий телеканал, близкий к правительству.",
   "claim": "Новый вид на жительство за вложения: 150 тысяч долларов на три года, 200 тысяч на пять лет. Права работать не даёт",
   "date": null,
   "url": "https://www.anews.com.tr/turkey/2026/11/18/turkiye-introduces-new-residency-rules-for-foreign-investors/amp"
+ },
+ {
+  "source": "Alomaliye",
+  "kind": "Справочники и сайты",
+  "interest": "Турецкий сайт для бухгалтеров.",
+  "claim": "Минимальная зарплата",
+  "date": null,
+  "url": "https://www.alomaliye.com/asgari-ucret/"
  },
  {
   "source": "Astrodienst, Swiss Ephemeris",
@@ -7888,6 +8280,14 @@
   "url": "https://rtvi.com/news/kazahstan-vvodit-elektronnoe-razreshenie-na-vezd-chto-izmenitsya-dlya-rossiyan-s-2027-goda/"
  },
  {
+  "source": "Referandom",
+  "kind": "СМИ",
+  "interest": "Турецкий новостной сайт.",
+  "claim": "Минимальная зарплата",
+  "date": null,
+  "url": "https://www.referandom.com/ekonomi/kktc-asgari-ucret"
+ },
+ {
   "source": "SOVA",
   "kind": "СМИ",
   "interest": "Грузинское издание на русском языке.",
@@ -7984,6 +8384,14 @@
   "url": "https://vk.com/@skepticism1-chernigovskaya-i-kachestvo-ee-nauchpopa"
  },
  {
+  "source": "Вести.kg",
+  "kind": "СМИ",
+  "interest": "Новостной сайт Кыргызстана.",
+  "claim": "Минимальная зарплата",
+  "date": null,
+  "url": "https://vesti.kg/zxc/item/145037-kabmin-ustanovil-v-kyrgyzstane-minimalnuyu-zarplatu-na-sleduyushchij-god-3280-somov.html"
+ },
+ {
   "source": "Визовое агентство «Виза Лаб»",
   "kind": "Справочники и сайты",
   "interest": "Продаёт услуги тем, кто переезжает.",
@@ -8064,6 +8472,14 @@
   "url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf"
  },
  {
+  "source": "Международная организация труда",
+  "kind": "Статистика",
+  "interest": "Данные получает от самих государств.",
+  "claim": "Безработица",
+  "date": null,
+  "url": "https://ilostat.ilo.org/data/"
+ },
+ {
   "source": "Министерство финансов США",
   "kind": "Документы",
   "interest": "Сторона событий: объясняет собственные санкции.",
@@ -8104,6 +8520,14 @@
   "url": "https://data.giss.nasa.gov/gistemp/"
  },
  {
+  "source": "Налоговая Северного Кипра",
+  "kind": "Документы",
+  "interest": "Публикует ставки, которые сама и собирает.",
+  "claim": "Самая высокая ставка налога с зарплаты",
+  "date": null,
+  "url": "https://www.vergi.gov.ct.tr/sites/default/files/2025%20YILINA%20AIT%20MATRAH%20VE%20MUAFIYET%20TABLOSU.pdf"
+ },
+ {
   "source": "ООН, миротворческие миссии",
   "kind": "Документы",
   "interest": "Пишет о собственной работе.",
@@ -8136,12 +8560,12 @@
   "url": "http://unscr.com/en/resolutions/541"
  },
  {
-  "source": "Росстат",
-  "kind": "Статистика",
-  "interest": "Подчиняется правительству, часть рядов о населении перестал публиковать.",
-  "claim": "В России хотя бы за один год родится больше детей, чем годом раньше, до конца 2032-го: исходное число",
-  "date": null,
-  "url": "https://rosstat.gov.ru/folder/12781"
+  "source": "Русский адрес",
+  "kind": "Справочники и сайты",
+  "interest": "Портал фонда поддержки соотечественников, близкого к российским ведомствам.",
+  "claim": "Без регистрации можно жить 30 дней, без вида на жительство до 90 дней из каждых 180. С 23 сентября 2026 года регистрируют только по адресу, где вы живёте на самом деле",
+  "date": "2026-09-21",
+  "url": "https://news.rus.fund/article/2158/"
  },
  {
   "source": "СИПРИ, Стокгольмский институт исследований мира",
@@ -8158,6 +8582,14 @@
   "claim": "На его сайте лежат лекции по Торе",
   "date": "2026",
   "url": "https://www.divineinformation.com/"
+ },
+ {
+  "source": "СберБизнес",
+  "kind": "Справочники и сайты",
+  "interest": "Издание банка, привлекает предпринимателей.",
+  "claim": "Налог на прибыль компаний",
+  "date": null,
+  "url": "https://sberbusiness.live/publications/nalog-na-pribyl-stavka-kak-rasschitat-i-komu-platit?from=from_feature_2"
  },
  {
   "source": "Сноб",
@@ -8214,6 +8646,14 @@
   "claim": "Вместе ведут закрытые встречи",
   "date": "2026-09-23",
   "url": "https://forum-strategy.ru/sept_2026"
+ },
+ {
+  "source": "Центробанк Северного Кипра",
+  "kind": "Документы",
+  "interest": "Ведомство правительства, зависит от политики Турции.",
+  "claim": "Работают по разрешению, то есть приехали из других стран. Местных работников в той же системе меньше: 80 725",
+  "date": null,
+  "url": "https://mb.gov.ct.tr/sites/default/files/yayinlar/bulten/B%C3%BClten%202026%20Q2.pdf"
  },
  {
   "source": "Энциклопедия фонда «Хайазг»",
